@@ -17,6 +17,7 @@ export const IDS = {
 } as const;
 
 const ref = (id: string) => ({ "@id": id });
+const AGENCY_ID = `${site.agency.url.replace(/\/$/, "")}/#organization`;
 
 const abs = (path = "/") => `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 const pagePath = (slug: string) => (slug === "index" ? "/" : `/${slug}/`);
@@ -437,7 +438,17 @@ export function websiteNode(): JsonObject {
     description: "Andrology, male fertility, sexual health and microsurgery care in Jubilee Hills, Hyderabad.",
     inLanguage: "en-IN",
     publisher: ref(IDS.organization),
+    creator: ref(AGENCY_ID),
     about: [ref(IDS.clinic), ref(IDS.physician)],
+  };
+}
+
+export function agencyNode(): JsonObject {
+  return {
+    "@type": "Organization",
+    "@id": AGENCY_ID,
+    name: site.agency.name,
+    url: site.agency.url,
   };
 }
 
@@ -630,6 +641,7 @@ export function buildSchemaGraph(slug: string): JsonObject {
   const graphNodes = dedupeById([
     websiteNode(),
     organizationNode(),
+    agencyNode(),
     webpage ? enhanceWebpage(webpage, slug) : undefined,
     breadcrumb,
     clinicNode(),

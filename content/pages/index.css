@@ -252,7 +252,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .lens::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 22%,rgba(255,255,255,.18),transparent 30%)}
 .ill{position:absolute;inset:6%;opacity:0;transform:scale(.85) rotate(-6deg);transition:opacity .7s,transform 1s cubic-bezier(.2,.8,.2,1)}
 .ill.on{opacity:1;transform:none}
-.mticks{position:absolute;inset:-34px;animation:spin 90s linear infinite}
+.mticks{position:absolute;left:-34px;top:-34px;width:calc(100% + 68px);height:calc(100% + 68px);max-width:none;display:block;transform-box:view-box;transform-origin:center;animation:spin 90s linear infinite}
 .mpill{position:absolute;font:500 11.5px var(--f-m);letter-spacing:.04em;padding:8px 12px;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);white-space:nowrap;display:flex;align-items:center;gap:8px;transition:opacity .4s}
 .mpill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--coral)}
 .mscale{position:absolute;right:10%;bottom:7%;font:500 11px var(--f-m);color:var(--on-dark-2);display:grid;justify-items:end;gap:5px}

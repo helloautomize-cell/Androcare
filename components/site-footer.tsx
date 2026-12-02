@@ -68,7 +68,7 @@ export function SiteFooter() {
         </div>
         <div className="fbot">
           <span>&copy; 2026 Androcare. Information on this site is for education and does not replace a consultation.</span>
-          <span>Built &amp; Marketed by <a href={site.agency.url} target="_blank" rel="noopener">&nbsp;{site.agency.name}</a></span>
+          <span>Powered by <a href={site.agency.url} target="_blank" rel="noopener">&nbsp;{site.agency.name}</a></span>
         </div>
       </div>
     </footer>

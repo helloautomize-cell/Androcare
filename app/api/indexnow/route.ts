@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
  *   GET /api/indexnow?all=1            submit every page URL
  *   GET /api/indexnow?urls=/faq/,/     submit specific paths
  * Needs INDEXNOW_KEY in the environment. The key file is served by
- * middleware.ts at /<key>.txt once the key is configured.
+ * proxy.ts at /<key>.txt once the key is configured.
  */
 export async function GET(request: Request) {
   const key = process.env.INDEXNOW_KEY;

@@ -38,7 +38,7 @@ const CRAWLERS = [
 const crawlerRules = CRAWLERS.flatMap((bot) => [`User-agent: ${bot}`, "Allow: /", "Disallow: /api/", ""]);
 
 export const robotsTxt = [
-  "# Built and marketed by Automize Media Labs, https://www.automizemedialabs.com/",
+  "# Powered by Automize Media Labs, https://www.automizemedialabs.com/",
   "User-agent: *",
   "Allow: /",
   "Disallow: /api/",
