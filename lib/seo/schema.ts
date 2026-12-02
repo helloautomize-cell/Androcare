@@ -411,7 +411,7 @@ function enhanceWebpage(node: JsonObject, slug: string): JsonObject {
 }
 
 function service(name: string, url: string, type = "MedicalProcedure"): JsonObject {
-  return { "@type": type, name, url: abs(url), provider: ref(IDS.clinic) };
+  return { "@type": type, name, url: abs(url) };
 }
 
 const SERVICES = [
@@ -515,7 +515,6 @@ export function clinicNode(): JsonObject {
     parentOrganization: ref(IDS.organization),
     isAcceptingNewPatients: true,
     award: CLINIC_AWARDS,
-    availableLanguage: site.languages,
     knowsLanguage: ["en", "te"],
     areaServed: AREA_SERVED,
     hasMap: site.profiles.googleBusiness,
