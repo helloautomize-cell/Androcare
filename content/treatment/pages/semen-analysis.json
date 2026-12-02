@@ -1,0 +1,548 @@
+{
+ "title": "Semen Analysis and Sperm DNA Fragmentation Test in Hyderabad | Androcare",
+ "meta": "What a semen analysis measures, how to prepare, what the WHO 2021 reference limits mean, and when a sperm DNA fragmentation (DFI) test helps. Andrology lab in Jubilee Hills, Hyderabad.",
+ "hub": [
+  "male-infertility.html",
+  "Male infertility"
+ ],
+ "crumb": "Semen analysis",
+ "h1": [
+  "Semen analysis and",
+  "DNA fragmentation"
+ ],
+ "dek": "A semen analysis is the single most useful test of male fertility. It counts sperm, watches how they move and checks their shape. When the basic numbers look fine but pregnancy still is not happening, a DNA fragmentation test looks one level deeper.",
+ "read": 9,
+ "glance": [
+  [
+   "clock",
+   "Abstinence",
+   "2 to 7 days before the sample"
+  ],
+  [
+   "flask",
+   "Sample",
+   "Collected privately at the clinic"
+  ],
+  [
+   "drop",
+   "Results",
+   "Usually within a working day"
+  ],
+  [
+   "dna",
+   "DNA test",
+   "Added when the basic test does not explain things [[2]]"
+  ],
+  [
+   "cal",
+   "Repeat",
+   "At least 2 tests, ideally a month apart [[4]]"
+  ]
+ ],
+ "wa": "Hello Androcare, I would like to book a semen analysis.",
+ "ask": "Book a semen test",
+ "quick": {
+  "cards": [
+   [
+    "flask",
+    "What it is",
+    "A laboratory test of one semen sample. It measures volume, sperm count, movement, shape and how many sperm are alive, and compares them with World Health Organization reference limits. [[1]]"
+   ],
+   [
+    "users",
+    "Who needs it",
+    "Every man in a couple who has been trying for 12 months, or for 6 months if the female partner is 35 or older. Both partners should be checked at the same time. [[3]]"
+   ],
+   [
+    "dna",
+    "When DFI is added",
+    "When count and movement look normal but pregnancy is not happening, after repeated miscarriage, or after failed IUI or IVF. [[2]]"
+   ],
+   [
+    "check",
+    "The outcome",
+    "A clear picture of where the problem sits, or reassurance that it does not sit with him. One abnormal test is never the final word."
+   ]
+  ]
+ },
+ "what": {
+  "toc": "What it measures",
+  "eb": "What it measures",
+  "h2": [
+   "Small sample,",
+   "a lot of answers."
+  ],
+  "paras": [
+   "A sperm cell is built for one job. The head carries the father's DNA and a cap of enzymes that helps it enter the egg. The midpiece is packed with energy factories. The tail drives it forward. A semen analysis checks each of these parts across millions of cells at once.",
+   "The lab first measures the volume of the sample and its acidity, then places a drop in a counting chamber under the microscope. Sperm are counted in a grid, their movement is graded, a stained slide shows their shape, and a vitality stain shows how many are alive. With computer-assisted analysis, called CASA, a camera follows each sperm and calculates its speed and path.",
+   "Sperm take around three months to develop. A result today reflects the man's health over the last few months: a fever, a new medicine, heavy smoking or a long spell of heat exposure can all lower a single result. This is why one abnormal test is always repeated before any conclusion is drawn."
+  ],
+  "note": "About half of couples who struggle to conceive have a male factor, either alone or together with a female factor. [[3]] A semen test is quick, painless and inexpensive, so it belongs at the start of every fertility check, not the end.",
+  "hs": [
+   [
+    50,
+    17,
+    "The cap, called the acrosome, holds enzymes that help the sperm break through the outer layer of the egg."
+   ],
+   [
+    57,
+    30,
+    "The nucleus holds the DNA. A DNA fragmentation test looks for breaks in these strands."
+   ],
+   [
+    50,
+    46,
+    "The midpiece is packed with mitochondria, the energy source for movement."
+   ],
+   [
+    50,
+    72,
+    "The tail beats like a whip. Progressive motility measures how many sperm actually swim forward."
+   ],
+   [
+    22,
+    70,
+    "Count and concentration: how many sperm are present in each millilitre and in the whole sample."
+   ]
+  ],
+  "cap": "Tap a number to see what each part of the test looks at."
+ },
+ "check": {
+  "toc": "Read your numbers",
+  "eb": "Read your numbers",
+  "h2": [
+   "Slide to",
+   "see where you sit."
+  ],
+  "type": "gauge",
+  "intro": [
+   "Pick a value from your report and move the slider. The coloured bar shows where it sits against the WHO 2021 lower reference limits, which come from fertile men whose partners conceived within a year. [[1]] Being below a limit does not mean a man cannot father a child, and being above it does not guarantee he can."
+  ],
+  "metrics": [
+   {
+    "label": "Volume",
+    "unit": "mL",
+    "min": 0,
+    "max": 6,
+    "step": 0.1,
+    "val": 2.5,
+    "ref": "WHO 2021 lower reference limit: 1.4 mL.",
+    "zones": [
+     [
+      1.3,
+      "lo",
+      "Below the reference limit. Low volume can mean an incomplete collection, a short abstinence, or a blockage or hormone issue that needs checking."
+     ],
+     [
+      6,
+      "ok",
+      "Within the usual range. Volume mostly comes from the seminal vesicles and prostate."
+     ]
+    ]
+   },
+   {
+    "label": "Concentration",
+    "unit": "million/mL",
+    "min": 0,
+    "max": 80,
+    "step": 1,
+    "val": 30,
+    "ref": "WHO 2021 lower reference limit: 16 million per mL; total count 39 million per sample.",
+    "zones": [
+     [
+      4,
+      "lo",
+      "Severely low. Hormone tests are usually advised, and genetic tests may be recommended, especially below 5 million. [[4]]"
+     ],
+     [
+      15,
+      "mid",
+      "Below the reference limit. Usually repeated in a few weeks, with an examination for causes such as a varicocele."
+     ],
+     [
+      80,
+      "ok",
+      "At or above the reference limit."
+     ]
+    ]
+   },
+   {
+    "label": "Progressive motility",
+    "unit": "%",
+    "min": 0,
+    "max": 80,
+    "step": 1,
+    "val": 40,
+    "ref": "WHO 2021 lower reference limit: 30% moving forward.",
+    "zones": [
+     [
+      29,
+      "lo",
+      "Below the reference limit. Heat, smoking, infection and varicocele are common, often treatable, causes."
+     ],
+     [
+      80,
+      "ok",
+      "At or above the reference limit."
+     ]
+    ]
+   },
+   {
+    "label": "Normal forms",
+    "unit": "%",
+    "min": 0,
+    "max": 15,
+    "step": 1,
+    "val": 5,
+    "ref": "WHO 2021 lower reference limit: 4% normal shape. Strict criteria mean most sperm in fertile men look imperfect.",
+    "zones": [
+     [
+      3,
+      "lo",
+      "Below the reference limit. On its own, low shape has limited value in predicting pregnancy and is read alongside count and movement."
+     ],
+     [
+      15,
+      "ok",
+      "At or above the reference limit."
+     ]
+    ]
+   },
+   {
+    "label": "DNA fragmentation",
+    "unit": "% DFI",
+    "min": 0,
+    "max": 60,
+    "step": 1,
+    "val": 18,
+    "ref": "No single cut-off is agreed. Studies using the SCSA method link values above 30% with poorer natural and IUI pregnancy rates. [[2]]",
+    "zones": [
+     [
+      19,
+      "ok",
+      "Low fragmentation."
+     ],
+     [
+      30,
+      "mid",
+      "A grey zone. Some studies see effects from 20 to 25%, so the result is read with the whole picture. [[2]]"
+     ],
+     [
+      60,
+      "lo",
+      "High fragmentation. Causes such as varicocele, smoking or infection are looked for, and treatment can lower it. [[2]]"
+     ]
+    ]
+   }
+  ],
+  "after": [
+   "Your report may also list vitality, which is the share of sperm that are alive (reference limit 54%), and pH (7.2 or above). [[1]] The doctor reads every line together. A single number outside its range is a reason to look closer, not a diagnosis."
+  ]
+ },
+ "fit": {
+  "toc": "When to test",
+  "eb": "When to test",
+  "h2": [
+   "Who should",
+   "get tested."
+  ],
+  "intro": "Guidelines recommend testing both partners together rather than one after the other. [[4]] Choose the situation closest to yours.",
+  "cols": [
+   "Semen analysis now",
+   "Semen analysis plus DFI"
+  ],
+  "opts": [
+   [
+    "yes",
+    "Trying for a year, no tests yet",
+    "Start with a semen analysis, ideally two tests a few weeks apart, alongside your partner's own tests. [[3]]"
+   ],
+   [
+    "yes",
+    "Partner is 35 or older, trying 6 months",
+    "Test now. Waiting longer costs time that matters for the female partner. [[3]]"
+   ],
+   [
+    "yes",
+    "Planning a vasectomy reversal or after surgery",
+    "A semen analysis checks whether sperm have returned, and is repeated at intervals."
+   ],
+   [
+    "no",
+    "Normal count but no pregnancy",
+    "A DNA fragmentation test is recommended when the basic test does not explain the problem. [[2]]"
+   ],
+   [
+    "no",
+    "Two or more miscarriages",
+    "Testing DNA fragmentation is advised for couples with recurrent pregnancy loss. [[2]]"
+   ],
+   [
+    "no",
+    "Failed IUI or IVF",
+    "DFI testing is advised after repeated assisted reproduction failure, as it may change the plan. [[2]]"
+   ]
+  ]
+ },
+ "tests": {
+  "toc": "How to prepare",
+  "eb": "How to prepare",
+  "h2": [
+   "Four simple",
+   "steps."
+  ],
+  "intro": "A good sample gives a fair result. These steps take a few minutes to read and save a repeat visit.",
+  "cards": [
+   [
+    "cal",
+    "Plan the timing",
+    "2 to 7 days",
+    "Avoid ejaculation for 2 to 7 days before the test. For a DNA fragmentation test, 2 to 3 days is preferred. [[2]]"
+   ],
+   [
+    "pill",
+    "Note any medicines",
+    "Bring a list",
+    "Testosterone, some hair loss tablets and recent antibiotics can affect results. Do not stop anything without advice."
+   ],
+   [
+    "flask",
+    "Collect completely",
+    "Private room",
+    "Collect the whole sample into the sterile cup. The first part holds the most sperm, so tell the lab if any is lost."
+   ],
+   [
+    "clock",
+    "Reach the lab fast",
+    "Within 1 hour",
+    "Collecting at the clinic is best. If collected at home, keep the cup at body temperature and deliver it within an hour."
+   ]
+  ]
+ },
+ "procedure": {
+  "toc": "In the lab",
+  "eb": "In the lab",
+  "h2": [
+   "From cup",
+   "to report."
+  ],
+  "intro": "Here is what happens to your sample after you hand it in.",
+  "steps": [
+   [
+    "The sample is logged",
+    "Your name and the collection time are checked, and the abstinence days are noted, because they affect the count."
+   ],
+   [
+    "It liquefies",
+    "Fresh semen is thick. It is kept warm for about 30 minutes until it thins enough to measure accurately."
+   ],
+   [
+    "Sperm are counted",
+    "A measured drop goes into a counting chamber, and sperm are counted across a grid. With CASA, a camera does this across many fields."
+   ],
+   [
+    "Movement is graded",
+    "Each sperm is classed as moving forward, moving in place, or not moving. Forward movement matters most for natural conception."
+   ],
+   [
+    "Shape and DNA are checked",
+    "A stained slide is read under high magnification for shape. If DFI was requested, a separate stain shows how many sperm have broken DNA."
+   ],
+   [
+    "Your report is ready",
+    "Each value is printed next to the WHO reference limit. The doctor explains it with you, never by a printout alone."
+   ]
+  ]
+ },
+ "results": {
+  "toc": "Results and causes",
+  "eb": "Results and causes",
+  "h2": [
+   "What abnormal",
+   "results lead to."
+  ],
+  "charts": [
+   {
+    "type": "bars",
+    "title": "WHO 2021 lower reference limits",
+    "sub": "Each bar is the limit drawn out of 100 on its own scale. Values below these limits are reported as below reference.",
+    "rows": [
+     [
+      "Concentration, million/mL",
+      "16",
+      "16"
+     ],
+     [
+      "Total count, million",
+      "39",
+      "39"
+     ],
+     [
+      "Progressive motility, %",
+      "30",
+      "30"
+     ],
+     [
+      "Vitality, %",
+      "54",
+      "54"
+     ],
+     [
+      "Normal forms, %",
+      "4",
+      "4"
+     ]
+    ],
+    "src": "WHO laboratory manual, 6th edition, 2021. [[1]]"
+   },
+   {
+    "type": "dots",
+    "n": 8,
+    "title": "Varicocele repair lowers DNA damage in about 8 in 10",
+    "sub": "Men with high DNA fragmentation, 3 to 6 months after repair.",
+    "src": "Society for Translational Medicine guideline, 78 to 90% of men. [[2]]"
+   }
+  ],
+  "paras": [
+   "When the count is low or sperm move poorly, the next step is to look for a cause. An examination can find a varicocele or a small testis. A morning blood test for testosterone and FSH shows whether the brain and testes are signalling properly; guidelines advise it for low libido, erection problems, small testes or a concentration below 10 million per mL. [[4]]",
+   "When there are no sperm at all, called azoospermia, the sample is spun down and checked again before any conclusion. Hormones, a scan and genetic tests then help separate a blockage from a production problem, because the treatments are completely different. Very low counts below 5 million per mL with raised FSH or small testes also call for a karyotype and a Y chromosome microdeletion test. [[4]]",
+   "High DNA fragmentation has several treatable causes. Repairing a clinical varicocele lowered fragmentation in 78 to 90% of men with high levels in the studies reviewed, and antioxidants reduced it in two small trials. [[2]] Stopping smoking, losing weight and avoiding heat help too. Where IVF with ICSI is planned and fragmentation stays high, sperm taken directly from the testis tend to carry less DNA damage, and one study reported a birth rate of 46.7% with testicular sperm against 26.4% with ejaculated sperm. [[2]]"
+  ],
+  "risklabels": [
+   "Often fixable",
+   "Needs more tests",
+   "Needs a specialist plan"
+  ],
+  "risks": [
+   [
+    "Heat, smoking, alcohol and weight",
+    "Recent fever or illness",
+    "Short or very long abstinence"
+   ],
+   [
+    "Low count or poor movement on two tests",
+    "Low volume",
+    "High DNA fragmentation"
+   ],
+   [
+    "No sperm in the sample",
+    "Count below 5 million per mL",
+    "Hormone or genetic causes"
+   ]
+  ]
+ },
+ "recovery": {
+  "toc": "After the test",
+  "eb": "After the test",
+  "h2": [
+   "What happens",
+   "next."
+  ],
+  "intro": "There is no recovery time after a semen test. What follows depends on the result.",
+  "miles": [
+   [
+    "Same week",
+    "Results explained by the doctor, with both partners if possible"
+   ],
+   [
+    "3 to 4 weeks",
+    "Repeat test if the first was abnormal, ideally a month apart [[4]]"
+   ],
+   [
+    "About 3 months",
+    "Recheck after lifestyle changes or treatment, the time sperm take to develop"
+   ]
+  ]
+ },
+ "faq": {
+  "toc": "Questions",
+  "qs": [
+   [
+    "Can I collect the sample at home?",
+    "Collecting at the clinic gives the most reliable result. If home collection is the only option, use the sterile cup from the lab, keep it at body temperature and deliver it within an hour."
+   ],
+   [
+    "Can I use a condom to collect?",
+    "Only a special collection condom supplied by the lab. Ordinary condoms contain substances that harm sperm and make the result unreliable."
+   ],
+   [
+    "Why do I need two tests?",
+    "Semen quality changes naturally from week to week. Two tests a few weeks apart give a fairer picture, especially when the first is abnormal. [[4]]"
+   ],
+   [
+    "Is the DNA fragmentation test needed for everyone?",
+    "No. It is advised in specific situations such as unexplained infertility, recurrent miscarriage, failed IUI or IVF, or a varicocele with borderline results. [[2]]"
+   ],
+   [
+    "Does a normal report mean I am fertile?",
+    "It means a male factor is unlikely to be the main problem. Fertility depends on both partners, and the female partner's age is the strongest single predictor of success. [[4]]"
+   ],
+   [
+    "Can lifestyle changes really improve results?",
+    "Often, yes. Stopping smoking, cutting alcohol, losing excess weight and avoiding heat on the testes can all help, and the effect shows on a test about three months later."
+   ],
+   [
+    "My report says zero sperm. What now?",
+    "Do not panic. The lab rechecks the spun-down sample, and many men with azoospermia can still father a child through sperm retrieval and ICSI. The next step is a specialist assessment."
+   ],
+   [
+    "Is the result confidential?",
+    "Yes. Your sample and report are handled with your consent, and results are shared only with you and the doctors you choose."
+   ]
+  ],
+  "src": [
+   [
+    "WHO laboratory manual for the examination and processing of human semen, 6th edition: lower reference limits",
+    "https://mft.nhs.uk/app/uploads/sites/4/2023/01/Lower-reference-limits-2021.pdf",
+    "as reproduced by Manchester University NHS Foundation Trust andrology laboratory, 2021."
+   ],
+   [
+    "Agarwal A and colleagues, The Society for Translational Medicine: clinical practice guidelines for sperm DNA fragmentation testing in male infertility",
+    "https://tau.amegroups.org/article/view/16120/html",
+    "Translational Andrology and Urology, 2017."
+   ],
+   [
+    "American Society for Reproductive Medicine, Male fertility evaluation: what do I need to know?",
+    "https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/male-fertilty-evaluation-what-do-i-need-to-know/",
+    "ReproductiveFacts, revised 2023."
+   ],
+   [
+    "Schlegel PN and colleagues, Diagnosis and treatment of infertility in men: AUA/ASRM guideline part I",
+    "https://asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-auaasrm-guideline-part-i-2020/",
+    "American Urological Association and American Society for Reproductive Medicine, 2020."
+   ]
+  ]
+ },
+ "related": [
+  [
+   "male-infertility.html",
+   "Service hub",
+   "Male infertility at Androcare",
+   "Back to the overview",
+   false
+  ],
+  [
+   "varicocele-treatment.html",
+   "Treatment guide",
+   "Varicocele and microsurgical ligation",
+   "Read the guide",
+   false
+  ],
+  [
+   "azoospermia-sperm-retrieval.html",
+   "Treatment guide",
+   "Azoospermia and sperm retrieval",
+   "Read the guide",
+   false
+  ]
+ ],
+ "cta": {
+  "h2": [
+   "Know your numbers,",
+   "then decide."
+  ],
+  "lede": "A semen analysis takes one short visit, and the doctor explains every line of the report with you. WhatsApp opens with your message written for you.",
+  "wa": "Hello Androcare, I would like to book a semen analysis.",
+  "emerg": "Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the nearest emergency department."
+ }
+}

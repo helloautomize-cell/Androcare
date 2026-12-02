@@ -1,0 +1,53 @@
+const CRAWLERS = [
+  "Googlebot",
+  "Googlebot-Image",
+  "Googlebot-Video",
+  "Google-Extended",
+  "Bingbot",
+  "Applebot",
+  "Applebot-Extended",
+  "DuckDuckBot",
+  "DuckAssistBot",
+  "YandexBot",
+  "GPTBot",
+  "OAI-SearchBot",
+  "OAI-AdsBot",
+  "ChatGPT-User",
+  "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
+  "anthropic-ai",
+  "PerplexityBot",
+  "Perplexity-User",
+  "Meta-ExternalAgent",
+  "Meta-ExternalFetcher",
+  "Meta-WebIndexer",
+  "Amazonbot",
+  "MistralAI-User",
+  "cohere-ai",
+  "YouBot",
+  "CCBot",
+  "DiffBot",
+  "Bytespider",
+  "facebookexternalhit",
+  "WhatsApp",
+  "LinkedInBot",
+  "Twitterbot",
+];
+
+const crawlerRules = CRAWLERS.flatMap((bot) => [`User-agent: ${bot}`, "Allow: /", "Disallow: /api/", ""]);
+
+export const robotsTxt = [
+  "# Built and marketed by Automize Media Labs, https://www.automizemedialabs.com/",
+  "User-agent: *",
+  "Allow: /",
+  "Disallow: /api/",
+  "",
+  ...crawlerRules,
+  "Sitemap: https://androcare.in/sitemap.xml",
+  "# LLM guide: https://androcare.in/llms.txt",
+  "# Full content: https://androcare.in/llms-full.txt",
+  "",
+].join("\n");
+
+export const robotsPreviewTxt = "# Preview and staging hosts only: never index\nUser-agent: *\nDisallow: /\n";

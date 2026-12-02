@@ -1,0 +1,583 @@
+{
+ "title": "Premature and Delayed Ejaculation Treatment in Hyderabad | Androcare",
+ "meta": "Premature ejaculation and delayed ejaculation explained: real definitions, common causes, the stop-start technique, medicines and therapy options, in plain language. Private consultations in Jubilee Hills, Hyderabad.",
+ "hub": [
+  "sexual-health.html",
+  "Sexual health"
+ ],
+ "crumb": "Ejaculation problems",
+ "h1": [
+  "Premature and",
+  "delayed ejaculation"
+ ],
+ "dek": "Coming too soon, or not being able to come at all, can quietly strain confidence and relationships. Both are recognised medical conditions with clear definitions, and both respond to treatment. Many men feel better after a single conversation.",
+ "read": 9,
+ "glance": [
+  [
+   "clock",
+   "Premature",
+   "Usually within about 1 to 3 minutes [[1]]"
+  ],
+  [
+   "clock",
+   "Delayed",
+   "Usually beyond 25 to 30 minutes [[1]]"
+  ],
+  [
+   "brain",
+   "Causes",
+   "Body and mind, often both"
+  ],
+  [
+   "pill",
+   "Treatment",
+   "Techniques, medicines, therapy [[1]]"
+  ],
+  [
+   "lock",
+   "Privacy",
+   "Confidential, with or without a partner"
+  ]
+ ],
+ "wa": "Hello Androcare, I would like a private consultation about ejaculation.",
+ "ask": "Ask privately",
+ "quick": {
+  "cards": [
+   [
+    "clock",
+    "What PE is",
+    "Ejaculating always or nearly always within about 1 minute of penetration since the first experiences, or within about 3 minutes when it starts later in life, with distress or avoidance. [[1]]"
+   ],
+   [
+    "clock",
+    "What DE is",
+    "Taking much longer than wished to ejaculate, or being unable to, often beyond 25 to 30 minutes of stimulation, causing distress. [[1]]"
+   ],
+   [
+    "brain",
+    "What causes them",
+    "A mix of biology, such as sensitivity and brain chemistry, and psychology, such as anxiety. Medicines are a common cause of delayed ejaculation. [[1]]"
+   ],
+   [
+    "check",
+    "The outcome",
+    "Most men improve with a combination of techniques, medicine and, where helpful, therapy. First-line medicines for PE are SSRIs. [[1]]"
+   ]
+  ]
+ },
+ "what": {
+  "toc": "What it is",
+  "eb": "What it is",
+  "h2": [
+   "A question of",
+   "timing and control."
+  ],
+  "paras": [
+   "Ejaculation is a reflex. As arousal builds, signals from the brain and spinal cord reach a point of no return, after which ejaculation happens automatically. Premature ejaculation means reaching that point too quickly and with little control. Delayed ejaculation means arousal never quite gets there, or only with great effort.",
+   "Definitions matter, because many men worry without reason. The International Society for Sexual Medicine defines lifelong PE as ejaculation always or nearly always within about one minute of penetration, and acquired PE as a clear drop to about three minutes or less, in both cases with distress. [[1]] [[2]] Using a two-minute cut-off, only about 5% of men meet the definition, and around 1 in 5 men who seek help actually last longer than two minutes. [[1]]",
+   "Delayed ejaculation is less talked about but just as real. Common causes include antidepressants and other medicines, diabetes, nerve damage, low testosterone, and psychological factors such as performance anxiety or a strong habit of a particular kind of self-stimulation. [[1]]"
+  ],
+  "note": "The time it takes to ejaculate varies a lot between men and between occasions. What matters most is whether you and your partner feel in control and satisfied, not a stopwatch.",
+  "hs": [
+   [
+    22,
+    60,
+    "Premature: arousal climbs so fast that the point of no return arrives within about 1 to 3 minutes. [[1]]"
+   ],
+   [
+    50,
+    55,
+    "Typical: arousal builds steadily, with a sense of control along the way."
+   ],
+   [
+    80,
+    40,
+    "Delayed: arousal plateaus below the line, so ejaculation takes very long or does not happen."
+   ],
+   [
+    68,
+    33,
+    "The point of no return. Treatment aims to approach it more slowly, or reach it more easily."
+   ],
+   [
+    15,
+    17,
+    "Arousal. Anxiety can speed it up or block it, which is why the mind matters in both conditions."
+   ]
+  ],
+  "cap": "Tap a number to read the curves."
+ },
+ "check": {
+  "toc": "Where do I sit?",
+  "eb": "Where do I sit?",
+  "h2": [
+   "Slide to your",
+   "usual time."
+  ],
+  "type": "gauge",
+  "intro": [
+   "Think about the usual time from penetration to ejaculation over the last few months, not your best or worst night. Move the slider to see how doctors usually describe it. This is a guide, not a diagnosis, and nothing is saved."
+  ],
+  "metrics": [
+   {
+    "label": "Usual time",
+    "unit": "minutes",
+    "min": 0,
+    "max": 40,
+    "step": 0.5,
+    "val": 6,
+    "ref": "Definitions also require distress or avoidance. Time alone does not make a diagnosis. [[1]]",
+    "zones": [
+     [
+      1,
+      "lo",
+      "Within about a minute. If this has been true since your first experiences and causes distress, it fits lifelong premature ejaculation. [[1]]"
+     ],
+     [
+      3,
+      "mid",
+      "Within about 3 minutes. If this is a new change and it troubles you, it may fit acquired premature ejaculation. [[1]]"
+     ],
+     [
+      25,
+      "ok",
+      "Within the range most men report. If you still feel out of control, a conversation can still help."
+     ],
+     [
+      40,
+      "lo",
+      "Beyond about 25 to 30 minutes. If this is usual and distressing, it fits delayed ejaculation. [[1]]"
+     ]
+    ]
+   }
+  ]
+ },
+ "fit": {
+  "toc": "Is it a problem?",
+  "eb": "Is it a problem?",
+  "h2": [
+   "When to",
+   "seek help."
+  ],
+  "intro": "Choose the situation closest to yours.",
+  "cols": [
+   "Worth a consultation",
+   "Reassurance and simple steps"
+  ],
+  "opts": [
+   [
+    "yes",
+    "Always quick since my first time",
+    "This pattern fits lifelong PE, which responds well to medicine and techniques. [[1]]"
+   ],
+   [
+    "yes",
+    "It was fine, now it is fast",
+    "A new change can be linked to erection difficulties, prostate inflammation, thyroid problems or stress, so a check is worthwhile."
+   ],
+   [
+    "yes",
+    "Started a new medicine, now cannot finish",
+    "Antidepressants and some other medicines commonly delay ejaculation. Do not stop them yourself; the doctor can suggest options. [[1]]"
+   ],
+   [
+    "yes",
+    "We are trying for a baby",
+    "Delayed ejaculation can stand in the way of conception. Treatments and fertility options exist."
+   ],
+   [
+    "no",
+    "Quick only with a new partner",
+    "Excitement and nerves often speed things up early on. It usually settles."
+   ],
+   [
+    "no",
+    "About 5 minutes, but I want more",
+    "This is within the range most men report. Techniques and communication with your partner can still help."
+   ]
+  ]
+ },
+ "tests": {
+  "toc": "Tests",
+  "eb": "Tests",
+  "h2": [
+   "What the visit",
+   "involves."
+  ],
+  "intro": "Most men need only a conversation and a brief examination. Tests are added when something points to a cause.",
+  "cards": [
+   [
+    "chat",
+    "Conversation",
+    "20 to 30 minutes",
+    "Timing, control, relationships, medicines and erections, asked privately and without judgement."
+   ],
+   [
+    "steth",
+    "Examination",
+    "5 minutes",
+    "A brief check of the genitals and, if needed, the prostate."
+   ],
+   [
+    "drop",
+    "Blood tests",
+    "If needed",
+    "Sugar, thyroid or testosterone, especially for acquired PE or delayed ejaculation."
+   ],
+   [
+    "heart",
+    "Erection check",
+    "Always asked",
+    "Erection difficulties often drive acquired PE, and treating them can fix both."
+   ]
+  ]
+ },
+ "procedure": {
+  "toc": "Stop-start",
+  "eb": "Stop-start",
+  "h2": [
+   "The stop-start",
+   "technique."
+  ],
+  "intro": "A well-known behavioural method that teaches the body to recognise and control rising arousal. Practise alone first, then with a partner.",
+  "steps": [
+   [
+    "Arousal builds",
+    "Begin stimulation and pay attention to how arousal rises, without rushing."
+   ],
+   [
+    "Stop before the line",
+    "When you feel close to the point of no return, stop all stimulation."
+   ],
+   [
+    "Let it settle",
+    "Wait about 30 seconds, or until the urge fades. Breathing slowly helps."
+   ],
+   [
+    "Start again",
+    "Resume stimulation, noticing the build-up once more."
+   ],
+   [
+    "Repeat three or four times",
+    "Repeat the cycle three or four times before allowing ejaculation."
+   ],
+   [
+    "Control lasts longer",
+    "Over weeks, most men find they can stay near the line for longer. The squeeze variation works in a similar way."
+   ]
+  ]
+ },
+ "compare": {
+  "toc": "Treatments compared",
+  "eb": "Treatments compared",
+  "h2": [
+   "Options for",
+   "both conditions."
+  ],
+  "intro": "Treatment is often a combination. Sort by what matters to you.",
+  "aria": "Treatment options for ejaculation problems",
+  "sorts": [
+   [
+    "fast",
+    "Fastest effect"
+   ],
+   [
+    "nomed",
+    "No medicine"
+   ],
+   [
+    "de",
+    "Helps delayed ejaculation"
+   ]
+  ],
+  "head": [
+   "Treatment",
+   "For",
+   "How",
+   "Good to know",
+   "Effort"
+  ],
+  "rows": [
+   {
+    "name": [
+     "Daily SSRI",
+     "Low-dose antidepressant"
+    ],
+    "best": true,
+    "k": {
+     "fast": "2",
+     "nomed": "5",
+     "de": "6"
+    },
+    "cells": [
+     "Premature",
+     "Taken every day",
+     "First-line medicine for PE [[1]]",
+     [
+      25,
+      "Daily tablet"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "On-demand tablet",
+     "Short-acting SSRI, such as dapoxetine"
+    ],
+    "k": {
+     "fast": "1",
+     "nomed": "6",
+     "de": "6"
+    },
+    "cells": [
+     "Premature",
+     "Taken a few hours before sex",
+     "Less steady effect than daily use",
+     [
+      20,
+      "Plan ahead"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Numbing spray or cream",
+     "Local anaesthetic"
+    ],
+    "k": {
+     "fast": "3",
+     "nomed": "4",
+     "de": "6"
+    },
+    "cells": [
+     "Premature",
+     "Applied before sex",
+     "Can numb the partner unless used as directed",
+     [
+      20,
+      "Before sex"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Stop-start and squeeze",
+     "Behavioural techniques"
+    ],
+    "k": {
+     "fast": "5",
+     "nomed": "1",
+     "de": "6"
+    },
+    "cells": [
+     "Premature",
+     "Practised over weeks",
+     "No side effects; works best combined",
+     [
+      50,
+      "Practice"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Sex therapy",
+     "Individual or couple"
+    ],
+    "k": {
+     "fast": "6",
+     "nomed": "2",
+     "de": "1"
+    },
+    "cells": [
+     "Both",
+     "Sessions with a therapist",
+     "Helps anxiety and habits behind both",
+     [
+      60,
+      "Several sessions"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Medicine review",
+     "Switch or adjust causes"
+    ],
+    "k": {
+     "fast": "4",
+     "nomed": "3",
+     "de": "2"
+    },
+    "cells": [
+     "Delayed",
+     "Review of current medicines",
+     "Often the quickest fix for delayed ejaculation [[1]]",
+     [
+      15,
+      "One visit"
+     ]
+    ]
+   }
+  ],
+  "note": "Bars show effort relative to the other options. Medicines for premature ejaculation are prescribed after assessment; some are used outside their original licence."
+ },
+ "results": {
+  "toc": "Results and risks",
+  "eb": "Results and risks",
+  "h2": [
+   "What to",
+   "realistically expect."
+  ],
+  "charts": [
+   {
+    "type": "bars",
+    "title": "How common is premature ejaculation?",
+    "sub": "Using a 2-minute definition, from AAFP clinical review.",
+    "rows": [
+     [
+      "Men meeting the definition",
+      "5",
+      "about 5%"
+     ],
+     [
+      "Help-seekers who last over 2 minutes",
+      "20",
+      "about 20%"
+     ]
+    ],
+    "src": "American Academy of Family Physicians, 2025. [[1]]"
+   },
+   {
+    "type": "dots",
+    "n": 2,
+    "title": "About 1 in 5 men who seek help",
+    "sub": "actually last longer than two minutes. Reassurance and simple steps help many of them.",
+    "src": "American Academy of Family Physicians, 2025. [[1]]"
+   }
+  ],
+  "paras": [
+   "For lifelong premature ejaculation, medicine usually gives the clearest improvement, and behavioural techniques help men keep control when medicine is reduced. For acquired PE, treating the trigger, such as an erection problem, prostate inflammation or anxiety, often solves it.",
+   "For delayed ejaculation, the most common fix is reviewing medicines, especially antidepressants, with the doctor who prescribed them. Therapy helps with anxiety, habits and relationship factors, and treating low testosterone or diabetes can help where they are involved. [[1]]",
+   "Progress takes time. Most men notice change within weeks, but a stable result can take a few months. Involving a partner, when you are comfortable, often speeds things up and lowers the pressure for both of you."
+  ],
+  "risks": [
+   [
+    "Mild nausea, tiredness or dizziness with SSRIs",
+    "Reduced sensation with numbing products"
+   ],
+   [
+    "Lower libido or erection changes with some medicines",
+    "Return of symptoms when medicine is stopped"
+   ],
+   [
+    "Mood changes on SSRIs, report them promptly",
+    "Fainting with on-demand tablets, especially with alcohol"
+   ]
+  ]
+ },
+ "recovery": {
+  "toc": "Your plan",
+  "eb": "Your plan",
+  "h2": [
+   "A typical",
+   "few months."
+  ],
+  "intro": "Everyone's pace is different. Here is a common path.",
+  "miles": [
+   [
+    "First visit",
+    "Cause assessed, plan agreed, techniques explained"
+   ],
+   [
+    "4 to 6 weeks",
+    "Review of medicine and practice; dose adjusted"
+   ],
+   [
+    "3 months",
+    "Most men see steady control; next steps agreed if needed"
+   ]
+  ]
+ },
+ "faq": {
+  "toc": "Questions",
+  "qs": [
+   [
+    "How long should sex last?",
+    "There is no correct number. Studies show a wide range, and most couples care more about control and closeness than minutes."
+   ],
+   [
+    "Can premature ejaculation be cured?",
+    "Acquired PE often resolves once the trigger is treated. Lifelong PE is usually managed rather than cured, very effectively, with medicine and techniques."
+   ],
+   [
+    "Are the medicines addictive?",
+    "No. The SSRIs used for PE are not addictive, although stopping suddenly is not advised. The doctor guides any changes."
+   ],
+   [
+    "Do numbing sprays work?",
+    "They can, for men who prefer not to take tablets. Used as directed, they are less likely to affect the partner."
+   ],
+   [
+    "Is delayed ejaculation caused by masturbation habits?",
+    "Sometimes a very specific style of self-stimulation makes partnered sex less stimulating. Therapy can retrain this, without judgement."
+   ],
+   [
+    "Can ejaculation problems affect fertility?",
+    "Delayed ejaculation can. Options include treatment, home insemination, and assisted conception. The team can advise."
+   ],
+   [
+    "Will you need to examine me?",
+    "Usually only briefly. Much of the assessment is a private conversation."
+   ],
+   [
+    "Can my partner come?",
+    "Yes, if you wish. Many couples find that talking together eases pressure and helps the techniques work."
+   ]
+  ],
+  "src": [
+   [
+    "American Academy of Family Physicians, Ejaculatory disorders, Male sexual disorders",
+    "https://www.aafp.org/fpe/2025/552-male-sexual-disorders/ejaculatory-disorders",
+    "FP Essentials, 2025."
+   ],
+   [
+    "International Society for Sexual Medicine, What is premature ejaculation?",
+    "https://www.issm.info/sexual-health-qa/what-is-premature-ejaculation",
+    "patient information."
+   ]
+  ]
+ },
+ "related": [
+  [
+   "sexual-health.html",
+   "Service hub",
+   "Sexual health at Androcare",
+   "Back to the overview",
+   false
+  ],
+  [
+   "erectile-dysfunction-penile-doppler.html",
+   "Treatment guide",
+   "Erectile dysfunction and penile Doppler",
+   "Read the guide",
+   false
+  ],
+  [
+   "couple-fertility-evaluation.html",
+   "Treatment guide",
+   "Couple fertility evaluation",
+   "Read the guide",
+   false
+  ]
+ ],
+ "cta": {
+  "h2": [
+   "One private talk",
+   "can change a lot."
+  ],
+  "lede": "Book a confidential consultation, alone or with your partner. WhatsApp opens with your message written for you.",
+  "wa": "Hello Androcare, I would like a private consultation about ejaculation.",
+  "emerg": "Chest pain during sex, or an erection lasting more than 4 hours, is an emergency. Call 108 or 112."
+ }
+}

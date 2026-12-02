@@ -1,0 +1,590 @@
+{
+ "title": "Low Testosterone (Testosterone Deficiency) Testing and Treatment in Hyderabad | Androcare",
+ "meta": "Low testosterone explained: real symptoms, how it is diagnosed with two morning blood tests, causes, treatment options, monitoring, and why testosterone is not used when trying for a baby. Jubilee Hills, Hyderabad.",
+ "hub": [
+  "mens-health.html",
+  "Men's health"
+ ],
+ "crumb": "Low testosterone",
+ "h1": [
+  "Low testosterone,",
+  "tested properly"
+ ],
+ "dek": "Tiredness and low drive have many causes, and low testosterone is only one of them. A proper diagnosis needs both symptoms and two low morning blood tests. When it is confirmed, treatment can help, but it is not right for everyone, especially men who want children.",
+ "read": 9,
+ "glance": [
+  [
+   "drop",
+   "Cut-off",
+   "Total testosterone under 300 ng/dL [[1]]"
+  ],
+  [
+   "clock",
+   "Blood test",
+   "7 to 11 am, done twice [[1]]"
+  ],
+  [
+   "users",
+   "How common",
+   "12 to 39% of men in their 50s to 80s [[1]]"
+  ],
+  [
+   "baby",
+   "Fertility",
+   "Testosterone lowers sperm production [[1]]"
+  ],
+  [
+   "act",
+   "Monitoring",
+   "At 1 to 2 months, then every 6 to 12 [[1]]"
+  ]
+ ],
+ "wa": "Hello Androcare, I would like to get my testosterone checked.",
+ "ask": "Ask about testing",
+ "quick": {
+  "cards": [
+   [
+    "drop",
+    "What it is",
+    "Testosterone deficiency means low testosterone in the blood together with symptoms, such as low sex drive, erection problems, low mood or loss of body hair. Both are needed for a diagnosis. [[1]] [[2]]"
+   ],
+   [
+    "clock",
+    "How it is found",
+    "Two blood tests, taken between 7 and 11 in the morning, 2 to 3 weeks apart, both below 300 ng/dL. [[1]]"
+   ],
+   [
+    "pill",
+    "What helps",
+    "Treating the cause first, such as weight, sleep apnoea or certain medicines. Testosterone injections or gels for confirmed deficiency, with regular checks. [[1]]"
+   ],
+   [
+    "baby",
+    "Before you start",
+    "Testosterone treatment suppresses sperm production. Men trying for a baby need a different treatment. [[1]]"
+   ]
+  ]
+ },
+ "what": {
+  "toc": "What it is",
+  "eb": "What it is",
+  "h2": [
+   "A loop between",
+   "brain and testes."
+  ],
+  "paras": [
+   "Testosterone is made in the testes, but the brain is in charge. The hypothalamus and pituitary gland release a hormone called LH, which tells the testes to make testosterone. When levels are high enough, testosterone signals back to the brain to slow down. This loop keeps levels steady, highest in the morning.",
+   "Low testosterone happens when part of this loop fails. If the testes themselves are damaged, LH is high because the brain is pushing hard. If the brain is not sending enough signal, LH is low or normal. Measuring LH tells the doctor which part of the loop is the problem, and prolactin is checked when LH is not raised. [[1]]",
+   "Levels fall slowly with age, by about 1% a year after 40, but this gradual fall alone is not deficiency. [[1]] [[2]] Obesity is a major cause: about half of men with obesity have low levels. Diabetes, sleep apnoea, opioid pain medicines and steroid tablets also lower testosterone. [[1]]"
+  ],
+  "note": "The phrase male menopause is misleading. Men do not have a sudden fall in hormones like women at menopause, and true late-onset deficiency is uncommon. [[3]]",
+  "hs": [
+   [
+    62,
+    12,
+    "The brain sets the target, through the hypothalamus."
+   ],
+   [
+    60,
+    40,
+    "The pituitary gland releases LH and FSH. LH drives testosterone production."
+   ],
+   [
+    62,
+    72,
+    "The testes make testosterone, and also sperm."
+   ],
+   [
+    83,
+    48,
+    "Testosterone signals back to the brain, which keeps levels steady."
+   ],
+   [
+    56,
+    59,
+    "LH and FSH. Measuring LH shows where in the loop a problem lies. [[1]]"
+   ]
+  ],
+  "cap": "Tap a number to follow the hormone loop."
+ },
+ "signs": {
+  "toc": "Symptoms",
+  "eb": "Symptoms",
+  "h2": [
+   "What you might",
+   "notice."
+  ],
+  "intro": "Tick anything that has been true for a few months.",
+  "items": [
+   "Much lower sex drive than before",
+   "Weaker erections or fewer morning erections",
+   "Less body or facial hair",
+   "Low mood or irritability",
+   "Tiredness and less energy",
+   "Loss of muscle or more body fat"
+  ],
+  "msg": [
+   "Tick what applies to you.",
+   "These symptoms have many causes. A health check is a good start.",
+   "Worth a proper assessment, including two morning testosterone tests."
+  ]
+ },
+ "check": {
+  "toc": "Read your result",
+  "eb": "Read your result",
+  "h2": [
+   "Slide to",
+   "your number."
+  ],
+  "type": "gauge",
+  "intro": [
+   "Move the slider to see how a total testosterone result is usually read. One number never makes a diagnosis on its own: it must be low on two morning tests and come with symptoms. [[1]]"
+  ],
+  "metrics": [
+   {
+    "label": "Total testosterone",
+    "unit": "ng/dL",
+    "min": 0,
+    "max": 1000,
+    "step": 10,
+    "val": 420,
+    "ref": "AUA cut-off: under 300 ng/dL, on two tests taken 7 to 11 am. On treatment, the usual target is about 450 to 600 ng/dL. [[1]]",
+    "zones": [
+     [
+      290,
+      "lo",
+      "Below the cut-off. If a second morning test is also low and you have symptoms, this fits testosterone deficiency. LH and prolactin are checked next. [[1]]"
+     ],
+     [
+      440,
+      "ok",
+      "Above the cut-off. Symptoms usually have another cause, which is worth looking for."
+     ],
+     [
+      600,
+      "ok",
+      "Within the usual treatment target range of about 450 to 600 ng/dL. [[1]]"
+     ],
+     [
+      1000,
+      "ok",
+      "Above the typical treatment target."
+     ]
+    ]
+   },
+   {
+    "label": "Haematocrit on treatment",
+    "unit": "%",
+    "min": 38,
+    "max": 60,
+    "step": 0.5,
+    "val": 46,
+    "ref": "Testosterone can thicken the blood. Haematocrit is kept below 54%. [[1]]",
+    "zones": [
+     [
+      53.5,
+      "ok",
+      "Within the safe range for men on treatment."
+     ],
+     [
+      60,
+      "lo",
+      "Too high. The dose is reduced or paused, and the cause reviewed. [[1]]"
+     ]
+    ]
+   }
+  ]
+ },
+ "fit": {
+  "toc": "Is treatment for me?",
+  "eb": "Is treatment for me?",
+  "h2": [
+   "Who treatment",
+   "usually suits."
+  ],
+  "intro": "Choose the situation closest to yours.",
+  "cols": [
+   "Treatment often considered",
+   "Another path first"
+  ],
+  "opts": [
+   [
+    "yes",
+    "Two low morning tests and clear symptoms",
+    "This fits testosterone deficiency. Treatment is discussed, with checks of blood count and PSA. [[1]]"
+   ],
+   [
+    "yes",
+    "Low levels after testicular surgery or treatment",
+    "Replacing testosterone can restore energy, drive and bone health."
+   ],
+   [
+    "yes",
+    "Pituitary problem with low levels",
+    "Testosterone or hormone treatment is planned with the specialist team."
+   ],
+   [
+    "no",
+    "Trying for a baby now",
+    "Testosterone lowers sperm production. Clomiphene or hCG can raise testosterone while protecting fertility. [[1]]"
+   ],
+   [
+    "no",
+    "Overweight with borderline levels",
+    "Weight loss, exercise and treating sleep apnoea often raise testosterone without medicine. [[1]]"
+   ],
+   [
+    "no",
+    "Heart attack or stroke in the last 6 months",
+    "Starting is usually delayed for 3 to 6 months after a cardiovascular event. [[1]]"
+   ]
+  ]
+ },
+ "tests": {
+  "toc": "Tests",
+  "eb": "Tests",
+  "h2": [
+   "Four tests,",
+   "one clear answer."
+  ],
+  "cards": [
+   [
+    "clock",
+    "Morning testosterone",
+    "7 to 11 am",
+    "Total testosterone, measured twice, 2 to 3 weeks apart. [[1]]"
+   ],
+   [
+    "drop",
+    "LH and prolactin",
+    "Same sample",
+    "Shows whether the testes or the brain are the source of the problem. [[1]]"
+   ],
+   [
+    "act",
+    "Blood count and PSA",
+    "Before treatment",
+    "A baseline haematocrit, and PSA for men over 40. [[1]]"
+   ],
+   [
+    "flask",
+    "Semen test",
+    "If planning a family",
+    "Checks sperm before any hormone treatment is chosen."
+   ]
+  ]
+ },
+ "procedure": {
+  "toc": "The process",
+  "eb": "The process",
+  "h2": [
+   "From symptoms",
+   "to a safe plan."
+  ],
+  "intro": "Here is how testosterone deficiency is diagnosed and treated at a typical clinic.",
+  "steps": [
+   [
+    "Symptoms first",
+    "A careful history and a symptom questionnaire, because the diagnosis needs symptoms as well as a low number. [[2]]"
+   ],
+   [
+    "Morning blood test",
+    "Total testosterone is measured between 7 and 11 am, when levels are highest. [[1]]"
+   ],
+   [
+    "Repeated 2 to 3 weeks later",
+    "A second low result confirms it. One test alone is not enough. [[1]]"
+   ],
+   [
+    "LH shows where the cause is",
+    "High LH points to the testes; low or normal LH points to the brain, and prolactin is checked. [[1]]"
+   ],
+   [
+    "Treatment if right for you",
+    "Causes are treated first. Testosterone injections or gel are offered if deficiency is confirmed and fertility is not a current goal. [[1]]"
+   ],
+   [
+    "Levels and blood count checked",
+    "Testosterone at 1 to 2 months, then every 6 to 12 months, with haematocrit and PSA. [[1]]"
+   ]
+  ]
+ },
+ "compare": {
+  "toc": "Options compared",
+  "eb": "Options compared",
+  "h2": [
+   "Ways to",
+   "raise testosterone."
+  ],
+  "intro": "Sort by what matters to you.",
+  "aria": "Treatment options for low testosterone",
+  "sorts": [
+   [
+    "fert",
+    "Protects fertility"
+   ],
+   [
+    "easy",
+    "Least effort"
+   ],
+   [
+    "nomed",
+    "No hormones"
+   ]
+  ],
+  "head": [
+   "Option",
+   "How",
+   "Fertility",
+   "Good to know",
+   "Effort"
+  ],
+  "rows": [
+   {
+    "name": [
+     "Lifestyle and cause",
+     "Weight, sleep, medicines"
+    ],
+    "best": true,
+    "k": {
+     "fert": "1",
+     "easy": "3",
+     "nomed": "1"
+    },
+    "cells": [
+     "Weight loss, exercise, treating sleep apnoea [[1]]",
+     "Protected",
+     "Often enough for borderline levels",
+     [
+      60,
+      "Ongoing"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Testosterone injections",
+     "Into muscle or under skin"
+    ],
+    "k": {
+     "fert": "4",
+     "easy": "1",
+     "nomed": "3"
+    },
+    "cells": [
+     "Every 1 to 2 weeks, or less often",
+     "Lowers sperm production [[1]]",
+     "Regular blood checks [[1]]",
+     [
+      20,
+      "Injections"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Testosterone gel",
+     "Rubbed on the skin daily"
+    ],
+    "k": {
+     "fert": "4",
+     "easy": "2",
+     "nomed": "3"
+    },
+    "cells": [
+     "Applied every morning",
+     "Lowers sperm production [[1]]",
+     "Avoid skin contact with partners and children",
+     [
+      25,
+      "Daily"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Clomiphene or hCG",
+     "Stimulates your own production"
+    ],
+    "k": {
+     "fert": "2",
+     "easy": "2",
+     "nomed": "2"
+    },
+    "cells": [
+     "Tablets or injections",
+     "Protected [[1]]",
+     "Used when fertility matters",
+     [
+      30,
+      "Tablets or injections"
+     ]
+    ]
+   }
+  ],
+  "note": "Bars show effort relative to the other options. Some of these medicines are used outside their original licence for men."
+ },
+ "results": {
+  "toc": "Benefits and risks",
+  "eb": "Benefits and risks",
+  "h2": [
+   "What treatment",
+   "can and cannot do."
+  ],
+  "charts": [
+   {
+    "type": "bars",
+    "title": "Low testosterone becomes more common with age",
+    "sub": "Estimated share of men affected in their 50s to 80s.",
+    "rows": [
+     [
+      "Lower estimate",
+      "12",
+      "12%"
+     ],
+     [
+      "Upper estimate",
+      "39",
+      "39%"
+     ]
+    ],
+    "src": "Cleveland Clinic Journal of Medicine, 2024. [[1]]"
+   },
+   {
+    "type": "dots",
+    "n": 5,
+    "title": "About half of men with obesity",
+    "sub": "have low testosterone, which is why weight is part of the plan.",
+    "src": "Cleveland Clinic Journal of Medicine, 2024. [[1]]"
+   }
+  ],
+  "paras": [
+   "For men with confirmed deficiency, treatment mainly aims to relieve symptoms such as low drive and low energy. It may also improve bone density, blood sugar control, muscle mass and anaemia. [[1]] If symptoms have not improved after 3 to 6 months, stopping is discussed. [[1]]",
+   "A large trial called TRAVERSE did not show a rise in major heart events with testosterone treatment in men at risk, which is reassuring. [[1]] Treatment still needs monitoring: testosterone can raise haematocrit, which is kept below 54%, and PSA is checked in men over 40. [[1]]",
+   "Testosterone treatment switches off the brain's signal to the testes, so sperm production falls, sometimes to zero. Men who want children now or in the near future should not take it, and should ask about clomiphene or hCG instead. [[1]]"
+  ],
+  "risks": [
+   [
+    "Acne or oily skin",
+    "Fluid retention"
+   ],
+   [
+    "Thicker blood (raised haematocrit) [[1]]",
+    "Breast tenderness or enlargement [[1]]"
+   ],
+   [
+    "Reduced sperm production and fertility [[1]]",
+    "Worse sleep apnoea [[1]]"
+   ]
+  ]
+ },
+ "recovery": {
+  "toc": "Follow-up",
+  "eb": "Follow-up",
+  "h2": [
+   "Your first",
+   "year."
+  ],
+  "intro": "Regular checks keep treatment safe and effective.",
+  "miles": [
+   [
+    "1 to 2 months",
+    "Testosterone level, haematocrit and how you feel [[1]]"
+   ],
+   [
+    "3 to 6 months",
+    "Decision to continue based on symptom improvement [[1]]"
+   ],
+   [
+    "Every 6 to 12 months",
+    "Testosterone, haematocrit and PSA [[1]]"
+   ]
+  ]
+ },
+ "faq": {
+  "toc": "Questions",
+  "qs": [
+   [
+    "Can I test my testosterone at any time of day?",
+    "For the most accurate result, test between 7 and 11 am, when levels are highest. Shift workers are tested after their main sleep. [[1]]"
+   ],
+   [
+    "Is low testosterone just ageing?",
+    "Levels fall slowly with age, but that alone is not deficiency. Diagnosis needs both symptoms and two low morning tests. [[2]]"
+   ],
+   [
+    "Will testosterone make me infertile?",
+    "It can. It lowers sperm production, often a lot. Men planning a family should use other treatments. [[1]]"
+   ],
+   [
+    "Does testosterone cause heart attacks?",
+    "A large trial, TRAVERSE, did not show more major heart events. Starting is delayed after a recent heart attack or stroke. [[1]]"
+   ],
+   [
+    "Does testosterone cause prostate cancer?",
+    "It is not shown to cause it, but PSA rises a little on treatment and is monitored in men over 40. [[1]]"
+   ],
+   [
+    "Can I stop treatment later?",
+    "Yes. Your own production may take months to recover, and the doctor guides the process."
+   ],
+   [
+    "Can losing weight raise testosterone?",
+    "Often, yes. About half of men with obesity have low levels, and weight loss can bring them back up. [[1]]"
+   ],
+   [
+    "Should I buy testosterone boosters online?",
+    "No. Most have no proven effect, some contain hidden steroids, and none replace a proper assessment."
+   ]
+  ],
+  "src": [
+   [
+    "Shumaker B and colleagues, Does my patient have testosterone deficiency?",
+    "https://www.ccjm.org/content/91/2/93",
+    "Cleveland Clinic Journal of Medicine, 2024, summarising the AUA guideline."
+   ],
+   [
+    "Urology Care Foundation, How the new AUA guideline on testosterone deficiency may impact you",
+    "https://www.urologyhealth.org/healthy-living/care-blog/2018/how-new-aua-guideline-on-testosterone-deficiency-may-impact-you",
+    "2018."
+   ],
+   [
+    "NHS, The male menopause",
+    "https://www.nhs.uk/conditions/male-menopause/",
+    "NHS patient information, reviewed 2022."
+   ]
+  ]
+ },
+ "related": [
+  [
+   "mens-health.html",
+   "Service hub",
+   "Men's health at Androcare",
+   "Back to the overview",
+   false
+  ],
+  [
+   "erectile-dysfunction-penile-doppler.html",
+   "Treatment guide",
+   "Erectile dysfunction",
+   "Read the guide",
+   false
+  ],
+  [
+   "semen-analysis.html",
+   "Treatment guide",
+   "Semen analysis",
+   "Read the guide",
+   false
+  ]
+ ],
+ "cta": {
+  "h2": [
+   "Test properly,",
+   "then decide."
+  ],
+  "lede": "Book a morning appointment so the blood test can be done the same day. WhatsApp opens with your message written for you.",
+  "wa": "Hello Androcare, I would like to get my testosterone checked.",
+  "emerg": "Chest pain, sudden leg swelling or breathlessness while on testosterone needs urgent care. Call 108 or 112."
+ }
+}

@@ -1,0 +1,491 @@
+{
+ "title": "Puberty Clinic for Boys: Early or Late Puberty, Breast Swelling and Testis Concerns | Androcare",
+ "meta": "A guide for parents and teenage boys: when puberty usually starts, what counts as early or late, pubertal breast swelling, undescended or small testes, and what a puberty clinic visit involves. Jubilee Hills, Hyderabad.",
+ "hub": [
+  "mens-health.html",
+  "Men's health"
+ ],
+ "crumb": "Puberty clinic",
+ "h1": [
+  "Puberty clinic",
+  "for boys"
+ ],
+ "dek": "Every boy goes through puberty on his own timetable, and most worries turn out to be normal variation. A puberty clinic checks growth and development carefully, explains what is normal, and finds the few boys who need treatment.",
+ "read": 8,
+ "glance": [
+  [
+   "cal",
+   "Usual start",
+   "About 11.5 years, range 9.5 to 14 [[1]]"
+  ],
+  [
+   "clock",
+   "Early",
+   "First signs before 9 [[1]]"
+  ],
+  [
+   "clock",
+   "Late",
+   "No testis growth by 14 [[1]]"
+  ],
+  [
+   "users",
+   "Most common cause",
+   "Simply a late bloomer, about half [[2]]"
+  ],
+  [
+   "heart",
+   "Breast swelling",
+   "Nearly half of boys, usually settles [[3]]"
+  ]
+ ],
+ "wa": "Hello Androcare, I would like to book a puberty clinic visit for my son.",
+ "ask": "Book a visit",
+ "quick": {
+  "cards": [
+   [
+    "cal",
+    "What is normal",
+    "The first sign of puberty in boys is growth of the testes, at about 11.5 years on average, anywhere from 9.5 to 14. [[1]]"
+   ],
+   [
+    "clock",
+    "When to check",
+    "If there are signs of puberty before age 9, or no testicular growth by age 14. [[1]] Also for breast swelling that lasts, or a testis that cannot be felt."
+   ],
+   [
+    "users",
+    "What we usually find",
+    "About half of late puberty is constitutional delay, a healthy late bloomer who catches up. [[2]] Pubertal breast swelling affects nearly half of boys and usually settles. [[3]]"
+   ],
+   [
+    "check",
+    "The outcome",
+    "A clear answer for the family, a growth plan, and treatment only when it is needed."
+   ]
+  ]
+ },
+ "what": {
+  "toc": "What happens",
+  "eb": "What happens",
+  "h2": [
+   "Growth on",
+   "its own timetable."
+  ],
+  "paras": [
+   "Puberty starts in the brain. Signals from the hypothalamus and pituitary wake up the testes, which grow and begin to make testosterone. The first visible sign in boys is testicular growth, followed over the next few years by pubic hair, a growth spurt, a deeper voice and facial hair.",
+   "The timing varies a lot. On average the first sign appears at about 11.5 years, but anywhere from 9.5 to 14 is normal. [[1]] Puberty is called delayed when the testes have not grown to at least 4 mL, about 2.5 cm long, by age 14, and early when signs appear before age 9. [[1]]",
+   "Most boys with late puberty are healthy late bloomers, a pattern called constitutional delay that often runs in families. In one series, it explained 53% of delayed puberty, with the rest due to temporary causes such as illness or under-eating, or to problems in the testes or brain. [[2]] Early puberty in boys is less common and is always checked, because a cause is found more often. [[1]]"
+  ],
+  "note": "Breast swelling in teenage boys is very common, affecting nearly half, and usually settles within two years without treatment. [[3]] It is checked if it lasts longer, is large, or comes with other changes.",
+  "hs": [
+   [
+    50,
+    60,
+    "The usual range: most boys grow along these lines."
+   ],
+   [
+    60,
+    56,
+    "A late bloomer: growth continues steadily, then the spurt comes later."
+   ],
+   [
+    30,
+    68,
+    "An early marker of puberty: the first sign is testicular growth."
+   ],
+   [
+    57,
+    90,
+    "Age 14: by now, testicular growth should have started. [[1]]"
+   ],
+   [
+    20,
+    13,
+    "Height is plotted against age on a growth chart at every visit."
+   ]
+  ],
+  "cap": "Tap a number to read the growth chart."
+ },
+ "check": {
+  "toc": "Is it on time?",
+  "eb": "Is it on time?",
+  "h2": [
+   "Early, usual,",
+   "or late?"
+  ],
+  "type": "track",
+  "intro": [
+   "Tap a stage to see what it means and when to ask for a check."
+  ],
+  "cols": [
+   "Before 9",
+   "9.5 to 14",
+   "After 14",
+   "Teen years"
+  ],
+  "lanes": [
+   {
+    "label": "Testes",
+    "items": [
+     [
+      0,
+      "Early growth",
+      "Testicular growth or other signs before age 9 is early puberty, and is always assessed. [[1]]"
+     ],
+     [
+      1,
+      "Usual start",
+      "Testes begin to grow, on average at about 11.5 years. [[1]]"
+     ],
+     [
+      2,
+      "No growth yet",
+      "No growth to 4 mL by 14 is delayed puberty, worth a visit. [[1]] [[4]]"
+     ],
+     [
+      3,
+      "Testis worries",
+      "A testis that cannot be felt, or a painless lump, needs a check. Sudden pain is an emergency."
+     ]
+    ]
+   },
+   {
+    "label": "Growth",
+    "items": [
+     [
+      1,
+      "Growth spurt",
+      "The spurt in boys comes in mid to late puberty."
+     ],
+     [
+      2,
+      "Falling behind",
+      "Being much shorter than friends after 14 is a common reason to visit."
+     ],
+     [
+      3,
+      "Catch-up",
+      "Late bloomers usually catch up and reach a normal adult height."
+     ]
+    ]
+   },
+   {
+    "label": "Breasts",
+    "items": [
+     [
+      1,
+      "Swelling begins",
+      "A tender lump under one or both nipples is common in puberty. [[3]]"
+     ],
+     [
+      3,
+      "Usually settles",
+      "It usually settles within two years. It is checked if it lasts 18 to 24 months or longer. [[1]] [[3]]"
+     ]
+    ]
+   }
+  ],
+  "hint": "Tap a stage in any row."
+ },
+ "fit": {
+  "toc": "When to visit",
+  "eb": "When to visit",
+  "h2": [
+   "Should my son",
+   "be seen?"
+  ],
+  "intro": "Choose the situation closest to yours.",
+  "cols": [
+   "Worth a visit",
+   "Usually normal, keep watching"
+  ],
+  "opts": [
+   [
+    "yes",
+    "No testis growth at 14",
+    "This meets the definition of delayed puberty. A visit with tests gives a clear answer. [[1]]"
+   ],
+   [
+    "yes",
+    "Signs of puberty before 9",
+    "Early puberty in boys is always assessed. [[1]]"
+   ],
+   [
+    "yes",
+    "Breast swelling for 2 years or more",
+    "Persistent swelling, large size or other changes are worth a check. [[1]] [[3]]"
+   ],
+   [
+    "yes",
+    "A testis cannot be felt",
+    "An undescended testis needs assessment and often treatment."
+   ],
+   [
+    "no",
+    "Breast lump for a few months at 13",
+    "Very common in puberty, in nearly half of boys, and usually settles. [[3]]"
+   ],
+   [
+    "no",
+    "Shorter than friends at 12, healthy",
+    "Many boys start later and catch up. A growth check is reassuring if worried."
+   ]
+  ]
+ },
+ "tests": {
+  "toc": "Tests",
+  "eb": "Tests",
+  "h2": [
+   "A gentle,",
+   "thorough check."
+  ],
+  "intro": "Most boys need only the first two. Tests are added when the history or examination call for them.",
+  "cards": [
+   [
+    "act",
+    "Growth measurement",
+    "10 minutes",
+    "Height, weight and growth rate plotted on a chart, with parents' heights for comparison."
+   ],
+   [
+    "steth",
+    "Examination",
+    "10 minutes",
+    "A private, respectful check of pubertal stage and testis size, with a parent or chaperone present."
+   ],
+   [
+    "eye",
+    "Bone age",
+    "Hand x-ray",
+    "Shows how much growing time is left, which helps tell a late bloomer from other causes. [[1]]"
+   ],
+   [
+    "drop",
+    "Morning blood tests",
+    "If needed",
+    "LH, FSH, testosterone, thyroid and prolactin, taken early in the morning. [[2]]"
+   ]
+  ]
+ },
+ "procedure": {
+  "toc": "The visit",
+  "eb": "The visit",
+  "h2": [
+   "A puberty visit,",
+   "step by step."
+  ],
+  "intro": "Visits are relaxed and private, with time for the boy and the parents to ask questions.",
+  "steps": [
+   [
+    "Height and weight plotted",
+    "Growth is plotted on a chart, and past measurements are added if you bring them."
+   ],
+   [
+    "Size checked against beads",
+    "Testis size is compared with a string of small oval beads called an orchidometer. 4 mL marks the start of puberty. [[1]]"
+   ],
+   [
+    "Bone age x-ray of the hand",
+    "A single low-dose x-ray of the hand shows how mature the bones are. [[1]]"
+   ],
+   [
+    "Morning hormone tests",
+    "LH, FSH, testosterone and other hormones if needed, early in the morning. [[2]]"
+   ],
+   [
+    "A plan, often just watching",
+    "Most boys need only reassurance and a follow-up. Some boys over 14 are offered a short course of testosterone to start puberty. [[1]]"
+   ],
+   [
+    "Growth followed over time",
+    "Regular checks confirm that puberty is progressing as expected."
+   ]
+  ]
+ },
+ "results": {
+  "toc": "What we find",
+  "eb": "What we find",
+  "h2": [
+   "Most worries",
+   "have simple answers."
+  ],
+  "charts": [
+   {
+    "type": "bars",
+    "title": "Causes of delayed puberty",
+    "sub": "Share of cases in a referral series.",
+    "rows": [
+     [
+      "Late bloomer (constitutional)",
+      "53",
+      "53%"
+     ],
+     [
+      "Temporary, illness or diet",
+      "19",
+      "19%"
+     ],
+     [
+      "Testis cause",
+      "13",
+      "13%"
+     ],
+     [
+      "Brain or pituitary cause",
+      "12",
+      "12%"
+     ]
+    ],
+    "src": "Pediatric Endocrine Society. [[2]]"
+   },
+   {
+    "type": "dots",
+    "n": 5,
+    "title": "Nearly half of boys",
+    "sub": "get breast swelling during puberty, and it usually settles within two years.",
+    "src": "British Society for Paediatric Endocrinology and Diabetes. [[3]]"
+   }
+  ],
+  "paras": [
+   "When puberty is simply late, the outlook is excellent. Late bloomers usually go through normal puberty and reach a normal adult height. For a boy over 14 who is distressed by being behind his friends, a short course of testosterone can kick-start puberty, after which his own body usually takes over. [[1]]",
+   "When a cause is found, such as a hormone problem in the brain or the testes, treatment is planned with the family and continues through the teenage years. Early puberty in boys is assessed with blood tests and usually a brain scan, because a cause is more often found than in girls. [[1]]",
+   "Pubertal breast swelling usually settles on its own. Reassurance is often the main treatment, with a check if it lasts beyond 18 to 24 months or is large. [[1]] [[3]]",
+   "A visit can also help a boy who is simply worried. Many teenagers compare themselves with friends and feel something is wrong. Seeing their own growth chart, and hearing from a doctor that their timetable is normal, often brings real relief to both the boy and his parents."
+  ],
+  "risklabels": [
+   "Very common",
+   "Needs follow-up",
+   "Needs urgent care"
+  ],
+  "risks": [
+   [
+    "Late bloomer, catches up",
+    "Breast swelling in puberty [[3]]"
+   ],
+   [
+    "No testis growth by 14 [[1]]",
+    "Signs of puberty before 9 [[1]]",
+    "A testis that cannot be felt"
+   ],
+   [
+    "Sudden severe pain in a testis",
+    "A hard lump in a testis"
+   ]
+  ]
+ },
+ "recovery": {
+  "toc": "Follow-up",
+  "eb": "Follow-up",
+  "h2": [
+   "Following",
+   "growth over time."
+  ],
+  "intro": "Most boys need only a few visits.",
+  "miles": [
+   [
+    "First visit",
+    "Growth, examination and a plan"
+   ],
+   [
+    "Every 4 to 6 months",
+    "Growth and puberty stage rechecked"
+   ],
+   [
+    "Teen years",
+    "Visits continue until puberty is clearly on track"
+   ]
+  ]
+ },
+ "faq": {
+  "toc": "Questions",
+  "qs": [
+   [
+    "My son is the shortest in his class. Should I worry?",
+    "Not necessarily. Many boys start puberty later and catch up. A growth check shows whether he is growing at a healthy rate."
+   ],
+   [
+    "Will my son be examined?",
+    "A brief, respectful examination is needed to check pubertal stage, with a parent or chaperone present. He can ask to stop at any time."
+   ],
+   [
+    "Is breast swelling in boys a sign of a hormone problem?",
+    "Usually not. It affects nearly half of boys in puberty and usually settles within two years. [[3]]"
+   ],
+   [
+    "Does testosterone treatment for late puberty stunt growth?",
+    "A short, low-dose course used to start puberty is designed to support normal growth, and is monitored closely. [[1]]"
+   ],
+   [
+    "What if one testis cannot be felt?",
+    "It may be undescended or retractile. A doctor should check, as an undescended testis usually needs treatment."
+   ],
+   [
+    "Can puberty start too early in boys?",
+    "Yes. Signs before age 9 are early and are always assessed. [[1]]"
+   ],
+   [
+    "Do we need a referral?",
+    "No. You can book directly. Bring any past height measurements you have."
+   ],
+   [
+    "Will the visit be private?",
+    "Yes. Teenagers can talk to the doctor alone for part of the visit if they wish."
+   ]
+  ],
+  "src": [
+   [
+    "Klein DA and colleagues, Disorders of puberty: an approach to diagnosis and management",
+    "https://www.aafp.org/afp/2017/1101/p590",
+    "American Family Physician, 2017."
+   ],
+   [
+    "Pediatric Endocrine Society, Child with suspected delayed puberty",
+    "https://pedsendo.org/clinical-resource/child-with-suspected-delayed-puberty/",
+    "referral guide, revised 2020."
+   ],
+   [
+    "British Society for Paediatric Endocrinology and Diabetes, Pubertal gynaecomastia",
+    "https://www.bsped.org.uk/media/bs3nmqjj/pubertal-gynaecomastia-leaflet-2022.pdf",
+    "patient leaflet, 2022."
+   ],
+   [
+    "Merck Manual, Delayed puberty",
+    "https://www.merckmanuals.com/home/children-s-health-issues/hormonal-disorders-in-children/delayed-puberty",
+    "consumer version."
+   ]
+  ]
+ },
+ "related": [
+  [
+   "mens-health.html",
+   "Service hub",
+   "Men's health at Androcare",
+   "Back to the overview",
+   false
+  ],
+  [
+   "low-testosterone.html",
+   "Treatment guide",
+   "Low testosterone",
+   "Read the guide",
+   false
+  ],
+  [
+   "cosmetic-circumcision-preputioplasty.html",
+   "Treatment guide",
+   "Tight foreskin",
+   "Read the guide",
+   false
+  ]
+ ],
+ "cta": {
+  "h2": [
+   "Peace of mind,",
+   "one visit away."
+  ],
+  "lede": "Bring any past height records. The visit is relaxed, private and focused on your son. WhatsApp opens with your message written for you.",
+  "wa": "Hello Androcare, I would like to book a puberty clinic visit for my son.",
+  "emerg": "Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the nearest emergency department."
+ }
+}

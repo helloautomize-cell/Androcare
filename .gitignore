@@ -1,0 +1,38 @@
+# dependencies and build output
+node_modules/
+.next/
+out/
+.vercel/
+
+# local environment and secrets
+.env*
+!.env.example
+
+# compiler and runtime caches
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+*.log
+
+# local editor and workspace configuration
+AGENTS.md
+CLAUDE.md
+.devin/
+.claude/
+.windsurf/
+.cursor/
+
+# local audits, QA output, prompts and scratch material
+audit*/
+test-results/
+qa/
+tmp*/
+prompts/
+app/dev/
+_archive/
+_reference/
+image-meta/
+image-source/
+resources/docs/
+design/
+*.zip

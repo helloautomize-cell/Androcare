@@ -1,0 +1,10 @@
+/* TEAM */
+Clinic: Androcare Andrology and Men's Health Institute
+Doctor: Dr. G. Rahul Reddy, Consultant Microsurgical Andrologist
+Location: Jubilee Hills, Hyderabad, India
+
+/* SITE */
+Built and marketed by: Automize Media Labs
+Site: https://www.automizemedialabs.com/
+Language: English (India)
+Last update: 2026-12-01

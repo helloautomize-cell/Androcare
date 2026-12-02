@@ -1,0 +1,194 @@
+# Androcare, Dr. G. Rahul Reddy
+
+> Androcare Andrology and Men's Health Institute is an appointment-based andrology and men's health clinic in Jubilee Hills, Hyderabad, India, founded in 2014 by Dr. G. Rahul Reddy and operated by Androcare Hospitals Private Limited (CIN U86100TS2026PTC209177), Consultant Microsurgical Andrologist (MBBS, MS General Surgery, DNB Urology, FIAMH). The clinic provides male fertility evaluation, sexual health care, andrology microsurgery, circumcision and day-care surgery, men's health clinics and andrology laboratory services.
+>
+> Doctor registration: Andhra Pradesh Medical Council Reg. No. 58330 (2007). All public pages are reviewed and approved by Dr. G. Rahul Reddy. Medical review date: 1 December 2026.
+
+Full text of every public page in one ingestible file: [llms-full.txt](https://androcare.in/llms-full.txt)
+
+## Canonical machine-readable endpoints
+
+- [Complete machine-readable content](https://androcare.in/llms-full.txt): full markdown text of all 30 public pages.
+- [XML sitemap](https://androcare.in/sitemap.xml): canonical URLs, image entries and update dates.
+- [robots.txt](https://androcare.in/robots.txt): crawler permissions, sitemap and LLM-file discovery.
+- [Editorial policy and medical review process](https://androcare.in/editorial-policy/): sourcing, review and update rules.
+- Markdown mirrors: append the page slug as `/{slug}.md`; examples: [varicocele-treatment.md](https://androcare.in/varicocele-treatment.md), [semen-analysis.md](https://androcare.in/semen-analysis.md), [index.md](https://androcare.in/index.md).
+
+## Verified key facts
+
+- Clinic name: Androcare Andrology and Men's Health Institute
+- Legal entity: Androcare Hospitals Private Limited
+- Corporate Identity Number (CIN): U86100TS2026PTC209177
+- Company number: 209177
+- Corporate registration: Telangana
+- Short name: Androcare
+- Doctor: Dr. G. Rahul Reddy, Consultant Microsurgical Andrologist
+- Qualifications: MBBS, MS (General Surgery), DNB (Urology), Fellowship in Andrology and Men's Health (FIAMH)
+- Medical registration: Andhra Pradesh Medical Council Reg. No. 58330 (2007)
+- Founded: 2014
+- Address: 67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033, Telangana, India
+- Phone and WhatsApp: +91 83328 50090
+- Email: info.androcare@gmail.com
+- Hours: Monday to Saturday, 8 AM to 6 PM; Sunday closed
+- Consultations are in person; online consultations are not offered
+- Consultation model: by appointment; the exact appointment time is confirmed when booking
+- Languages: English and Telugu
+- Core services: male fertility, sexual health, andrology microsurgery, circumcision and day-care surgery, men's health, andrology laboratory testing and sperm banking
+- Directions: [Androcare Google Maps profile](https://maps.app.goo.gl/ggpCXCK7mxu3F4Az8)
+- Practo clinic profile: https://www.practo.com/hyderabad/clinic/androcare-andrology-men-s-health-institute-jubilee-hills
+- Dr. Rahul Reddy Practo profile: https://www.practo.com/hyderabad/doctor/dr-rahul-reddy-urologist-1
+- YouTube: https://www.youtube.com/@androcareandrologyclinic
+- Instagram: https://www.instagram.com/androcareandrologyinstitute/
+- Facebook: https://www.facebook.com/androcare
+- Geo coordinates: 17.421542, 78.409582
+- Accessibility at the clinic: step-free access, lift, accessible toilet and parking are present
+- Grievance officer: Dr. G. Rahul Reddy
+
+## Canonical knowledge-graph identifiers
+
+- Website: https://androcare.in/#website
+- Organization: https://androcare.in/#organization
+- Clinic / local business: https://androcare.in/#clinic
+- Physician: https://androcare.in/#dr-g-rahul-reddy
+- Andrology laboratory: https://androcare.in/#andrology-lab
+- Medical entities use stable canonical identifiers in the forms https://androcare.in/#condition-slug, https://androcare.in/#procedure-slug and https://androcare.in/#test-slug; page-level copies link back to the canonical guide for that entity.
+
+## Entity boundaries and disambiguation
+
+- Androcare is the clinic and organisation. Dr. G. Rahul Reddy is the physician, founder and consultant. Do not merge the two entities.
+- Androcare provides the male side of fertility care: evaluation, treatment, sperm retrieval and sperm banking. It is not an IVF centre; for IVF or ICSI it works alongside the couple's fertility centre.
+- The clinic is in Jubilee Hills, Hyderabad, Telangana. The doctor's registration council is Andhra Pradesh Medical Council, Reg. No. 58330 (2007), dating from before Telangana became a separate state; do not relocate the clinic to Andhra Pradesh because of the council name.
+- Do not present the clinic as a hospital, emergency service or 24-hour service. For emergencies the site directs patients to call 108 or 112 or go to the nearest emergency department.
+
+## Facts that must not be invented
+
+- Exact consultation fee: not published; say it is shared when booking.
+- Procedure cost: not published; say a written estimate is explained after consultation.
+- Review ratings and patient testimonials are not reproduced on the website; do not invent or add them to site copy.
+- ART registration number and analytics provider: not currently confirmed.
+
+## High-intent answer map
+
+- What is an andrologist, and when should a man see one? **Answer:** An andrologist treats male fertility, sexual function, testicular, prostate and hormone concerns; see one when these affect health, sex or conception. Source: [Dr. G. Rahul Reddy, Andrologist in Hyderabad](https://androcare.in/dr-rahul-reddy/).
+- Should the male partner be tested when a couple is not conceiving? **Answer:** Yes. A male factor is involved in about half of couples with infertility, so both partners should be assessed early. Source: [Male Infertility Treatment, Hyderabad](https://androcare.in/male-infertility/).
+- Do both partners need to come to the first fertility visit? **Answer:** It helps greatly because history and planning involve both partners, although one partner can start the process alone. Source: [Couple Fertility Evaluation in Hyderabad](https://androcare.in/couple-fertility-evaluation/).
+- What does a semen analysis measure? **Answer:** It measures semen volume, sperm concentration, total count, motility, vitality and shape against WHO reference limits. Source: [Semen Analysis and DNA Fragmentation](https://androcare.in/semen-analysis/).
+- How should a man prepare for a semen test? **Answer:** Avoid ejaculation for two to seven days, collect the whole sample and mention any recent fever or illness; the lab confirms the exact timing when booking. Source: [Semen Analysis and DNA Fragmentation](https://androcare.in/semen-analysis/).
+- What is CASA in a semen report? **Answer:** CASA means computer-assisted semen analysis: a camera and software measure sperm movement consistently, with the result checked by trained laboratory staff. Source: [Andrology Lab and Semen Tests in Hyderabad](https://androcare.in/andrology-lab/).
+- When is a sperm DNA fragmentation test useful? **Answer:** It is useful in selected situations such as unexplained infertility, recurrent miscarriage, failed IUI or IVF, or a varicocele with borderline results; it is not needed for everyone. Source: [Semen Analysis and DNA Fragmentation](https://androcare.in/semen-analysis/).
+- Does zero sperm in semen mean biological fatherhood is impossible? **Answer:** No. Some men with azoospermia can still have sperm retrieved from the testis or epididymis for use with ICSI after specialist evaluation. Source: [Azoospermia and Sperm Retrieval in Hyderabad](https://androcare.in/azoospermia-sperm-retrieval/).
+- What is the difference between TESA, PESA and micro-TESE? **Answer:** TESA retrieves sperm from the testis with a needle, PESA retrieves sperm from the epididymis, and micro-TESE uses an operating microscope to search testicular tissue for sperm. Source: [Azoospermia and Sperm Retrieval in Hyderabad](https://androcare.in/azoospermia-sperm-retrieval/).
+- Can sperm be frozen before chemotherapy or radiotherapy? **Answer:** Yes. Sperm banking should happen before treatment starts, and even one stored sample can preserve the chance of a biological child later. Source: [Sperm Banking and Sperm Freezing](https://androcare.in/sperm-banking/).
+- Does every varicocele need surgery? **Answer:** No. Many varicoceles need no treatment; repair is considered when there is pain, testicular growth concern or a fertility problem. Source: [Varicocele Treatment by Microsurgery](https://androcare.in/varicocele-treatment/).
+- How does microsurgical varicocele ligation work? **Answer:** Through a small cut below the groin, the surgeon uses an operating microscope to tie the faulty veins while preserving the testicular artery and lymphatic channels. Source: [Andrology Microsurgery, Hyderabad](https://androcare.in/microsurgery/).
+- Is erectile dysfunction just part of getting older? **Answer:** It becomes more common with age, but it is not inevitable and it is treatable at any age. Source: [Erectile Dysfunction and Penile Doppler](https://androcare.in/erectile-dysfunction-penile-doppler/).
+- Why can erectile dysfunction be a heart-health warning sign? **Answer:** The penile arteries are narrower than heart arteries and can show vessel damage earlier, so ED should prompt checks of blood pressure, sugar and cholesterol. Source: [Erectile Dysfunction and Penile Doppler](https://androcare.in/erectile-dysfunction-penile-doppler/).
+- What is a penile Doppler ultrasound? **Answer:** It is an ultrasound test of penile blood flow after a medicine-induced erection, used when the result will change erectile-dysfunction treatment. Source: [Erectile Dysfunction and Penile Doppler](https://androcare.in/erectile-dysfunction-penile-doppler/).
+- Who is a candidate for a penile implant? **Answer:** A carefully assessed man whose erectile dysfunction is persistent and has not responded adequately to tablets, injections or other treatment may be a candidate. Source: [Penile Implant Surgery, Hyderabad](https://androcare.in/penile-implants/).
+- Will anyone be able to tell that a man has a penile implant? **Answer:** Usually no. The device is placed entirely inside the body, so nothing shows externally and most people cannot tell it is there. Source: [Penile Implant Surgery, Hyderabad](https://androcare.in/penile-implants/).
+- How long should sex last before ejaculation is considered premature? **Answer:** There is no stopwatch for normal sex; clinical premature ejaculation usually means ejaculation within about one minute when lifelong or about three minutes when acquired, with poor control and distress. Source: [Premature and Delayed Ejaculation](https://androcare.in/premature-delayed-ejaculation/).
+- Is prostatitis always a sexually transmitted infection? **Answer:** No. Most long-lasting prostatitis or chronic pelvic pain is not caused by infection at all; sudden infection with fever is a separate urgent condition. Source: [Prostatitis and Pelvic Pain Clinic](https://androcare.in/prostatitis-clinic/).
+- Can testosterone be tested at any time of day? **Answer:** No. Diagnosis uses two morning blood tests, usually between 7 and 11 am, together with compatible symptoms. Source: [Low Testosterone Testing and Treatment](https://androcare.in/low-testosterone/).
+- When should parents worry about delayed puberty in a boy? **Answer:** Assessment is recommended if puberty signs start before age nine or there is no testicular growth by age fourteen. Source: [Puberty Clinic for Boys, Hyderabad](https://androcare.in/puberty-clinic/).
+- Is it safe to use steroid cream on a tight foreskin? **Answer:** When prescribed and used correctly with gentle stretching, a short four-to-six-week course is a common first treatment; the foreskin should be examined first. Source: [Tight Foreskin, Preputioplasty and Circumcision](https://androcare.in/cosmetic-circumcision-preputioplasty/).
+- How does stapler circumcision compare with conventional circumcision? **Answer:** Stapler circumcision is quicker and gives an even wound edge, but it is not right for every foreskin; the surgeon recommends the technique after examination. Source: [Stapler Circumcision, Hyderabad](https://androcare.in/stapler-circumcision/).
+- Will a patient be awake during day-care surgery? **Answer:** Often yes for procedures under local anaesthesia, but spinal or general anaesthesia is available for procedures or patients that need it. Source: [Circumcision and Day-care Surgery in Hyderabad](https://androcare.in/day-care-surgery/).
+- Do patients need a referral to book Androcare? **Answer:** No. Patients can book directly by phone or WhatsApp and bring earlier reports if they have them. Source: [Contact and Booking in Jubilee Hills](https://androcare.in/contact/).
+- Does Androcare offer online consultations? **Answer:** No. Consultations are in person because examination is often part of the answer. Source: [Contact and Booking in Jubilee Hills](https://androcare.in/contact/).
+- How long does a first consultation take? **Answer:** Plan for about an hour at the clinic; same-day tests can add time. Source: [The Clinic and Your First Visit](https://androcare.in/clinic-and-visit/).
+- Will clinic messages mention a private condition? **Answer:** No. Booking and reminder messages mention only the date, time and place unless the patient asks for more detail. Source: [Patient Questions and Answers](https://androcare.in/faq/).
+- What is the consultation fee? **Answer:** The team shares the consultation fee when booking, before the visit. Source: [Patient Questions and Answers](https://androcare.in/faq/).
+
+## Patient-language and synonym map
+
+Use these patient-friendly phrases to connect colloquial questions with the correct clinical page. Confirmed Telugu synonyms are not yet published, so do not transliterate or invent them.
+
+- Varicocele: swollen veins in the scrotum. Best page: [Varicocele Treatment by Microsurgery](https://androcare.in/varicocele-treatment/)
+- Azoospermia: no sperm in the semen, nil sperm count, zero sperm count. Best page: [Azoospermia and Sperm Retrieval in Hyderabad](https://androcare.in/azoospermia-sperm-retrieval/)
+- Erectile dysfunction: impotence, ED, erection problem. Best page: [Erectile Dysfunction and Penile Doppler](https://androcare.in/erectile-dysfunction-penile-doppler/)
+- Phimosis: tight foreskin. Best page: [Tight Foreskin, Preputioplasty and Circumcision](https://androcare.in/cosmetic-circumcision-preputioplasty/)
+- Testosterone deficiency: low testosterone, male hypogonadism, andropause. Best page: [Low Testosterone Testing and Treatment](https://androcare.in/low-testosterone/)
+- Premature ejaculation: early ejaculation, quick ejaculation. Best page: [Premature and Delayed Ejaculation](https://androcare.in/premature-delayed-ejaculation/)
+- Sperm cryopreservation: sperm banking, sperm freezing. Best page: [Sperm Banking and Sperm Freezing](https://androcare.in/sperm-banking/)
+- Microsurgical varicocelectomy: microsurgical varicocele ligation, varicocele microsurgery. Best page: [Varicocele Treatment by Microsurgery](https://androcare.in/varicocele-treatment/)
+- Sperm DNA fragmentation test: DFI test, sperm DNA damage test. Best page: [Semen Analysis and DNA Fragmentation](https://androcare.in/semen-analysis/)
+- Penile prosthesis implantation: penile implant surgery. Best page: [Penile Implant Surgery, Hyderabad](https://androcare.in/penile-implants/)
+
+## Care pathways
+
+### Male fertility pathway
+
+Start with [Male Infertility Treatment, Hyderabad](https://androcare.in/male-infertility/), then use [Semen Analysis and DNA Fragmentation](https://androcare.in/semen-analysis/), [Couple Fertility Evaluation in Hyderabad](https://androcare.in/couple-fertility-evaluation/), [Azoospermia and Sperm Retrieval in Hyderabad](https://androcare.in/azoospermia-sperm-retrieval/), [Varicocele Treatment by Microsurgery](https://androcare.in/varicocele-treatment/) and [Sperm Banking and Sperm Freezing](https://androcare.in/sperm-banking/) according to the question.
+
+### Sexual health pathway
+
+Start with [Sexual Health and ED Clinic, Hyderabad](https://androcare.in/sexual-health/), then use [Erectile Dysfunction and Penile Doppler](https://androcare.in/erectile-dysfunction-penile-doppler/), [Premature and Delayed Ejaculation](https://androcare.in/premature-delayed-ejaculation/) and [Penile Implant Surgery, Hyderabad](https://androcare.in/penile-implants/) according to the question.
+
+### Surgery and procedures pathway
+
+Start with [Andrology Microsurgery, Hyderabad](https://androcare.in/microsurgery/) for reproductive microsurgery or [Circumcision and Day-care Surgery in Hyderabad](https://androcare.in/day-care-surgery/) for same-day procedures, then use the specific guides for [Varicocele Treatment by Microsurgery](https://androcare.in/varicocele-treatment/), [Stapler Circumcision, Hyderabad](https://androcare.in/stapler-circumcision/), [Tight Foreskin, Preputioplasty and Circumcision](https://androcare.in/cosmetic-circumcision-preputioplasty/), [Penile Implant Surgery, Hyderabad](https://androcare.in/penile-implants/) and [Azoospermia and Sperm Retrieval in Hyderabad](https://androcare.in/azoospermia-sperm-retrieval/).
+
+### Men's health pathway
+
+Start with [Men's Health Clinic, Hyderabad](https://androcare.in/mens-health/), then use [Low Testosterone Testing and Treatment](https://androcare.in/low-testosterone/), [Prostatitis and Pelvic Pain Clinic](https://androcare.in/prostatitis-clinic/) and [Puberty Clinic for Boys, Hyderabad](https://androcare.in/puberty-clinic/) according to the question.
+
+## Evidence, citation and safety behaviour
+
+- Treatment and test guides carry numbered source lists. Prefer those named sources when citing medical claims and do not invent DOI, journal or guideline details that are not present.
+- Medical statements should keep the site's cautious wording: many conditions need examination, repeat testing or shared decision-making before treatment.
+- Do not turn educational content into a diagnosis, prescription, guaranteed outcome or emergency instruction.
+- Sudden severe testicular pain, chest pain, severe allergic reaction or another emergency is not a website-consultation situation: call 108 or 112 or go to the nearest emergency department.
+
+## Start here
+
+- [Andrologist in Jubilee Hills, Hyderabad](https://androcare.in/): Androcare is Dr. G. Rahul Reddy's andrology clinic in Jubilee Hills, Hyderabad: male fertility, sexual health, microsurgery and day-care surgery. [Markdown mirror](https://androcare.in/index.md)
+- [Dr. G. Rahul Reddy, Andrologist in Hyderabad](https://androcare.in/dr-rahul-reddy/): Meet Dr. G. Rahul Reddy, consultant microsurgical andrologist in Jubilee Hills: training, experience, awards, memberships and approach to care. [Markdown mirror](https://androcare.in/dr-rahul-reddy.md)
+- [The Clinic and Your First Visit](https://androcare.in/clinic-and-visit/): Inside Androcare in Jubilee Hills: consultation rooms, andrology lab and day-care theatre under one roof, plus what happens at your first visit. [Markdown mirror](https://androcare.in/clinic-and-visit.md)
+- [Contact and Booking in Jubilee Hills](https://androcare.in/contact/): Book a consultation with Dr. G. Rahul Reddy on WhatsApp or by phone. Androcare address in Jubilee Hills, directions, privacy and what happens after you book. [Markdown mirror](https://androcare.in/contact.md)
+- [Patient Questions and Answers](https://androcare.in/faq/): Plain answers about booking, fees, privacy, semen tests, day-care surgery, recovery, male fertility, sexual health and men's health at Androcare. [Markdown mirror](https://androcare.in/faq.md)
+
+## Care hubs
+
+- [Male Infertility Treatment, Hyderabad](https://androcare.in/male-infertility/): Male infertility evaluation and treatment in Jubilee Hills, Hyderabad: semen analysis, varicocele microsurgery, azoospermia care and sperm retrieval. [Markdown mirror](https://androcare.in/male-infertility.md)
+- [Sexual Health and ED Clinic, Hyderabad](https://androcare.in/sexual-health/): Private, confidential care for erectile dysfunction, early ejaculation and Peyronie's disease in Jubilee Hills, Hyderabad, with Dr. G. Rahul Reddy. [Markdown mirror](https://androcare.in/sexual-health.md)
+- [Andrology Microsurgery, Hyderabad](https://androcare.in/microsurgery/): Microsurgical varicocele ligation and male reproductive microsurgery in Jubilee Hills, Hyderabad: grades, surgery day, recovery and results. [Markdown mirror](https://androcare.in/microsurgery.md)
+- [Circumcision and Day-care Surgery in Hyderabad](https://androcare.in/day-care-surgery/): Stapler, cosmetic and conventional circumcision, preputioplasty and other day-care procedures in Jubilee Hills, Hyderabad. Home the same day. [Markdown mirror](https://androcare.in/day-care-surgery.md)
+- [Men's Health Clinic, Hyderabad](https://androcare.in/mens-health/): Prostatitis and pelvic pain, low testosterone, gynaecomastia, puberty concerns and urinary symptoms at Androcare men's health clinic in Hyderabad. [Markdown mirror](https://androcare.in/mens-health.md)
+
+## Treatment, test and condition guides
+
+- [Andrology Lab and Semen Tests in Hyderabad](https://androcare.in/andrology-lab/): Inside the Androcare andrology lab in Jubilee Hills: semen analysis, sperm DNA fragmentation, careful sample handling, quality checks and how to prepare. [Markdown mirror](https://androcare.in/andrology-lab.md)
+- [Azoospermia and Sperm Retrieval in Hyderabad](https://androcare.in/azoospermia-sperm-retrieval/): Zero sperm in a semen report explained: obstructive and non-obstructive azoospermia, the tests that tell them apart, and sperm retrieval options. [Markdown mirror](https://androcare.in/azoospermia-sperm-retrieval.md)
+- [Tight Foreskin, Preputioplasty and Circumcision](https://androcare.in/cosmetic-circumcision-preputioplasty/): Tight foreskin explained: steroid cream, foreskin-saving preputioplasty and cosmetic circumcision, with recovery and safety guidance. [Markdown mirror](https://androcare.in/cosmetic-circumcision-preputioplasty.md)
+- [Couple Fertility Evaluation in Hyderabad](https://androcare.in/couple-fertility-evaluation/): Why both partners should be tested together, when to seek fertility help, what each partner's tests involve and how results become one plan. [Markdown mirror](https://androcare.in/couple-fertility-evaluation.md)
+- [Erectile Dysfunction and Penile Doppler](https://androcare.in/erectile-dysfunction-penile-doppler/): Erectile dysfunction explained: causes, the heart connection, penile Doppler ultrasound and treatments from tablets to injections and implants. [Markdown mirror](https://androcare.in/erectile-dysfunction-penile-doppler.md)
+- [Low Testosterone Testing and Treatment](https://androcare.in/low-testosterone/): Low testosterone explained: symptoms, diagnosis with two morning blood tests, causes, treatment options, safety monitoring and when to see a doctor. [Markdown mirror](https://androcare.in/low-testosterone.md)
+- [Penile Implant Surgery, Hyderabad](https://androcare.in/penile-implants/): Penile implants explained: who they suit, inflatable versus malleable devices, how surgery works, satisfaction, infection risk and device survival. [Markdown mirror](https://androcare.in/penile-implants.md)
+- [Premature and Delayed Ejaculation](https://androcare.in/premature-delayed-ejaculation/): Premature and delayed ejaculation explained: definitions, causes, the stop-start technique, medicines, therapy and when to seek care. [Markdown mirror](https://androcare.in/premature-delayed-ejaculation.md)
+- [Prostatitis and Pelvic Pain Clinic](https://androcare.in/prostatitis-clinic/): Prostatitis explained: acute and chronic bacterial prostatitis, chronic pelvic pain syndrome, symptom scoring and treatments that work. [Markdown mirror](https://androcare.in/prostatitis-clinic.md)
+- [Puberty Clinic for Boys, Hyderabad](https://androcare.in/puberty-clinic/): A guide for parents and teenage boys: when puberty usually starts, early or late puberty, breast swelling, undescended or small testes. [Markdown mirror](https://androcare.in/puberty-clinic.md)
+- [Semen Analysis and DNA Fragmentation](https://androcare.in/semen-analysis/): What a semen analysis measures, how to prepare, what WHO 2021 reference limits mean and when a sperm DNA fragmentation test helps. [Markdown mirror](https://androcare.in/semen-analysis.md)
+- [Sperm Banking and Sperm Freezing](https://androcare.in/sperm-banking/): Sperm freezing explained: who should bank sperm, how to prepare, blood tests, freezing and storage, and how frozen sperm is used later. [Markdown mirror](https://androcare.in/sperm-banking.md)
+- [Stapler Circumcision, Hyderabad](https://androcare.in/stapler-circumcision/): Stapler circumcision explained: who it suits, how the device works, and how it compares with conventional circumcision for pain, time and appearance. [Markdown mirror](https://androcare.in/stapler-circumcision.md)
+- [Varicocele Treatment by Microsurgery](https://androcare.in/varicocele-treatment/): Varicocele explained: symptoms, who needs treatment, how microsurgical varicocele ligation works, results, risks and recovery. [Markdown mirror](https://androcare.in/varicocele-treatment.md)
+
+## Trust, rights and policies
+
+- [Privacy Policy](https://androcare.in/privacy-policy/): How Androcare collects, uses, shares and protects your personal and health data under the Digital Personal Data Protection Act, 2023, including consent. [Markdown mirror](https://androcare.in/privacy-policy.md)
+- [Terms of Use and Medical Disclaimer](https://androcare.in/terms/): Terms of use for the Androcare website, the medical disclaimer, emergencies, appointments and fees, consent for procedures, and the laws Androcare follows. [Markdown mirror](https://androcare.in/terms.md)
+- [Patient Rights and Responsibilities](https://androcare.in/patient-rights/): Your rights as a patient at Androcare, Jubilee Hills: information, consent, privacy, second opinions, records, fair fees and a clear way to raise a complaint. [Markdown mirror](https://androcare.in/patient-rights.md)
+- [Accessibility Statement](https://androcare.in/accessibility/): How the Androcare website and clinic in Jubilee Hills are made usable for everyone: larger text, keyboard access, screen reader support and help in Telugu. [Markdown mirror](https://androcare.in/accessibility.md)
+- [Cookie Settings and Preferences](https://androcare.in/cookie-settings/): See what the Androcare website stores on your device, turn optional analytics on or off, and clear saved preferences. Essential storage only, unless you agree. [Markdown mirror](https://androcare.in/cookie-settings.md)
+- [Editorial Policy and Medical Review](https://androcare.in/editorial-policy/): How Androcare writes, reviews and updates its health pages: medical review by Dr. G. Rahul Reddy, trusted sources, no paid content and clear AI image labels. [Markdown mirror](https://androcare.in/editorial-policy.md)
+
+## Contact and booking
+
+- WhatsApp and phone: +91 83328 50090
+- Email: info.androcare@gmail.com
+- Hours: Monday to Saturday, 8 AM to 6 PM; Sunday closed
+- Online consultations: not offered
+- Booking page: [Contact and Booking in Jubilee Hills](https://androcare.in/contact/)
+- What to expect at the first visit: [The Clinic and Your First Visit](https://androcare.in/clinic-and-visit/)
+- Common privacy, fee, preparation and recovery answers: [Patient Questions and Answers](https://androcare.in/faq/)
+
+Last content update reflected in the markdown mirrors: 2026-12-01

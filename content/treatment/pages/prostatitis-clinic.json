@@ -1,0 +1,572 @@
+{
+ "title": "Prostatitis and Chronic Pelvic Pain Treatment in Hyderabad | Androcare",
+ "meta": "Prostatitis explained: acute and chronic bacterial prostatitis, chronic pelvic pain syndrome, the symptom score doctors use, and treatments that work, from antibiotics to pelvic floor physiotherapy. Jubilee Hills, Hyderabad.",
+ "hub": [
+  "mens-health.html",
+  "Men's health"
+ ],
+ "crumb": "Prostatitis",
+ "h1": [
+  "Prostatitis and",
+  "pelvic pain clinic"
+ ],
+ "dek": "Prostatitis is not one disease. A sudden infection with fever needs antibiotics fast. Long-lasting pain in the pelvis, the most common form, is rarely an infection at all, and it responds best to a plan built around your own symptoms.",
+ "read": 9,
+ "glance": [
+  [
+   "users",
+   "How common",
+   "1.8 to 8.2% of men in their lifetime [[1]]"
+  ],
+  [
+   "clock",
+   "Chronic",
+   "Symptoms for 3 months or longer [[2]]"
+  ],
+  [
+   "clip",
+   "Symptom score",
+   "NIH-CPSI questionnaire [[1]]"
+  ],
+  [
+   "check",
+   "Response",
+   "A 6-point drop in the score [[1]]"
+  ],
+  [
+   "shield",
+   "Approach",
+   "Treatment matched to your symptoms [[3]]"
+  ]
+ ],
+ "wa": "Hello Androcare, I would like to ask about prostatitis or pelvic pain.",
+ "ask": "Ask privately",
+ "quick": {
+  "cards": [
+   [
+    "drop",
+    "What it is",
+    "Inflammation or pain linked with the prostate, the gland below the bladder. Between 1.8 and 8.2% of men experience it at some point in their lives. [[1]]"
+   ],
+   [
+    "route",
+    "Four types",
+    "Acute bacterial, chronic bacterial, chronic pelvic pain syndrome, and inflammation found without symptoms. Chronic pelvic pain syndrome makes up over 90% of chronic cases. [[1]]"
+   ],
+   [
+    "pill",
+    "What helps",
+    "Antibiotics for proven infection. For pelvic pain syndrome, a mix of medicines, pelvic floor physiotherapy, acupuncture and support, matched to symptoms. [[3]]"
+   ],
+   [
+    "check",
+    "The outcome",
+    "Progress is measured with a symptom score, where a 6-point fall counts as a real improvement. [[1]] Most men improve with a structured plan."
+   ]
+  ]
+ },
+ "what": {
+  "toc": "What it is",
+  "eb": "What it is",
+  "h2": [
+   "A small gland,",
+   "a lot of discomfort."
+  ],
+  "paras": [
+   "The prostate is a gland about the size of a walnut, sitting just below the bladder and wrapped around the urethra, the tube that carries urine. Below it lies a hammock of muscles called the pelvic floor. Pain in this area can come from the prostate itself, from these muscles, from nerves, or from a mixture.",
+   "Acute bacterial prostatitis comes on suddenly with fever, chills, pain and difficulty passing urine. It is a medical emergency and usually settles within about two weeks of antibiotics. [[2]] Chronic bacterial prostatitis causes repeated urine infections with the same germ, and needs a longer course of antibiotics.",
+   "Chronic pelvic pain syndrome is by far the most common form. Pain in the perineum, testes, penis or lower abdomen lasts three months or longer, often with urinary symptoms or pain on ejaculation, and no infection is found. [[2]] [[4]] In studies, men with these symptoms had positive prostate cultures about as often as men without symptoms, which is why antibiotics alone often fail. [[4]]"
+  ],
+  "note": "Long-lasting pelvic pain is real and treatable, even when tests are normal. A plan that covers the muscles, nerves, bladder and stress together works better than any single medicine. [[3]]",
+  "hs": [
+   [
+    38,
+    15,
+    "The bladder, which stores urine. Bladder symptoms often come with prostatitis."
+   ],
+   [
+    44,
+    46,
+    "The prostate, wrapped around the urethra. In acute prostatitis it is tender and swollen."
+   ],
+   [
+    52,
+    62,
+    "The urethra, the tube carrying urine through the prostate."
+   ],
+   [
+    25,
+    64,
+    "The pelvic floor muscles. Tension here is a major source of pain in chronic pelvic pain syndrome."
+   ],
+   [
+    60,
+    46,
+    "Inflammation, shown in amber. In chronic pelvic pain syndrome, it may or may not be present."
+   ]
+  ],
+  "cap": "Tap a number to see each part."
+ },
+ "signs": {
+  "toc": "Symptoms",
+  "eb": "Symptoms",
+  "h2": [
+   "What you might",
+   "notice."
+  ],
+  "intro": "Tick anything that sounds familiar over the last few months.",
+  "items": [
+   "Pain between the scrotum and back passage",
+   "Pain in the testes, penis or lower abdomen",
+   "Pain during or after ejaculation",
+   "Burning or frequent passing of urine",
+   "A weak stream or feeling of not emptying",
+   "Symptoms that come and go for 3 months or more"
+  ],
+  "msg": [
+   "Tick what applies to you.",
+   "Worth mentioning at a visit. Many causes are simple to check.",
+   "This pattern fits chronic prostatitis or pelvic pain syndrome. An assessment and symptom score is the right next step."
+  ],
+  "alert": [
+   "Fever with pelvic pain, or being unable to pass urine, is an emergency.",
+   "It can be acute bacterial prostatitis or urine retention. Call 108 or 112, or go to the nearest emergency department."
+  ]
+ },
+ "check": {
+  "toc": "Tracking progress",
+  "eb": "Tracking progress",
+  "h2": [
+   "How improvement",
+   "is measured."
+  ],
+  "type": "gauge",
+  "intro": [
+   "Doctors use the NIH Chronic Prostatitis Symptom Index (NIH-CPSI), a short questionnaire that scores pain, urinary symptoms and quality of life from 0 to 43. It is validated for this condition. [[4]] Move the slider to see what a fall in your score means."
+  ],
+  "metrics": [
+   {
+    "label": "Fall in your score",
+    "unit": "points",
+    "min": 0,
+    "max": 20,
+    "step": 1,
+    "val": 4,
+    "ref": "A drop of 6 points or more is counted as a meaningful response in clinical studies. [[1]]",
+    "zones": [
+     [
+      5,
+      "mid",
+      "Some change, but not yet a meaningful response. The plan is usually adjusted or another treatment added."
+     ],
+     [
+      20,
+      "ok",
+      "A meaningful response. Treatment is working, and the plan continues or steps down."
+     ]
+    ]
+   }
+  ],
+  "after": [
+   "Because chronic pelvic pain has several drivers, doctors often sort symptoms into groups, an approach called UPOINT: urinary, psychosocial, organ-specific, infection, neurological or systemic, tenderness of the muscles, and sexual. [[3]] Each group points to a different treatment, and most men have more than one."
+  ]
+ },
+ "tests": {
+  "toc": "Tests",
+  "eb": "Tests",
+  "h2": [
+   "Finding the",
+   "real driver."
+  ],
+  "cards": [
+   [
+    "clip",
+    "Symptom score",
+    "5 minutes",
+    "The NIH-CPSI questionnaire, repeated over time to measure progress. [[4]]"
+   ],
+   [
+    "flask",
+    "Urine tests",
+    "Before and after",
+    "A urine sample before and after gentle prostate massage checks for infection, a simple version of the classic test. [[4]]"
+   ],
+   [
+    "steth",
+    "Examination",
+    "10 minutes",
+    "Checks the abdomen, genitals and prostate, and whether pelvic floor muscles are tender."
+   ],
+   [
+    "act",
+    "Flow and scan",
+    "If needed",
+    "A urine flow test and a scan of bladder emptying, for urinary symptoms."
+   ]
+  ]
+ },
+ "procedure": {
+  "toc": "Your plan",
+  "eb": "Your plan",
+  "h2": [
+   "A plan built",
+   "around you."
+  ],
+  "intro": "Here is how a typical clinic plan comes together.",
+  "steps": [
+   [
+    "Symptom score",
+    "You complete the NIH-CPSI, which gives a starting number for pain, urinary symptoms and quality of life. [[4]]"
+   ],
+   [
+    "Urine tests",
+    "Samples before and after prostate massage show whether infection is really present. [[4]]"
+   ],
+   [
+    "Gentle examination",
+    "The prostate and pelvic floor muscles are checked for tenderness."
+   ],
+   [
+    "Medicine matched to symptoms",
+    "Antibiotics if infection is found, continued 4 to 6 weeks or longer in men who respond. Alpha-blockers for urinary symptoms. [[3]]"
+   ],
+   [
+    "Pelvic floor physiotherapy",
+    "A physiotherapist teaches you to relax tense pelvic floor muscles, often a major source of pain. [[3]]"
+   ],
+   [
+    "Score rechecked",
+    "The questionnaire is repeated. A 6-point fall counts as a real response. [[1]]"
+   ]
+  ]
+ },
+ "compare": {
+  "toc": "Treatments compared",
+  "eb": "Treatments compared",
+  "h2": [
+   "Options for",
+   "pelvic pain."
+  ],
+  "intro": "Most men do best with two or three of these together. Sort by what matters to you.",
+  "aria": "Treatment options for chronic prostatitis and pelvic pain",
+  "sorts": [
+   [
+    "ev",
+    "Strongest evidence"
+   ],
+   [
+    "nomed",
+    "No medicine"
+   ],
+   [
+    "fast",
+    "Quickest to start"
+   ]
+  ],
+  "head": [
+   "Treatment",
+   "Best for",
+   "How",
+   "Evidence",
+   "Effort"
+  ],
+  "rows": [
+   {
+    "name": [
+     "Antibiotics",
+     "Quinolone or tetracycline"
+    ],
+    "k": {
+     "ev": "2",
+     "nomed": "6",
+     "fast": "1"
+    },
+    "cells": [
+     "Proven infection, or early response",
+     "4 to 6 weeks or longer if helping [[3]]",
+     "Recommended when infection is likely [[3]]",
+     [
+      15,
+      "Tablets"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Alpha-blockers",
+     "Relax the bladder neck"
+    ],
+    "best": true,
+    "k": {
+     "ev": "1",
+     "nomed": "5",
+     "fast": "2"
+    },
+    "cells": [
+     "Urinary symptoms",
+     "Daily tablet",
+     "Moderate but real benefit [[3]]",
+     [
+      15,
+      "Tablets"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Pelvic floor physiotherapy",
+     "Muscle relaxation"
+    ],
+    "k": {
+     "ev": "4",
+     "nomed": "1",
+     "fast": "4"
+    },
+    "cells": [
+     "Tender, tense muscles",
+     "Sessions plus home practice",
+     "Helpful in many men [[3]]",
+     [
+      60,
+      "Weekly sessions"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Acupuncture",
+     "Fine needles"
+    ],
+    "k": {
+     "ev": "3",
+     "nomed": "2",
+     "fast": "3"
+    },
+    "cells": [
+     "Pain",
+     "Course of sessions",
+     "Better than sham in a trial [[3]]",
+     [
+      50,
+      "Several visits"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Psychological support",
+     "Talking therapy"
+    ],
+    "k": {
+     "ev": "5",
+     "nomed": "3",
+     "fast": "5"
+    },
+    "cells": [
+     "Stress and pain coping",
+     "Course of sessions",
+     "Benefit similar to medicines short term [[3]]",
+     [
+      55,
+      "Several sessions"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Pain relief",
+     "Anti-inflammatories and others"
+    ],
+    "k": {
+     "ev": "6",
+     "nomed": "4",
+     "fast": "1"
+    },
+    "cells": [
+     "Flares",
+     "Short courses",
+     "Part of a combined plan [[3]]",
+     [
+      10,
+      "Tablets"
+     ]
+    ]
+   }
+  ],
+  "note": "Bars show effort relative to the other options. Evidence summaries are from the European Association of Urology chronic pelvic pain guideline."
+ },
+ "results": {
+  "toc": "Results",
+  "eb": "Results",
+  "h2": [
+   "What the",
+   "evidence says."
+  ],
+  "charts": [
+   {
+    "type": "bars",
+    "title": "Share of chronic prostatitis that is pelvic pain syndrome",
+    "sub": "Chronic pelvic pain syndrome compared with chronic bacterial prostatitis.",
+    "rows": [
+     [
+      "Pelvic pain syndrome",
+      "90",
+      "over 90%"
+     ],
+     [
+      "Chronic bacterial",
+      "10",
+      "under 10%",
+      true
+     ]
+    ],
+    "src": "American Academy of Family Physicians review. [[1]]"
+   },
+   {
+    "type": "dots",
+    "n": 1,
+    "title": "About 1 in 12 positive cultures",
+    "sub": "in men with suspected prostate pain, about the same rate as in men without symptoms.",
+    "src": "European Association of Urology guideline, about 8%. [[4]]"
+   }
+  ],
+  "paras": [
+   "Because infection is rarely the cause of long-lasting pelvic pain, repeated antibiotics without a positive test usually do not help. Where a man does respond to antibiotics, the guideline advises continuing for four to six weeks or longer. [[3]]",
+   "Alpha-blockers have a moderate but real benefit, especially for urinary symptoms. Acupuncture did better than sham acupuncture in a randomised trial, and psychological treatment gave benefits comparable to medicines over a few months. [[3]] Pelvic floor physiotherapy helps men whose muscles are tender and tense.",
+   "Improvement is usually gradual. Tracking the symptom score every few weeks shows what is working, and a 6-point fall counts as a meaningful response. [[1]] Flares can happen even when overall progress is good, and having a plan for them helps."
+  ],
+  "risklabels": [
+   "Common",
+   "Possible",
+   "Needs urgent care"
+  ],
+  "risks": [
+   [
+    "Flares with stress, long sitting or cycling",
+    "Side effects of medicines such as dizziness with alpha-blockers"
+   ],
+   [
+    "Symptoms lasting months despite treatment",
+    "Effects on mood, sleep and sex life, which are treated too"
+   ],
+   [
+    "Fever with pelvic pain",
+    "Being unable to pass urine"
+   ]
+  ]
+ },
+ "recovery": {
+  "toc": "Your progress",
+  "eb": "Your progress",
+  "h2": [
+   "A typical",
+   "few months."
+  ],
+  "intro": "Everyone's pace is different. Here is a common path.",
+  "miles": [
+   [
+    "First visit",
+    "Score, tests and a plan matched to your symptoms"
+   ],
+   [
+    "4 to 6 weeks",
+    "Review, score repeated, plan adjusted [[3]]"
+   ],
+   [
+    "3 months",
+    "Most men see steady improvement; next steps agreed if not"
+   ]
+  ]
+ },
+ "faq": {
+  "toc": "Questions",
+  "qs": [
+   [
+    "Is prostatitis a sexually transmitted infection?",
+    "Usually not. Most chronic prostatitis is not caused by infection at all. If an infection is found, the team advises on testing partners."
+   ],
+   [
+    "Can prostatitis cause cancer?",
+    "There is no clear evidence that it does. Some symptoms overlap with other prostate problems, which is why an assessment helps."
+   ],
+   [
+    "Why did antibiotics not help me?",
+    "Because most long-lasting pelvic pain is not caused by infection. [[4]] Treatment that targets muscles, nerves and the bladder often works better."
+   ],
+   [
+    "Will it affect my fertility?",
+    "Chronic pelvic pain syndrome usually does not. Bacterial prostatitis can affect semen, and a semen test can check."
+   ],
+   [
+    "Does cycling make it worse?",
+    "Long periods of pressure on the perineum can trigger flares. A padded or split saddle and regular breaks help."
+   ],
+   [
+    "Can stress really cause pelvic pain?",
+    "Stress does not cause it alone, but it tightens pelvic muscles and amplifies pain. Treating stress is part of a good plan. [[3]]"
+   ],
+   [
+    "How long will treatment take?",
+    "Most men need several weeks to a few months. The symptom score shows progress along the way."
+   ],
+   [
+    "Is the prostate examination painful?",
+    "It may be uncomfortable for a few seconds, especially if the prostate is tender. You can ask to pause at any time."
+   ]
+  ],
+  "src": [
+   [
+    "Holt JD and colleagues, Common questions about chronic prostatitis",
+    "https://www.aafp.org/pubs/afp/issues/2016/0215/p290.html",
+    "American Family Physician, 2016."
+   ],
+   [
+    "NHS, Prostatitis",
+    "https://www.nhs.uk/conditions/prostatitis/",
+    "NHS patient information, reviewed 2024."
+   ],
+   [
+    "European Association of Urology, Chronic pelvic pain guideline: management",
+    "https://uroweb.org/guidelines/chronic-pelvic-pain/chapter/management",
+    "EAU, current edition."
+   ],
+   [
+    "European Association of Urology, Chronic pelvic pain guideline: diagnostic evaluation",
+    "https://uroweb.org/guidelines/chronic-pelvic-pain/chapter/diagnostic-evaluation",
+    "EAU, current edition."
+   ]
+  ]
+ },
+ "related": [
+  [
+   "mens-health.html",
+   "Service hub",
+   "Men's health at Androcare",
+   "Back to the overview",
+   false
+  ],
+  [
+   "low-testosterone.html",
+   "Treatment guide",
+   "Low testosterone",
+   "Read the guide",
+   false
+  ],
+  [
+   "premature-delayed-ejaculation.html",
+   "Treatment guide",
+   "Premature and delayed ejaculation",
+   "Read the guide",
+   false
+  ]
+ ],
+ "cta": {
+  "h2": [
+   "Pelvic pain is",
+   "real, and treatable."
+  ],
+  "lede": "Bring any past tests and prescriptions. The first visit sets a baseline and a plan. WhatsApp opens with your message written for you.",
+  "wa": "Hello Androcare, I would like to ask about prostatitis or pelvic pain.",
+  "emerg": "Fever with pelvic pain, or being unable to pass urine, is an emergency. Call 108 or 112."
+ }
+}

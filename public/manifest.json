@@ -1,0 +1,22 @@
+{
+  "name": "Androcare Andrology and Men's Health Institute",
+  "short_name": "Androcare",
+  "description": "Men's health clinic in Jubilee Hills, Hyderabad: male fertility, sexual health, microsurgery and day-care surgery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1C6E8A",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/images/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+ "title": "Erectile Dysfunction Treatment and Penile Doppler Test in Hyderabad | Androcare",
+ "meta": "Erectile dysfunction explained: causes, the heart connection, how a penile Doppler ultrasound works, and treatment options from tablets to injections and implants, with real success rates. Jubilee Hills, Hyderabad.",
+ "hub": [
+  "sexual-health.html",
+  "Sexual health"
+ ],
+ "crumb": "Erectile dysfunction",
+ "h1": [
+  "Erectile dysfunction and",
+  "penile Doppler"
+ ],
+ "dek": "Erectile dysfunction is common, treatable and nothing to be ashamed of. It is also an early signal about the health of your blood vessels. Finding the cause, sometimes with a penile Doppler scan, leads to the treatment that fits.",
+ "read": 10,
+ "glance": [
+  [
+   "heart",
+   "Heart link",
+   "An early warning sign of vessel disease [[1]]"
+  ],
+  [
+   "pill",
+   "First treatment",
+   "Tablets help most men [[1]]"
+  ],
+  [
+   "act",
+   "Doppler scan",
+   "About 30 to 45 minutes"
+  ],
+  [
+   "clock",
+   "Tablet timing",
+   "Sildenafil up to 12 h, tadalafil up to 36 h [[1]]"
+  ],
+  [
+   "shield",
+   "Privacy",
+   "Private consultation and scan room"
+  ]
+ ],
+ "wa": "Hello Androcare, I would like a private consultation about erections.",
+ "ask": "Ask privately",
+ "quick": {
+  "cards": [
+   [
+    "heart",
+    "What it is",
+    "Trouble getting or keeping an erection firm enough for sex, most of the time. It is very common, and it becomes more common with age, diabetes, high blood pressure and smoking."
+   ],
+   [
+    "act",
+    "Why it matters",
+    "Guidelines treat ED as a possible early sign of heart and blood vessel disease, so it is a reason to check your overall health too. [[1]]"
+   ],
+   [
+    "pill",
+    "What helps",
+    "Lifestyle changes and tablets first. Injections, vacuum devices and, when nothing else works, a penile implant follow. [[1]]"
+   ],
+   [
+    "check",
+    "The outcome",
+    "Most men find an option that works. With 50 mg of sildenafil, about 77% of men had improved erections in trials, against 25% on placebo. [[1]]"
+   ]
+  ]
+ },
+ "what": {
+  "toc": "How erections work",
+  "eb": "How erections work",
+  "h2": [
+   "Blood in,",
+   "pressure held."
+  ],
+  "paras": [
+   "An erection is a blood flow event. With arousal, nerves release signals that relax the muscle in the walls of two arteries running through the penis. Blood rushes into two spongy chambers called the corpora cavernosa, which swell inside a tough outer sheath. As they fill, they press on the veins against that sheath, trapping the blood and keeping the erection firm.",
+   "Anything that interferes with this chain can cause erectile dysfunction. Narrowed arteries, from diabetes, smoking, high cholesterol or high blood pressure, let in too little blood. Damaged nerves, after pelvic surgery or with diabetes, send weaker signals. Low testosterone, some medicines, stress, anxiety and relationship strain all play a part, and many men have more than one cause.",
+   "The arteries in the penis are narrower than those in the heart, so they often show damage first. That is why ED can appear years before a heart problem, and why guidelines advise using it as a prompt to check blood pressure, sugar and cholesterol. [[1]]"
+  ],
+  "note": "Erection problems now and then are normal, especially with tiredness, alcohol or stress. ED is a pattern over several weeks or months, not a single bad night.",
+  "hs": [
+   [
+    24,
+    40,
+    "The corpora cavernosa: two spongy chambers that fill with blood to create an erection."
+   ],
+   [
+    32,
+    47,
+    "The cavernosal artery: its speed of flow is what a penile Doppler measures."
+   ],
+   [
+    50,
+    27,
+    "The dorsal vein and nerves on top of the shaft. When the chambers fill, outflow through the veins is squeezed shut."
+   ],
+   [
+    50,
+    70,
+    "The corpus spongiosum and urethra, which carries urine and semen. It stays softer during an erection."
+   ],
+   [
+    84,
+    40,
+    "The tunica albuginea, the tough sheath that holds pressure in. Scarring here causes Peyronie's disease."
+   ]
+  ],
+  "cap": "Tap a number to see each part of the shaft."
+ },
+ "check": {
+  "toc": "Doppler numbers",
+  "eb": "Doppler numbers",
+  "h2": [
+   "Reading a",
+   "Doppler report."
+  ],
+  "type": "gauge",
+  "intro": [
+   "A penile Doppler measures how fast blood flows into the penis after a small injection, and whether it stays in. Move the slider to see how each reading is usually interpreted. [[2]] The doctor always reads these together with your symptoms and examination."
+  ],
+  "metrics": [
+   {
+    "label": "Peak speed (PSV)",
+    "unit": "cm/s",
+    "min": 0,
+    "max": 60,
+    "step": 1,
+    "val": 38,
+    "ref": "Peak systolic velocity. Below 25 cm/s suggests poor arterial inflow; above 35 cm/s is usually normal. [[2]]",
+    "zones": [
+     [
+      24,
+      "lo",
+      "Low inflow. This suggests the arteries are not delivering enough blood, often linked with vessel disease. A general health check is advised."
+     ],
+     [
+      35,
+      "mid",
+      "A grey zone. The result is read alongside the end speed and how the erection responded."
+     ],
+     [
+      60,
+      "ok",
+      "Good arterial inflow."
+     ]
+    ]
+   },
+   {
+    "label": "End speed (EDV)",
+    "unit": "cm/s",
+    "min": 0,
+    "max": 15,
+    "step": 0.5,
+    "val": 2,
+    "ref": "End diastolic velocity. When it stays above 5 cm/s throughout, blood is leaking out through the veins. [[2]]",
+    "zones": [
+     [
+      5,
+      "ok",
+      "Blood is being held in, as it should be."
+     ],
+     [
+      15,
+      "lo",
+      "Blood may be escaping through the veins, called venous leak. This changes which treatments are likely to help."
+     ]
+    ]
+   },
+   {
+    "label": "Resistive index",
+    "unit": "RI",
+    "min": 0.5,
+    "max": 1.1,
+    "step": 0.01,
+    "val": 0.95,
+    "ref": "A supporting measure. Above 0.9 is usually normal; below 0.75 supports venous leak. [[2]]",
+    "zones": [
+     [
+      0.75,
+      "lo",
+      "Low. Supports a venous leak when the end speed is also high."
+     ],
+     [
+      0.9,
+      "mid",
+      "Intermediate. Read with the other values."
+     ],
+     [
+      1.1,
+      "ok",
+      "Normal."
+     ]
+    ]
+   }
+  ]
+ },
+ "fit": {
+  "toc": "Do I need a scan?",
+  "eb": "Do I need a scan?",
+  "h2": [
+   "Who needs",
+   "a Doppler."
+  ],
+  "intro": "Most men do not need a scan to start treatment. Choose the situation closest to yours.",
+  "cols": [
+   "Doppler often helpful",
+   "Start with simpler steps"
+  ],
+  "opts": [
+   [
+    "yes",
+    "Tablets have not worked",
+    "A Doppler shows whether the problem is inflow, a leak, or something else, which guides the next step."
+   ],
+   [
+    "yes",
+    "Curved erection or a lump",
+    "A Doppler shows scarring of the sheath, as in Peyronie's disease, and the blood flow."
+   ],
+   [
+    "yes",
+    "Young man, after an injury",
+    "A scan can find damaged arteries after a pelvic or perineal injury."
+   ],
+   [
+    "no",
+    "New ED, not yet tried treatment",
+    "Start with a health check and tablets if safe. Most men respond. [[1]]"
+   ],
+   [
+    "no",
+    "Erections fine on waking, not with a partner",
+    "Night-time and morning erections suggest the blood supply works. Anxiety or relationship factors are often involved."
+   ],
+   [
+    "no",
+    "Taking nitrate heart medicines",
+    "Tablets are not safe with nitrates, but a scan is not needed to decide. Other treatments are discussed. [[1]]"
+   ]
+  ]
+ },
+ "tests": {
+  "toc": "Tests",
+  "eb": "Tests",
+  "h2": [
+   "Four checks for",
+   "the right plan."
+  ],
+  "cards": [
+   [
+    "steth",
+    "History and exam",
+    "20 minutes",
+    "Symptoms, medicines, a short questionnaire, and an examination including blood pressure."
+   ],
+   [
+    "drop",
+    "Blood tests",
+    "Morning sample",
+    "Sugar, cholesterol and testosterone, as ED often shares causes with these. [[1]]"
+   ],
+   [
+    "act",
+    "Penile Doppler",
+    "30 to 45 minutes",
+    "An ultrasound after a small injection, measuring blood flow in and out. [[2]]"
+   ],
+   [
+    "heart",
+    "Heart check",
+    "If advised",
+    "Some men are referred for a heart assessment, since ED can be an early sign of vessel disease. [[1]]"
+   ]
+  ]
+ },
+ "procedure": {
+  "toc": "The Doppler",
+  "eb": "The Doppler",
+  "h2": [
+   "A penile Doppler,",
+   "step by step."
+  ],
+  "intro": "The scan is done privately, with a chaperone if you wish.",
+  "steps": [
+   [
+    "A short questionnaire first",
+    "Your symptoms are scored, so the result can be compared before and after treatment."
+   ],
+   [
+    "Ultrasound probe on the shaft",
+    "With gel on the skin, the arteries and chambers are seen at rest."
+   ],
+   [
+    "A small injection",
+    "A fine needle injects medicine into the side of the shaft to open the arteries, much like a natural erection. [[2]]"
+   ],
+   [
+    "Peak speed is measured",
+    "Blood flow speed in each artery is read over several minutes. Above 35 cm/s is usually normal. [[2]]"
+   ],
+   [
+    "End speed is measured",
+    "As the erection firms, flow should fall. Flow that stays above 5 cm/s suggests a leak. [[2]]"
+   ],
+   [
+    "Report and plan",
+    "Results are explained with you the same day. If the erection lasts too long, it is safely reversed before you leave."
+   ]
+  ]
+ },
+ "compare": {
+  "toc": "Treatments compared",
+  "eb": "Treatments compared",
+  "h2": [
+   "From tablets",
+   "to implants."
+  ],
+  "intro": "Treatment is a ladder, starting with the simplest. Sort by what matters to you.",
+  "aria": "Erectile dysfunction treatment options",
+  "sorts": [
+   [
+    "eff",
+    "Most effective"
+   ],
+   [
+    "easy",
+    "Least invasive"
+   ],
+   [
+    "spont",
+    "Most spontaneous"
+   ]
+  ],
+  "head": [
+   "Treatment",
+   "How",
+   "Works for",
+   "Main drawback",
+   "Effort"
+  ],
+  "rows": [
+   {
+    "name": [
+     "Tablets (PDE5 inhibitors)",
+     "Sildenafil, tadalafil and others"
+    ],
+    "best": true,
+    "k": {
+     "eff": "3",
+     "easy": "1",
+     "spont": "2"
+    },
+    "cells": [
+     "Taken before sex, or daily",
+     "56 to 84% with sildenafil, by dose [[1]]",
+     "Not with nitrates; headache, flushing",
+     [
+      10,
+      "A tablet"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Daily tadalafil",
+     "Low dose every day"
+    ],
+    "k": {
+     "eff": "4",
+     "easy": "2",
+     "spont": "1"
+    },
+    "cells": [
+     "5 mg once a day",
+     "Similar to on-demand [[1]]",
+     "Daily medicine",
+     [
+      12,
+      "A tablet"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Penile injections",
+     "Alprostadil into the shaft"
+    ],
+    "k": {
+     "eff": "2",
+     "easy": "4",
+     "spont": "4"
+    },
+    "cells": [
+     "Self-injected before sex",
+     "Over 70% [[1]]",
+     "Many stop using it [[1]]",
+     [
+      55,
+      "Needle each time"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Vacuum device",
+     "Pump and ring"
+    ],
+    "k": {
+     "eff": "5",
+     "easy": "3",
+     "spont": "5"
+    },
+    "cells": [
+     "Draws blood in, ring holds it",
+     "Satisfaction 27 to 94% [[1]]",
+     "Cold, numb feel",
+     [
+      40,
+      "A few minutes"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Shockwave therapy",
+     "Low-intensity pulses"
+    ],
+    "k": {
+     "eff": "6",
+     "easy": "3",
+     "spont": "3"
+    },
+    "cells": [
+     "Course of sessions",
+     "Weaker evidence [[1]]",
+     "Mild ED only",
+     [
+      30,
+      "Several visits"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Penile implant",
+     "Inflatable or malleable"
+    ],
+    "k": {
+     "eff": "1",
+     "easy": "6",
+     "spont": "3"
+    },
+    "cells": [
+     "Operation",
+     "Satisfaction 92 to 100% [[1]]",
+     "Surgery; infection risk",
+     [
+      90,
+      "One operation"
+     ]
+    ]
+   }
+  ],
+  "note": "Bars show effort relative to the other options. Success figures come from trials summarised in the European Association of Urology guideline."
+ },
+ "results": {
+  "toc": "Results and risks",
+  "eb": "Results and risks",
+  "h2": [
+   "How well",
+   "tablets work."
+  ],
+  "charts": [
+   {
+    "type": "bars",
+    "title": "Improved erections with sildenafil",
+    "sub": "Share of men reporting improvement in 24-week trials.",
+    "rows": [
+     [
+      "100 mg",
+      "84",
+      "84%"
+     ],
+     [
+      "50 mg",
+      "77",
+      "77%"
+     ],
+     [
+      "25 mg",
+      "56",
+      "56%"
+     ],
+     [
+      "Placebo",
+      "25",
+      "25%",
+      true
+     ]
+    ],
+    "src": "European Association of Urology guideline. [[1]]"
+   },
+   {
+    "type": "bars",
+    "title": "Improved erections with tadalafil",
+    "sub": "Share of men reporting improvement in 12-week trials.",
+    "rows": [
+     [
+      "20 mg",
+      "81",
+      "81%"
+     ],
+     [
+      "10 mg",
+      "67",
+      "67%"
+     ],
+     [
+      "Placebo",
+      "35",
+      "35%",
+      true
+     ]
+    ],
+    "src": "European Association of Urology guideline. [[1]]"
+   }
+  ],
+  "paras": [
+   "Tablets work by boosting the natural erection signal, so they need sexual arousal to work. Sildenafil starts working within 30 to 60 minutes and can last up to 12 hours; tadalafil can work from 30 minutes and last up to 36 hours. [[1]] Many men who say tablets failed took them only once or twice, with a heavy meal, or without arousal. A doctor-guided trial at the right dose often succeeds.",
+   "Tablets must never be taken with nitrate medicines for chest pain, or with poppers (amyl nitrite), because the combination can drop blood pressure dangerously. [[1]] Common side effects are headache, flushing, a blocked nose and indigestion, which usually ease with time.",
+   "When tablets do not help, injections into the side of the shaft work in more than 7 in 10 men, although many stop using them over time. [[1]] A penile implant, placed in a single operation, gives the highest satisfaction of all options, between 92 and 100% in published studies. [[1]]"
+  ],
+  "risks": [
+   [
+    "Headache, flushing or a blocked nose with tablets",
+    "Bruising at an injection site"
+   ],
+   [
+    "Indigestion or back ache with tadalafil",
+    "A curve or scarring after long-term injections"
+   ],
+   [
+    "An erection lasting more than 4 hours (priapism), an emergency [[2]]",
+    "Sudden loss of vision or hearing on tablets, stop and seek help"
+   ]
+  ]
+ },
+ "recovery": {
+  "toc": "What to expect",
+  "eb": "What to expect",
+  "h2": [
+   "Your first",
+   "few months."
+  ],
+  "intro": "Finding the right treatment can take a few tries. Here is a typical path.",
+  "miles": [
+   [
+    "First visit",
+    "Cause assessed, health checked, and a first treatment agreed"
+   ],
+   [
+    "4 to 8 weeks",
+    "Review of how treatment is working, with the dose adjusted"
+   ],
+   [
+    "3 to 6 months",
+    "Lifestyle changes start to show; next step agreed if needed"
+   ]
+  ]
+ },
+ "faq": {
+  "toc": "Questions",
+  "qs": [
+   [
+    "Is ED just part of getting older?",
+    "It becomes more common with age, but it is not inevitable, and it is treatable at any age. It is also worth checking because of its link with heart health. [[1]]"
+   ],
+   [
+    "Can I buy tablets without seeing a doctor?",
+    "It is not safe. Some heart medicines, especially nitrates, make tablets dangerous, and an assessment can find causes such as diabetes or low testosterone. [[1]]"
+   ],
+   [
+    "Is the Doppler injection painful?",
+    "It uses a very fine needle and feels like a brief sting. Most men find it easier than expected."
+   ],
+   [
+    "What if the erection after the scan does not go down?",
+    "The team waits with you, and if it lasts too long, it is reversed safely before you leave. Any erection lasting more than 4 hours is an emergency. [[2]]"
+   ],
+   [
+    "Can ED be cured?",
+    "Sometimes. When the cause is reversible, such as a medicine, low testosterone or anxiety, erections can return to normal. Otherwise, treatment controls it very effectively."
+   ],
+   [
+    "Do lifestyle changes really help?",
+    "Yes. Stopping smoking, losing weight, exercising and controlling sugar and blood pressure improve blood flow, and they help tablets work better."
+   ],
+   [
+    "Will my partner need to know?",
+    "That is your choice. Many couples find that talking together reduces pressure, and partners are welcome at consultations."
+   ],
+   [
+    "What is the best tablet?",
+    "There is no single best one. Sildenafil acts for a shorter time, tadalafil for longer. The choice depends on your routine, other medicines and side effects."
+   ]
+  ],
+  "src": [
+   [
+    "European Association of Urology, Management of erectile dysfunction, Guidelines on sexual and reproductive health",
+    "https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction",
+    "EAU, current edition."
+   ],
+   [
+    "Jung DC, Park SY, Lee JY, Penile Doppler ultrasonography revisited",
+    "https://www.e-ultrasonography.org/journal/view.php?doi=10.14366%2Fusg.17022",
+    "Ultrasonography, 2018."
+   ]
+  ]
+ },
+ "related": [
+  [
+   "sexual-health.html",
+   "Service hub",
+   "Sexual health at Androcare",
+   "Back to the overview",
+   false
+  ],
+  [
+   "penile-implants.html",
+   "Treatment guide",
+   "Penile implants",
+   "Read the guide",
+   false
+  ],
+  [
+   "premature-delayed-ejaculation.html",
+   "Treatment guide",
+   "Premature and delayed ejaculation",
+   "Read the guide",
+   false
+  ]
+ ],
+ "cta": {
+  "h2": [
+   "Talk privately,",
+   "get answers."
+  ],
+  "lede": "One confidential visit is often enough to find the cause and start treatment. WhatsApp opens with your message written for you.",
+  "wa": "Hello Androcare, I would like a private consultation about erections.",
+  "emerg": "An erection lasting more than 4 hours, or chest pain during sex, is an emergency. Call 108 or 112."
+ }
+}

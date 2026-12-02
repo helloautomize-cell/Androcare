@@ -1,0 +1,593 @@
+{
+ "title": "Azoospermia Treatment and Sperm Retrieval (PESA, TESA, Micro-TESE) in Hyderabad | Androcare",
+ "meta": "Zero sperm in a semen report explained: obstructive and non-obstructive azoospermia, the tests that tell them apart, and sperm retrieval options from PESA and TESA to micro-TESE. Jubilee Hills, Hyderabad.",
+ "hub": [
+  "male-infertility.html",
+  "Male infertility"
+ ],
+ "crumb": "Azoospermia",
+ "h1": [
+  "Azoospermia and",
+  "sperm retrieval"
+ ],
+ "dek": "Azoospermia means no sperm are seen in the semen. It sounds final, but it is not. Many men with azoospermia still have sperm inside the testis or the tubes, and a small operation can find them for IVF with ICSI.",
+ "read": 10,
+ "glance": [
+  [
+   "users",
+   "How common",
+   "About 1 in 100 men, about 1 in 10 infertile men [[2]]"
+  ],
+  [
+   "route",
+   "Two types",
+   "Blockage, or a problem making sperm"
+  ],
+  [
+   "micro",
+   "Main operation",
+   "Micro-TESE, under the microscope"
+  ],
+  [
+   "sun",
+   "Hospital stay",
+   "Day care, home the same day"
+  ],
+  [
+   "flask",
+   "Sperm found",
+   "About 4 to 6 in 10 men without a blockage [[2]]"
+  ]
+ ],
+ "wa": "Hello Androcare, my semen report shows zero sperm. I would like to ask about azoospermia.",
+ "ask": "Ask about azoospermia",
+ "quick": {
+  "cards": [
+   [
+    "flask",
+    "What it is",
+    "No sperm in the semen, confirmed on at least two tests after the sample is spun down. About 1% of all men and around 10% of men with infertility have it. [[2]]"
+   ],
+   [
+    "route",
+    "Two kinds",
+    "Obstructive: sperm are made but a tube is blocked. Non-obstructive: the testis makes very few or no sperm. About 6 to 7 in 10 cases are non-obstructive. [[2]]"
+   ],
+   [
+    "micro",
+    "What happens",
+    "Sperm are taken directly from the epididymis or testis, with a needle or through a small cut, and used for IVF with ICSI or frozen for later."
+   ],
+   [
+    "check",
+    "The outcome",
+    "With a blockage, sperm are usually found. Without one, micro-TESE finds sperm in roughly 4 to 6 in 10 men. [[2]]"
+   ]
+  ]
+ },
+ "what": {
+  "toc": "What it is",
+  "eb": "What it is",
+  "h2": [
+   "Made, but",
+   "not getting out?"
+  ],
+  "paras": [
+   "Sperm begin life inside the testis, in hundreds of tiny coiled tubes called seminiferous tubules. They mature in the epididymis, a coiled duct on the back of the testis, then travel up the vas deferens to join fluid from the prostate and seminal vesicles. The whole journey takes around three months.",
+   "Azoospermia happens when something interrupts this chain. In obstructive azoospermia the factory works but the road is blocked, for example after an infection, a past hernia operation, a vasectomy, or when the vas deferens is absent from birth. In non-obstructive azoospermia the factory itself makes very few sperm, because of genetic conditions, undescended testes in childhood, past cancer treatment, hormone problems or, often, a cause that is never found.",
+   "The difference matters because the treatments are completely different. A blockage can sometimes be bypassed or opened, and retrieving sperm is usually straightforward. When production is the problem, sperm may still exist in small pockets of the testis, and finding them needs a careful search under the microscope."
+  ],
+  "note": "The brain controls sperm production through a hormone called FSH. A high FSH and small, soft testes point towards a production problem; a normal FSH with normal sized testes points towards a blockage. [[1]]",
+  "hs": [
+   [
+    47,
+    62,
+    "The seminiferous tubules: where sperm are made. In non-obstructive azoospermia only some pockets may still work."
+   ],
+   [
+    70,
+    66,
+    "The epididymis: where sperm mature. In a blockage, sperm can often be drawn from here with a needle."
+   ],
+   [
+    77,
+    30,
+    "The vas deferens: the tube that carries sperm upwards. It can be blocked or, in some men, absent from birth."
+   ],
+   [
+    77,
+    44,
+    "A possible blockage point. Ultrasound and semen volume help find where the road is closed."
+   ],
+   [
+    22,
+    17,
+    "The brain sends FSH to drive sperm production. A high level suggests the testis is struggling."
+   ]
+  ],
+  "cap": "Tap a number to follow a sperm's route."
+ },
+ "check": {
+  "toc": "Two paths",
+  "eb": "Two paths",
+  "h2": [
+   "Blocked or",
+   "not made?"
+  ],
+  "type": "track",
+  "intro": [
+   "The first job is to work out which kind of azoospermia it is. Tap any step to see what it means for each path."
+  ],
+  "cols": [
+   "Clues",
+   "Tests",
+   "Retrieval",
+   "Next step"
+  ],
+  "lanes": [
+   {
+    "label": "Blockage",
+    "items": [
+     [
+      0,
+      "Normal size testes",
+      "Testes of normal size, a normal FSH and often a low semen volume suggest obstruction. Guidelines mention a testis longer than 4.6 cm and FSH under 7.6 as signs. [[1]]"
+     ],
+     [
+      1,
+      "Scan and CFTR test",
+      "An ultrasound looks for the blockage. If the vas deferens is absent, a cystic fibrosis gene (CFTR) test is advised for both partners. [[1]]"
+     ],
+     [
+      2,
+      "PESA or TESA",
+      "A fine needle usually draws sperm from the epididymis or testis under local or short anaesthesia."
+     ],
+     [
+      3,
+      "ICSI or repair",
+      "Sperm are used for ICSI or frozen. Some blockages can be repaired with microsurgery instead."
+     ]
+    ]
+   },
+   {
+    "label": "Not made",
+    "items": [
+     [
+      0,
+      "Small, soft testes",
+      "Small testes with a raised FSH point to a production problem. The semen volume is usually normal."
+     ],
+     [
+      1,
+      "Karyotype and Y test",
+      "A chromosome test (karyotype) and a Y chromosome microdeletion test are advised before surgery, as they can predict the chance of finding sperm. [[1]]"
+     ],
+     [
+      2,
+      "Micro-TESE",
+      "The testis is opened and searched under an operating microscope for the fuller tubules that still hold sperm."
+     ],
+     [
+      3,
+      "ICSI, freeze or donor",
+      "Sperm found are used for ICSI or frozen. If none are found, the couple talks through donor sperm or adoption with the team."
+     ]
+    ]
+   }
+  ],
+  "hint": "Tap a step in either row.",
+  "after": [
+   "Genetic results can change the plan completely. With a complete AZFa or AZFb deletion on the Y chromosome, no sperm have been found in reported cases, so surgery is not advised. With an AZFc deletion, sperm were retrieved in at least half of men. Men with Klinefelter syndrome (47,XXY) have rare pockets of sperm production, and micro-TESE finds sperm in roughly 50 to 60% of them. [[1]]"
+  ]
+ },
+ "fit": {
+  "toc": "Is it right for me?",
+  "eb": "Is it right for me?",
+  "h2": [
+   "Who is a",
+   "candidate."
+  ],
+  "intro": "Every man with azoospermia deserves a full assessment before any operation. Choose the situation closest to yours.",
+  "cols": [
+   "Retrieval usually considered",
+   "Other steps first"
+  ],
+  "opts": [
+   [
+    "yes",
+    "Blockage, couple ready for ICSI",
+    "Retrieval by needle is usually straightforward, and the sperm can be used in the same IVF cycle or frozen."
+   ],
+   [
+    "yes",
+    "No blockage, genetic tests allow it",
+    "Micro-TESE is the main option. Your doctor explains the expected chance based on your hormones, genetics and history."
+   ],
+   [
+    "yes",
+    "Klinefelter syndrome, adult",
+    "Micro-TESE can find sperm in about half of men; the timing is planned carefully with the IVF team. [[1]]"
+   ],
+   [
+    "no",
+    "Only one semen test so far",
+    "A second test, with the sample spun down and examined carefully, is needed first. Sperm are sometimes found."
+   ],
+   [
+    "no",
+    "Low testosterone or hormone problem",
+    "Some hormone causes can be treated with medicines that restart production, so these are checked before surgery."
+   ],
+   [
+    "no",
+    "Complete AZFa or AZFb deletion",
+    "Surgery is not advised because sperm have not been found in these men. Donor sperm and other options are discussed. [[1]]"
+   ]
+  ]
+ },
+ "tests": {
+  "toc": "Tests",
+  "eb": "Tests before surgery",
+  "h2": [
+   "Five checks,",
+   "one map."
+  ],
+  "intro": "These tests separate a blockage from a production problem and predict the chance of success.",
+  "cards": [
+   [
+    "flask",
+    "Repeat semen test",
+    "Spun down",
+    "At least two samples, with the sediment searched under the microscope for a few sperm. [[1]]"
+   ],
+   [
+    "drop",
+    "Hormones",
+    "Morning blood test",
+    "FSH, LH, testosterone and prolactin show how hard the brain is pushing and how the testis is responding. [[1]]"
+   ],
+   [
+    "dna",
+    "Genetic tests",
+    "Blood sample",
+    "Karyotype and Y chromosome microdeletion; CFTR if the vas deferens is absent. [[1]]"
+   ],
+   [
+    "act",
+    "Scrotal ultrasound",
+    "20 minutes",
+    "Testis size and texture, the epididymis, any varicocele, and signs of a blockage."
+   ],
+   [
+    "steth",
+    "Examination",
+    "10 minutes",
+    "Testis size and feel, the epididymis, and whether the vas deferens can be felt on both sides."
+   ]
+  ]
+ },
+ "procedure": {
+  "toc": "The operation",
+  "eb": "The operation",
+  "h2": [
+   "Micro-TESE,",
+   "step by step."
+  ],
+  "intro": "Microdissection testicular sperm extraction looks for the few tubules that still make sperm, while taking as little tissue as possible.",
+  "steps": [
+   [
+    "A small cut in the scrotum",
+    "Under general or spinal anaesthesia, a short cut is made in the midline of the scrotum."
+   ],
+   [
+    "The testis is opened",
+    "The outer layer of the testis is opened carefully, avoiding its blood vessels, so the tubules can be seen."
+   ],
+   [
+    "The microscope comes in",
+    "Under high magnification, the surgeon scans the tubules. Those that still make sperm tend to look fuller and whiter."
+   ],
+   [
+    "Fuller tubules are chosen",
+    "Only these small pieces are taken, which protects the remaining tissue and the testis's testosterone production."
+   ],
+   [
+    "Checked in the lab at once",
+    "An embryologist examines the samples while you are still asleep, and the search continues on the other side if needed."
+   ],
+   [
+    "Frozen or used for ICSI",
+    "Sperm found are used for ICSI or frozen in straws for later cycles, so the operation need not be repeated."
+   ]
+  ]
+ },
+ "compare": {
+  "toc": "Options compared",
+  "eb": "Options compared",
+  "h2": [
+   "Four ways to",
+   "retrieve sperm."
+  ],
+  "intro": "The right method depends on whether there is a blockage. Sort the table by what matters to you.",
+  "aria": "Sperm retrieval options",
+  "sorts": [
+   [
+    "inv",
+    "Least invasive"
+   ],
+   [
+    "noa",
+    "Best when sperm are not made"
+   ],
+   [
+    "tis",
+    "Least tissue taken"
+   ]
+  ],
+  "head": [
+   "Method",
+   "Where from",
+   "Anaesthesia",
+   "Best for",
+   "Tissue taken"
+  ],
+  "rows": [
+   {
+    "name": [
+     "PESA",
+     "Needle into the epididymis"
+    ],
+    "k": {
+     "inv": "1",
+     "noa": "4",
+     "tis": "1"
+    },
+    "cells": [
+     "Epididymis",
+     "Local or short sedation",
+     "Blockage",
+     [
+      8,
+      "Minimal"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "TESA",
+     "Needle into the testis"
+    ],
+    "k": {
+     "inv": "2",
+     "noa": "3",
+     "tis": "2"
+    },
+    "cells": [
+     "Testis",
+     "Local or short sedation",
+     "Blockage",
+     [
+      20,
+      "Small"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Conventional TESE",
+     "Open biopsy, no microscope"
+    ],
+    "k": {
+     "inv": "3",
+     "noa": "2",
+     "tis": "4"
+    },
+    "cells": [
+     "Testis",
+     "General or spinal",
+     "Some men without a blockage",
+     [
+      70,
+      "More, taken blind"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Micro-TESE",
+     "Under the operating microscope"
+    ],
+    "best": true,
+    "k": {
+     "inv": "4",
+     "noa": "1",
+     "tis": "3"
+    },
+    "cells": [
+     "Testis, targeted",
+     "General or spinal",
+     "Men without a blockage",
+     [
+      30,
+      "Targeted, small pieces"
+     ]
+    ]
+   }
+  ],
+  "note": "Bars show tissue taken relative to the other methods, not exact amounts. Micro-TESE takes longer but targets the tubules most likely to contain sperm."
+ },
+ "results": {
+  "toc": "Results and risks",
+  "eb": "Results and risks",
+  "h2": [
+   "What the",
+   "numbers say."
+  ],
+  "charts": [
+   {
+    "type": "bars",
+    "title": "Chance of finding sperm without a blockage",
+    "sub": "Approximate share of men with non-obstructive azoospermia in whom sperm are found.",
+    "rows": [
+     [
+      "Micro-TESE",
+      "47",
+      "4 to 6 in 10"
+     ],
+     [
+      "Conventional TESE",
+      "28",
+      "2 to 3.5 in 10"
+     ]
+    ],
+    "src": "Patient guide figures summarising published series. [[2]]"
+   },
+   {
+    "type": "dots",
+    "n": 5,
+    "title": "About half of men with an AZFc deletion",
+    "sub": "have sperm retrieved by TESE, so genetic results guide the decision.",
+    "src": "AUA/ASRM guideline, 2020. [[1]]"
+   }
+  ],
+  "paras": [
+   "With a blockage, sperm are found in most men, because production is normal. Without a blockage, the chance depends on the cause, hormone levels and genetics, and no single test predicts it perfectly. Series report sperm in roughly 40 to 60% of men having micro-TESE, against about 20 to 35% with conventional TESE. [[2]] A 2026 review of four comparative studies found a trend in favour of micro-TESE but could not prove a difference in retrieval or live births, so the result depends a great deal on the surgeon and the team. [[3]]",
+   "Finding sperm is the first step, not the last. Retrieved sperm are used for ICSI, where a single sperm is injected into each egg, so the female partner's age and egg reserve shape the chance of pregnancy as much as the retrieval does. [[1]] Freezing sperm at the time of surgery means the operation usually does not need to be repeated for later IVF cycles.",
+   "If no sperm are found, the team discusses the options openly: a second attempt in selected men, donor sperm, or adoption. Sperm retrieval and storage in India are carried out under the Assisted Reproductive Technology (Regulation) Act, 2021, and your consent covers how sperm are stored and used."
+  ],
+  "risks": [
+   [
+    "Swelling and bruising of the scrotum for one to two weeks",
+    "Mild ache, eased by pain relief"
+   ],
+   [
+    "Bleeding inside the scrotum (haematoma)",
+    "Wound infection"
+   ],
+   [
+    "A temporary fall in testosterone, usually recovering within months",
+    "Rarely, a lasting fall in testosterone needing treatment"
+   ]
+  ]
+ },
+ "recovery": {
+  "toc": "Recovery",
+  "eb": "Recovery",
+  "h2": [
+   "Your first",
+   "four weeks."
+  ],
+  "intro": "Tap any day to see what is usually normal after micro-TESE. Your own written instructions take priority.",
+  "cal": {
+   "1": "Home the same day. Rest, wear the scrotal support and take pain relief regularly.",
+   "2": "Swelling and bruising are normal. Ice wrapped in a cloth for ten minutes at a time helps.",
+   "3": "Short walks are fine. Keep the wound dry.",
+   "5": "Many men return to desk work around now.",
+   "7": "Wound check. The stitches dissolve on their own.",
+   "14": "Light exercise can usually restart if comfortable.",
+   "21": "Swelling mostly settled. Heavier lifting may be allowed after review.",
+   "28": "Back to normal routine for most men."
+  },
+  "miles": [
+   [
+    "Same day",
+    "The lab tells the team whether sperm were found"
+   ],
+   [
+    "1 to 2 weeks",
+    "Follow-up visit and plan with the IVF team"
+   ],
+   [
+    "3 to 6 months",
+    "Hormone check if a repeat procedure is being considered"
+   ]
+  ]
+ },
+ "faq": {
+  "toc": "Questions",
+  "qs": [
+   [
+    "Does azoospermia mean I can never have my own child?",
+    "No. Many men with azoospermia father children through sperm retrieval and ICSI. The chance depends on the cause, which is why the tests come first."
+   ],
+   [
+    "Can medicines bring sperm back?",
+    "Only for some hormone causes, such as low pituitary hormones, where treatment can restart production. For most other causes, medicine alone does not, and retrieval is needed."
+   ],
+   [
+    "Will micro-TESE affect my testosterone or erections?",
+    "Testosterone can dip for a few months and usually recovers. Erections are not directly affected. Taking only small targeted pieces helps protect hormone production."
+   ],
+   [
+    "Should sperm be retrieved on the same day as egg collection?",
+    "Either works. Many teams retrieve and freeze sperm first, so the couple knows sperm are available before the female partner starts IVF medicines."
+   ],
+   [
+    "Is the operation painful?",
+    "It is done under anaesthesia, and most men need simple pain relief for a few days afterwards."
+   ],
+   [
+    "Can a blockage be opened instead of retrieving sperm?",
+    "Sometimes. Microsurgical reconnection can restore sperm to the semen in selected blockages, such as after a vasectomy. The doctor discusses whether this suits you."
+   ],
+   [
+    "What if no sperm are found?",
+    "The team explains the findings and the realistic options, including donor sperm and adoption. Some men choose a second attempt after review."
+   ],
+   [
+    "Is there a genetic risk to a child?",
+    "Some causes, such as Y chromosome deletions, can be passed to sons. Genetic counselling before treatment explains what this means for your family. [[1]]"
+   ]
+  ],
+  "src": [
+   [
+    "Schlegel PN and colleagues, Diagnosis and treatment of infertility in men: AUA/ASRM guideline part I",
+    "https://asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-auaasrm-guideline-part-i-2020/",
+    "American Urological Association and American Society for Reproductive Medicine, 2020."
+   ],
+   [
+    "Men's Reproductive Health, TESE and micro-TESE: patient guide to sperm retrieval, lab processing and fertility success",
+    "https://mensreproductivehealth.com/tese-and-microtese-patient-guide-to-sperm-retrieval-lab-processing-and-fertility-success/",
+    "updated January 2026."
+   ],
+   [
+    "Microdissection versus conventional testicular sperm extraction in non-obstructive azoospermia: updated systematic review and meta-analysis",
+    "https://jpmsonline.com/article/microdissection-versus-conventional-testicular-sperm-extraction-in-non-obstructive-azoospermia-an-updated-systematic-review-and-meta-analysis-of-sperm-retrieval-rate-and-reproductive-outcomes-1348/",
+    "Journal of Pioneering Medical Sciences, 2026."
+   ]
+  ]
+ },
+ "related": [
+  [
+   "male-infertility.html",
+   "Service hub",
+   "Male infertility at Androcare",
+   "Back to the overview",
+   false
+  ],
+  [
+   "semen-analysis.html",
+   "Treatment guide",
+   "Semen analysis and DNA fragmentation",
+   "Read the guide",
+   false
+  ],
+  [
+   "sperm-banking.html",
+   "Treatment guide",
+   "Sperm banking",
+   "Read the guide",
+   false
+  ]
+ ],
+ "cta": {
+  "h2": [
+   "Zero sperm is",
+   "a starting point."
+  ],
+  "lede": "One visit with your reports maps out which path you are on and what the realistic chances are. WhatsApp opens with your message written for you.",
+  "wa": "Hello Androcare, my semen report shows zero sperm. I would like a consultation.",
+  "emerg": "Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the nearest emergency department."
+ }
+}

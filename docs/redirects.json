@@ -1,0 +1,177 @@
+[
+ {
+  "source": "/index.html",
+  "destination": "/",
+  "permanent": true
+ },
+ {
+  "source": "/whyandrocare.html",
+  "destination": "/dr-rahul-reddy/",
+  "permanent": true
+ },
+ {
+  "source": "/facilities.html",
+  "destination": "/clinic-and-visit/",
+  "permanent": true
+ },
+ {
+  "source": "/contactus.html",
+  "destination": "/contact/",
+  "permanent": true
+ },
+ {
+  "source": "/faq.html",
+  "destination": "/faq/",
+  "permanent": true
+ },
+ {
+  "source": "/services.html",
+  "destination": "/",
+  "permanent": true
+ },
+ {
+  "source": "/male-infertility.html",
+  "destination": "/male-infertility/",
+  "permanent": true
+ },
+ {
+  "source": "/maleinfertility.html",
+  "destination": "/male-infertility/",
+  "permanent": true
+ },
+ {
+  "source": "/causes.html",
+  "destination": "/male-infertility/",
+  "permanent": true
+ },
+ {
+  "source": "/riskfactors.html",
+  "destination": "/male-infertility/",
+  "permanent": true
+ },
+ {
+  "source": "/evaluation.html",
+  "destination": "/couple-fertility-evaluation/",
+  "permanent": true
+ },
+ {
+  "source": "/treatmentoptions.html",
+  "destination": "/male-infertility/",
+  "permanent": true
+ },
+ {
+  "source": "/surgeriesininfertility.html",
+  "destination": "/azoospermia-sperm-retrieval/",
+  "permanent": true
+ },
+ {
+  "source": "/varicocele-in-infertility.html",
+  "destination": "/varicocele-treatment/",
+  "permanent": true
+ },
+ {
+  "source": "/varicoceleininfertility.html",
+  "destination": "/varicocele-treatment/",
+  "permanent": true
+ },
+ {
+  "source": "/spermbanking.html",
+  "destination": "/sperm-banking/",
+  "permanent": true
+ },
+ {
+  "source": "/spermprocessing.html",
+  "destination": "/andrology-lab/",
+  "permanent": true
+ },
+ {
+  "source": "/andrologylab.html",
+  "destination": "/andrology-lab/",
+  "permanent": true
+ },
+ {
+  "source": "/advancedsemenanalysis.html",
+  "destination": "/semen-analysis/",
+  "permanent": true
+ },
+ {
+  "source": "/dfi.html",
+  "destination": "/semen-analysis/",
+  "permanent": true
+ },
+ {
+  "source": "/ros.html",
+  "destination": "/andrology-lab/",
+  "permanent": true
+ },
+ {
+  "source": "/sexual-dysfunction.html",
+  "destination": "/sexual-health/",
+  "permanent": true
+ },
+ {
+  "source": "/sexualdysfunction.html",
+  "destination": "/sexual-health/",
+  "permanent": true
+ },
+ {
+  "source": "/erectile-dysfunction.html",
+  "destination": "/erectile-dysfunction-penile-doppler/",
+  "permanent": true
+ },
+ {
+  "source": "/ejaculatory-dysfunction.html",
+  "destination": "/premature-delayed-ejaculation/",
+  "permanent": true
+ },
+ {
+  "source": "/eswt.html",
+  "destination": "/sexual-health/",
+  "permanent": true
+ },
+ {
+  "source": "/menshealth.html",
+  "destination": "/mens-health/",
+  "permanent": true
+ },
+ {
+  "source": "/andropause.html",
+  "destination": "/low-testosterone/",
+  "permanent": true
+ },
+ {
+  "source": "/lateonsethypogonadism.html",
+  "destination": "/low-testosterone/",
+  "permanent": true
+ },
+ {
+  "source": "/metabolicsyndrome.html",
+  "destination": "/low-testosterone/",
+  "permanent": true
+ },
+ {
+  "source": "/prostate.html",
+  "destination": "/prostatitis-clinic/",
+  "permanent": true
+ },
+ {
+  "source": "/gynaecomastia.html",
+  "destination": "/puberty-clinic/",
+  "permanent": true
+ },
+ {
+  "source": "/cosmetic.html",
+  "destination": "/cosmetic-circumcision-preputioplasty/",
+  "permanent": true
+ },
+ {
+  "source": "/flexible.html",
+  "destination": "/mens-health/",
+  "permanent": true
+ },
+ {
+  "source": "/other.html",
+  "destination": "/",
+  "permanent": true
+ }
+]
