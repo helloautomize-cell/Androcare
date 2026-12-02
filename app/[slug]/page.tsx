@@ -65,7 +65,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <style dangerouslySetInnerHTML={{ __html: extracted.css }} />
         <C />
         <JsonLd slug={slug} />
-        <PageScript js={extracted.js} slug={slug} />
+        <PageScript slug={slug} />
       </>
     );
   }

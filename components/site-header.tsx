@@ -184,8 +184,8 @@ export function SiteHeader() {
           <span className="hm">OPD by appointment</span>
           <span className="hm">{site.phones[0].display}</span>
           <span className="sp"></span><span className="hm">Text size</span>
-          <button type="button" id="tsA" aria-label="Normal text size" aria-pressed={!big} onClick={() => apply(false)}>A</button>
-          <button type="button" id="tsB" aria-label="Larger text size" aria-pressed={big} onClick={() => apply(true)}>A+</button>
+          <button type="button" id="tsA" aria-label="A normal text size" aria-pressed={!big} onClick={() => apply(false)}>A</button>
+          <button type="button" id="tsB" aria-label="A+ larger text size" aria-pressed={big} onClick={() => apply(true)}>A+</button>
         </div>
       </div>
 
@@ -208,9 +208,11 @@ export function SiteHeader() {
               >
                 Care areas <Chevron />
               </button>
-              <div className={`sn-mega${openMenu === "care" ? " open" : ""}`} id="snMega" hidden={mountedMenu !== "care"}>
-                <CareMenu close={() => closeDrop(true)} pathname={pathname} />
-              </div>
+              {mountedMenu === "care" ? (
+                <div className={`sn-mega${openMenu === "care" ? " open" : ""}`} id="snMega">
+                  <CareMenu close={() => closeDrop(true)} pathname={pathname} />
+                </div>
+              ) : null}
             </div>
             <div className="sn-dd" {...dropProps("treat")}>
               <button
@@ -223,9 +225,11 @@ export function SiteHeader() {
               >
                 Treatments <Chevron />
               </button>
-              <div className={`sn-mega sn-tmega${openMenu === "treat" ? " open" : ""}`} id="snTreat" hidden={mountedMenu !== "treat"}>
-                <TreatmentsMenu close={() => closeDrop(true)} pathname={pathname} />
-              </div>
+              {mountedMenu === "treat" ? (
+                <div className={`sn-mega sn-tmega${openMenu === "treat" ? " open" : ""}`} id="snTreat">
+                  <TreatmentsMenu close={() => closeDrop(true)} pathname={pathname} />
+                </div>
+              ) : null}
             </div>
             {mainLinks.map((l) => (
               <a key={l.href} href={l.href} aria-current={isActive(l.href) ? "page" : undefined}>{l.label}</a>
@@ -248,7 +252,8 @@ export function SiteHeader() {
         </div>
       </header>
 
-      <div className={`sn-drawer${drawerOpen ? " open" : ""}`} id="snDrawer" hidden={!drawerMounted} ref={drawerRef}>
+      {drawerMounted ? (
+      <div className={`sn-drawer${drawerOpen ? " open" : ""}`} id="snDrawer" ref={drawerRef}>
         <div className="sn-scrim" onClick={closeDrawer} />
         <div className="sn-sheet" role="dialog" aria-modal="true" aria-label="Menu">
           <div className="sn-sh">
@@ -300,6 +305,7 @@ export function SiteHeader() {
           <p className="sn-em">Medical emergency? Call 108 or 112.</p>
         </div>
       </div>
+      ) : null}
     </>
   );
 }

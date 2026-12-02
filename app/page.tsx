@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import { PageScript } from "@/components/page-script";
-import { JsonLd } from "@/components/json-ld";
-import { getMeta, getPage } from "@/lib/pages";
-import { getReactPage } from "@/lib/react-pages";
+import { getMeta } from "@/lib/pages";
+import { StaticPage } from "@/components/static-page";
+import "../content/pages/index.css";
 import { ogImagePath } from "@/lib/seo/schema";
 import { site } from "@/lib/site";
 
@@ -28,15 +27,17 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  const extracted = getPage("index");
-  const C = getReactPage("index")!;
   return (
     <>
-      {/* eslint-disable-next-line react/no-danger */}
-      <style dangerouslySetInnerHTML={{ __html: extracted.css }} />
-      <C />
-      <JsonLd slug="index" />
-      <PageScript js={extracted.js} slug="index" />
+      <link
+        rel="preload"
+        as="image"
+        href="/images/doctors/dr-g-rahul-reddy-hero-cutout-512.avif"
+        imageSrcSet="/images/doctors/dr-g-rahul-reddy-hero-cutout-512.avif 512w, /images/doctors/dr-g-rahul-reddy-hero-cutout-768.avif 768w"
+        imageSizes="(max-width: 560px) 280px, 495px"
+        fetchPriority="high"
+      />
+      <StaticPage slug="index" inlineCss={false} />
     </>
   );
 }

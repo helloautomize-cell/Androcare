@@ -42,7 +42,7 @@ export function SiteFooter() {
             <p>{site.phones[0].display}</p>
           </div>
           <div>
-            <h4>Care</h4>
+            <p className="fh">Care</p>
             <ul>
               {careLinks.map((l) => (
                 <li key={l.label}><a href={l.href}>{l.label}</a></li>
@@ -50,7 +50,7 @@ export function SiteFooter() {
             </ul>
           </div>
           <div>
-            <h4>Patients</h4>
+            <p className="fh">Patients</p>
             <ul>
               {patientLinks.map((l) => (
                 <li key={l.label}><a href={l.href}>{l.label}</a></li>
@@ -58,7 +58,7 @@ export function SiteFooter() {
             </ul>
           </div>
           <div>
-            <h4>Policies</h4>
+            <p className="fh">Policies</p>
             <ul>
               {policyLinks.map((l) => (
                 <li key={l.label}><a href={l.href}>{l.label}</a></li>

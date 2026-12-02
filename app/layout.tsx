@@ -84,6 +84,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en-IN" className={`${bricolage.variable} ${instrument.variable} ${jakarta.variable} ${jetbrains.variable}`}>
       <body>
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add(\"js\")" }} />
         <a className="skip-link" href="#top">Skip to content</a>
         <IconSprite />
         <SiteHeader />

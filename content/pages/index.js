@@ -4,6 +4,15 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(RM)addEventListener('DOMContentLoaded',()=>document.querySelectorAll('svg').forEach(v=>v.pauseAnimations&&v.pauseAnimations()));
 const root=document.documentElement;
 if(!RM)root.classList.add('js');
+const visualLoad=()=>{if(visualLoad.done)return;visualLoad.done=true;fetch('/fragments/index-visuals.json').then(r=>r.json()).then(f=>$$('[data-frag]').forEach(el=>{el.innerHTML=f[el.dataset.frag]||''})).catch(()=>{})};
+if(!RM&&matchMedia('(min-width:761px)').matches){const lv=()=>visualLoad();if('requestIdleCallback' in window)requestIdleCallback(lv,{timeout:2200});else setTimeout(lv,900)}
+
+const lazySecs=$$('main section:not(.hB)'),markLazy=el=>el.classList.add('lazy-on');
+const lio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){markLazy(e.target);lio.unobserve(e.target)}}),{rootMargin:'90% 0px'});
+lazySecs.forEach(el=>lio.observe(el));
+const revealAllLazy=()=>lazySecs.forEach(markLazy);addEventListener('focusin',revealAllLazy,{once:true});addEventListener('keydown',revealAllLazy,{once:true});addEventListener('touchstart',revealAllLazy,{once:true,passive:true});
+let lazyI=0;const revealLazy=()=>{if(lazyI<lazySecs.length)markLazy(lazySecs[lazyI++]);if(lazyI<lazySecs.length)setTimeout(()=>(window.requestIdleCallback||setTimeout)(revealLazy,window.requestIdleCallback?{timeout:900}:100),700)};
+setTimeout(()=>(window.requestIdleCallback||setTimeout)(revealLazy,window.requestIdleCallback?{timeout:1200}:150),3600);
 // split statement into words (text stays real)
 const say=$('#say');
 (function split(el){[...el.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(t=>{if(!t.trim()){f.append(t);return}const s=document.createElement('span');s.className='w';s.textContent=t;f.append(s)});n.replaceWith(f)}else{n.classList.add('w')}})})(say);
@@ -26,7 +35,7 @@ $$('#week > div')[(new Date().getDay()+6)%7]?.classList.add('td');
 const chaps=$$('.chap'),ills=$$('.ill'),mdots=$('#mdots'),pills=[['Head carries the DNA','Tail moves it forward','10 µm','sperm'],['Coiled tubes make sperm','Testosterone cells','1 cm','testis'],['Enlarged veins','Testis below','1 cm','veins'],['Fine tubes carry sperm','A blockage','1 mm','tubes'],['Pituitary signal','Testes respond','not to scale','signal'],['Healthy vessels','Steady blood flow','not to scale','flow']];
 mdots.replaceChildren();
 chaps.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Chapter '+(i+1));b.innerHTML='<i></i>';b.onclick=()=>{if(mob()||RM)setCh(i);else{const m=$('#microscope'),r=m.getBoundingClientRect();scrollTo({top:scrollY+r.top+(m.offsetHeight-innerHeight)*(i+.5)/6,behavior:'smooth'})}};mdots.append(b)});
-let cur=-1;function setCh(i){if(i===cur)return;cur=i;chaps.forEach((c,k)=>c.classList.toggle('on',k===i));ills.forEach((c,k)=>c.classList.toggle('on',k===i));$$('#mdots button').forEach((b,k)=>b.setAttribute('aria-current',k===i));$('#pA').textContent=pills[i][0];$('#pB').textContent=pills[i][1];$('#scl').textContent=pills[i][2];$('#ghost').textContent=pills[i][3]}
+let cur=-1;function setCh(i){if(i===cur)return;cur=i;chaps.forEach((c,k)=>c.classList.toggle('on',k===i));$$('.ill').forEach((c,k)=>c.classList.toggle('on',k===i));$$('#mdots button').forEach((b,k)=>b.setAttribute('aria-current',k===i));$('#pA').textContent=pills[i][0];$('#pB').textContent=pills[i][1];$('#scl').textContent=pills[i][2];$('#ghost').textContent=pills[i][3]}
 setCh(0);
 const mob=()=>innerWidth<=1100;
 const t0=Date.now();setInterval(()=>{$('#spc').textContent=fmt(Math.round((Date.now()-t0)/1000*1500))},200);
@@ -41,9 +50,12 @@ const vs=$$('.vstep'),vr=$$('#vrail li'),vrail=$('#vrail');let vi=0;
 const vpin=()=>!RM&&matchMedia('(min-width:901px) and (min-height:621px)').matches;
 function setV(i){if(i===vi)return;vi=i;vs.forEach((s,k)=>s.classList.toggle('on',k===i));vr.forEach((l,k)=>{l.classList.toggle('cur',k===i);l.classList.toggle('done',k<i)})}
 if(!vpin()){vs.forEach(s=>s.classList.add('static'));if(RM)vs.forEach(s=>s.classList.add('on'));else{const vio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');vio.unobserve(e.target)}}),{threshold:.3});vs.forEach(s=>vio.observe(s))}}
-$$('.split').forEach(el=>{let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.append(w);return}const s=document.createElement('span');s.className='sw';[...w].forEach(ch=>{const k=document.createElement('span');k.className='ch';k.style.setProperty('--i',i++);k.textContent=ch;s.append(k)});f.append(s)});c.replaceWith(f)}else if(c.nodeType===1)walk(c)})};walk(el)});
-const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
-$$('.split,.dframe,.dport,.pph,.ptile,.xA,.xD,#moments').forEach(e=>rio.observe(e));
+const splitOne=el=>{let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.append(w);return}const s=document.createElement('span');s.className='sw';[...w].forEach(ch=>{const k=document.createElement('span');k.className='ch';k.style.setProperty('--i',i++);k.textContent=ch;s.append(k)});f.append(s)});c.replaceWith(f)}else if(c.nodeType===1)walk(c)})};walk(el)};
+let rio;
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){sio.unobserve(e.target);splitOne(e.target);rio.observe(e.target)}}),{rootMargin:'320px 0px'});
+$$('.split').forEach(e=>sio.observe(e));
+rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+$$('.dframe,.dport,.pph,.ptile,.xA,.xD,#moments').forEach(e=>rio.observe(e));
 // concerns
 {const Q=[['01 · Fertility','We\'re trying for a baby','About half of couples who struggle to conceive have a male factor. It is common, and it is often treatable.','A low count, poor movement or a varicocele','A semen analysis and an examination','male infertility','/male-infertility/','i-baby'],
 ['02 · Sexual health','Erection problems','Often linked to blood flow, hormones or stress. The cause comes first, then the treatment.','Blood flow, hormones, stress or a medicine side effect','A private conversation, an examination and blood tests','erection problems','/sexual-health/','i-heart'],
@@ -133,19 +145,23 @@ const hdr=$('#hdr'),prog=$('#prog'),jt=$('#jtrack'),jbar=$('#jbar'),jc=$('#jcoun
 const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 function prog01(el){const r=el.getBoundingClientRect();return clamp(-r.top/(el.offsetHeight-innerHeight))}
 let ticking=false;
+const nearSet=new Set();
+const nearIO=new IntersectionObserver(es=>es.forEach(e=>nearSet[e.isIntersecting?'add':'delete'](e.target)),{rootMargin:'120% 0px 120% 0px'});
+[say,journey,micro,tl,svcs[0]?.parentElement].filter(Boolean).forEach(el=>nearIO.observe(el));
+const near=el=>nearSet.has(el);
 function frame(){ticking=false;const h=root.scrollHeight-innerHeight;
   hdr.classList.toggle('s',scrollY>60);prog.style.transform=`scaleX(${scrollY/h})`;
   // statement words
-  const sr=say.getBoundingClientRect(),sp=clamp((innerHeight*.85-sr.top)/(sr.height+innerHeight*.35));const lit=Math.round(sp*words.length);words.forEach((w,i)=>w.classList.toggle('on',RM||i<lit));
+  if(near(say)){const sr=say.getBoundingClientRect(),sp=clamp((innerHeight*.85-sr.top)/(sr.height+innerHeight*.35));const lit=Math.round(sp*words.length);words.forEach((w,i)=>w.classList.toggle('on',RM||i<lit))}
   if(RM)return;
   // journey horizontal
-  if(vpin()){const p=prog01(journey);vrail.style.setProperty('--vp',p);setV(Math.min(5,Math.floor(p*6)))}
+  if(vpin()&&near(journey)){const p=prog01(journey);vrail.style.setProperty('--vp',p);setV(Math.min(5,Math.floor(p*6)))}
   // microscope
-  if(!mob()){const p=prog01(micro);setCh(Math.min(5,Math.floor(p*6)));lens.style.transform=`scale(${.82+Math.min(p*4,1)*.18}) rotate(${p*40}deg)`}
+  if(!mob()&&near(micro)){const p=prog01(micro);setCh(Math.min(5,Math.floor(p*6)));lens.style.transform=`scale(${.82+Math.min(p*4,1)*.18}) rotate(${p*40}deg)`}
   // timeline
-  {const r=tl.getBoundingClientRect(),p=clamp((innerHeight*.8-r.top)/(innerHeight*.5));tlline.style.strokeDashoffset=1-p;stops.forEach((s,i)=>s.classList.toggle('on',p>=i/(stops.length-1)-.02))}
+  if(near(tl)){const r=tl.getBoundingClientRect(),p=clamp((innerHeight*.8-r.top)/(innerHeight*.5));tlline.style.strokeDashoffset=1-p;stops.forEach((s,i)=>s.classList.toggle('on',p>=i/(stops.length-1)-.02))}
   // service stack scale
-  if(innerWidth>760)svcs.forEach((s,i)=>{const n=svcs[i+1];if(!n){s.style.transform='';return}const nr=n.getBoundingClientRect(),sr2=s.getBoundingClientRect(),d=clamp((sr2.bottom-nr.top)/sr2.height);s.style.transform=`scale(${1-d*.06})`;s.style.filter=`brightness(${1-d*.25})`});
+  if(innerWidth>760&&near(svcs[0]?.parentElement))svcs.forEach((s,i)=>{const n=svcs[i+1];if(!n){s.style.transform='';return}const nr=n.getBoundingClientRect(),sr2=s.getBoundingClientRect(),d=clamp((sr2.bottom-nr.top)/sr2.height);s.style.transform=`scale(${1-d*.06})`;s.style.filter=`brightness(${1-d*.25})`});
 }
 addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});addEventListener('resize',frame);frame();
 // whatsapp prefill

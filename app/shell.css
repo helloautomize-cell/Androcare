@@ -92,7 +92,7 @@ html.sn-lock{overflow:hidden}
 footer{background:#082F3C;color:var(--on-dark-2);padding-block:72px 48px}
 .fq2{font:italic 400 clamp(1.7rem,3.6vw,2.9rem)/1.2 var(--f-a);color:var(--white);max-width:26ch;margin:0 0 56px}
 .fcols{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:32px}
-.fcols h4{font:500 11px var(--f-m);letter-spacing:.14em;text-transform:uppercase;color:var(--petrol-ink);margin:0 0 14px}
+.fcols .fh{font:500 11px var(--f-m);letter-spacing:.14em;text-transform:uppercase;color:var(--petrol-ink);margin:0 0 14px}
 .fcols ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
 .fcols a{color:var(--on-dark-2);text-decoration:none;font-size:15px}
 .fcols a:hover{color:var(--amber)}
@@ -110,7 +110,7 @@ footer{background:#082F3C;color:var(--on-dark-2);padding-block:72px 48px}
   .mbar{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:66;background:var(--ocean);border-radius:22px 22px 0 0;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));box-shadow:0 -12px 32px rgba(11,58,74,.28)}
   .mbar a{min-height:52px;border-radius:15px;display:flex;align-items:center;justify-content:center;gap:8px;color:var(--on-dark);text-decoration:none;font-weight:700;font-size:15px;background:rgba(255,255,255,.08)}
   .mbar a .ic{font-size:19px;width:19px;height:19px}
-  .mbar a.b{background:var(--teal-d);color:#fff}
+  nav.mbar a.b{background:var(--teal-d);color:#fff}
   body{padding-bottom:84px}
 }
 @media (max-width:760px){
