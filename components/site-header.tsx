@@ -145,6 +145,27 @@ export function SiteHeader() {
   }, []);
 
   useEffect(() => {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const frames = [...document.querySelectorAll<HTMLElement>(".im,.imgb")];
+    if (!frames.length) return;
+    const io = new IntersectionObserver(
+      (entries) => entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      }),
+      { threshold: 0.18, rootMargin: "0px 0px -4% 0px" }
+    );
+    frames.forEach((frame) => {
+      if (frame.classList.contains("in")) return;
+      if (frame.getBoundingClientRect().top < window.innerHeight * 0.9) frame.classList.add("in");
+      else io.observe(frame);
+    });
+    return () => io.disconnect();
+  }, [pathname]);
+
+  useEffect(() => {
     const onDocClick = (e: MouseEvent) => {
       if (openMenu && rootRef.current && !rootRef.current.contains(e.target as Node)) closeDrop(true);
     };

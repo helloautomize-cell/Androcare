@@ -38,16 +38,49 @@ function ac(h: [string, string], cls = "tp-ac"): ReactNode {
 
 function PlacedImage({ img }: { img: PlacedImg }) {
   return (
-    <>
-      <figure className="imgb tp-up" style={{ margin: "clamp(18px,3vh,28px) 0" }}>
+    <figure className="p3 tp-up">
+      <div className="im">
         <picture>
           <source srcSet={`${img.base}.webp`} type="image/webp" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${img.base}.jpg`} alt={img.alt} width={img.w} height={img.h} loading="lazy" />
+          <img
+            src={`${img.base}.jpg`}
+            alt={img.alt}
+            width={img.w}
+            height={img.h}
+            loading="lazy"
+            decoding="async"
+            sizes="(max-width: 900px) calc(100vw - 36px), 720px"
+          />
+        </picture>
+      </div>
+      <figcaption className="im-cap">{img.caption}</figcaption>
+    </figure>
+  );
+}
+
+function HeroMedia({ img }: { img: PlacedImg }) {
+  const doctor = img.base.includes("/doctors/");
+  return (
+    <div className="p8-wrap tp-hero-media">
+      <figure className={`im p8${img.h > img.w ? " tall" : ""}`}>
+        <picture>
+          <source srcSet={`${img.base}.webp`} type="image/webp" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={`${img.base}.jpg`}
+            alt={img.alt}
+            width={img.w}
+            height={img.h}
+            decoding="async"
+            fetchPriority="high"
+            sizes="(max-width: 900px) calc(100vw - 36px), 560px"
+            style={{ objectPosition: doctor ? "50% 18%" : "50% 50%" }}
+          />
         </picture>
       </figure>
-      <p className="imgb-cap">{img.caption}</p>
-    </>
+      <span className="p8-badge">{img.caption}</span>
+    </div>
   );
 }
 
@@ -108,15 +141,15 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
             <p className="tp-dek tp-up">{P.dek}</p>
             <div className="tp-by tp-up">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/images/doctors/dr-g-rahul-reddy-avatar.webp" alt="" loading="lazy" />
+              <img src="/images/doctors/dr-g-rahul-reddy-avatar.webp" alt="" width={800} height={800} loading="lazy" decoding="async" />
               <div>
                 <b>Medically reviewed by Dr. G. Rahul Reddy</b>
                 <span>Consultant andrologist · Updated 1 December 2026 · {P.read} minute read</span>
               </div>
             </div>
           </div>
-          <aside className="tp-glance tp-up" aria-label="At a glance">
-            <div className="tp-lens" aria-hidden="true" dangerouslySetInnerHTML={{ __html: art.lens }} />
+          <aside className={`tp-glance tp-up${timg?.hero ? " has-media" : ""}`} aria-label="At a glance">
+            {timg?.hero ? <HeroMedia img={timg.hero} /> : <div className="tp-lens" aria-hidden="true" dangerouslySetInnerHTML={{ __html: art.lens }} />}
             <div className="tp-gcard">
               <span className="tp-gk">At a glance</span>
               <dl>
@@ -178,7 +211,6 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
         </aside>
 
         <article className="tp-article">
-          {timg?.hero && <PlacedImage img={timg.hero} />}
           {P.quick && (
             <section className="tp-sec" id="quick">
               <span className="eb tp-up">
@@ -622,27 +654,47 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
       {/* closing cta */}
       <section className="pad dark fh-cta" id="book">
         <div className="wrap">
-          <span className="eb">
-            <span className="b" />
-            Ready when you are
-          </span>
-          <h2 className="fh-h2">
-            {P.cta.h2[0]} <span className="fh-ac">{P.cta.h2[1]}</span>
-          </h2>
-          <p className="lede">{P.cta.lede}</p>
-          <div className="fh-acts" style={{ justifyContent: "center" }}>
-            <a className="btn btn-c mag" href={waLink(P.cta.wa)} target="_blank" rel="noopener">
-              Book on WhatsApp{" "}
-              <span className="o">
-                <Ic n="wa" />
+          <div className="p9 tp-book-panel">
+            <div className="txt">
+              <span className="eb">
+                <span className="b" />
+                Ready when you are
               </span>
-            </a>
-            <a className="btn btn-g" href="tel:+918332850090">
-              <Ic n="phone" style={{ fontSize: 19 }} />
-              +91 83328 50090
-            </a>
+              <h2 className="fh-h2">
+                {P.cta.h2[0]} <span className="fh-ac">{P.cta.h2[1]}</span>
+              </h2>
+              <p className="lede">{P.cta.lede}</p>
+              <div className="fh-acts">
+                <a className="btn btn-c mag" href={waLink(P.cta.wa)} target="_blank" rel="noopener">
+                  Book on WhatsApp{" "}
+                  <span className="o">
+                    <Ic n="wa" />
+                  </span>
+                </a>
+                <a className="btn btn-g" href="tel:+918332850090">
+                  <Ic n="phone" style={{ fontSize: 19 }} />
+                  +91 83328 50090
+                </a>
+              </div>
+              <p className="fh-emerg">{P.cta.emerg}</p>
+            </div>
+            <figure className="im">
+              <picture>
+                <source srcSet="/images/doctors/dr-rahul-whatsapp.webp" type="image/webp" />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/doctors/dr-rahul-whatsapp.jpg"
+                  alt="Dr. G. Rahul Reddy at the clinic reception holding a phone"
+                  width="1122"
+                  height="1402"
+                  loading="lazy"
+                  decoding="async"
+                  sizes="(max-width: 760px) calc(100vw - 36px), 340px"
+                />
+              </picture>
+              <span className="p8-badge p9-badge">AI-enhanced portrait</span>
+            </figure>
           </div>
-          <p className="fh-emerg">{P.cta.emerg}</p>
         </div>
       </section>
 

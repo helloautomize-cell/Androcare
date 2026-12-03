@@ -34,7 +34,7 @@ export default function Home() {
         as="image"
         href="/images/doctors/dr-g-rahul-reddy-hero-cutout-512.avif"
         imageSrcSet="/images/doctors/dr-g-rahul-reddy-hero-cutout-512.avif 512w, /images/doctors/dr-g-rahul-reddy-hero-cutout-768.avif 768w"
-        imageSizes="(max-width: 560px) 280px, 495px"
+        imageSizes="(max-width: 560px) 210px, 495px"
         fetchPriority="high"
       />
       <StaticPage slug="index" inlineCss={false} />
