@@ -92,7 +92,7 @@ html.sn-lock{overflow:hidden}
 footer{background:#082F3C;color:var(--on-dark-2);padding-block:72px 48px}
 .fq2{font:italic 400 clamp(1.7rem,3.6vw,2.9rem)/1.2 var(--f-a);color:var(--white);max-width:26ch;margin:0 0 56px}
 .fcols{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:32px}
-.fcols .fh{font:500 11px var(--f-m);letter-spacing:.14em;text-transform:uppercase;color:var(--petrol-ink);margin:0 0 14px}
+.fcols .fh{font:500 11px var(--f-m);letter-spacing:.14em;text-transform:uppercase;color:var(--petrol-ink);margin:0 0 14px;background:transparent}
 .fcols ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
 .fcols a{color:var(--on-dark-2);text-decoration:none;font-size:15px}
 .fcols a:hover{color:var(--amber)}
