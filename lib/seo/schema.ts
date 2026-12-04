@@ -396,7 +396,7 @@ function enhanceWebpage(node: JsonObject, slug: string): JsonObject {
   };
   if (types.includes("MedicalWebPage")) {
     out.author = ref(IDS.organization);
-    out.lastReviewed = MEDICAL_REVIEW_DATE;
+    out.lastReviewed = node.lastReviewed ?? MEDICAL_REVIEW_DATE;
     out.audience = { "@type": "MedicalAudience", audienceType: "Patient" };
     out.specialty = "https://schema.org/Urologic";
     if (citations.length) out.citation = citations;

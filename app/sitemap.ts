@@ -22,6 +22,39 @@ const IMAGES = {
   ],
 };
 
+const ANSWER_SLUGS = [
+  "low-sperm-count-treatment",
+  "azoospermia-can-i-become-a-father",
+  "low-sperm-count-without-ivf",
+  "poor-sperm-motility-natural-pregnancy",
+  "sperm-retrieval-procedure",
+  "vasectomy-reversal-success",
+  "male-infertility-tests",
+  "when-should-men-get-sperm-tested",
+  "casa-vs-regular-semen-analysis",
+  "sperm-banking-who-needs-it",
+  "andrologist-vs-urologist",
+  "varicocele-surgery-or-not",
+  "microsurgical-varicocele-surgery-fertility",
+  "varicocele-symptoms",
+  "varicocele-vs-hydrocele",
+  "scrotal-heaviness-after-standing",
+  "is-erectile-dysfunction-curable",
+  "erection-problems-at-30",
+  "shockwave-therapy-erectile-dysfunction",
+  "penile-implant-when-recommended",
+  "penile-doppler-test",
+  "premature-ejaculation-treatment",
+  "low-testosterone-symptoms",
+  "andropause-symptoms",
+  "delayed-puberty-in-boys",
+  "gynaecomastia-or-chest-fat",
+  "gynaecomastia-without-surgery",
+  "enlarged-prostate-surgery-or-medicine",
+  "night-urination-enlarged-prostate",
+  "blood-in-urine-causes",
+];
+
 const ORDER: { path: string; images?: string[] }[] = [
   { path: "/", images: IMAGES.home },
   { path: "/dr-rahul-reddy/", images: IMAGES.doctor },
@@ -53,6 +86,8 @@ const ORDER: { path: string; images?: string[] }[] = [
   { path: "/accessibility/" },
   { path: "/cookie-settings/" },
   { path: "/editorial-policy/" },
+  { path: "/answers/" },
+  ...ANSWER_SLUGS.map((slug) => ({ path: `/answers/${slug}/` })),
 ];
 
 const HUBS = new Set(["male-infertility", "sexual-health", "microsurgery", "day-care-surgery", "mens-health"]);
@@ -92,7 +127,8 @@ function priorityAndFrequency(slug: string): Pick<MetadataRoute.Sitemap[number],
   if (slug === "index") return { priority: 1, changeFrequency: "monthly" };
   if (HUBS.has(slug)) return { priority: 0.9, changeFrequency: "monthly" };
   if (GUIDES.has(slug)) return { priority: 0.85, changeFrequency: "monthly" };
-  if (slug === "faq" || slug === "contact") return { priority: 0.8, changeFrequency: "monthly" };
+  if (slug === "faq" || slug === "contact" || slug === "answers") return { priority: 0.8, changeFrequency: "monthly" };
+  if (slug.startsWith("answers/")) return { priority: 0.75, changeFrequency: "monthly" };
   if (slug === "dr-rahul-reddy" || slug === "clinic-and-visit") return { priority: 0.8, changeFrequency: "yearly" };
   if (LEGAL.has(slug)) return { priority: 0.3, changeFrequency: "yearly" };
   return { priority: 0.6, changeFrequency: "monthly" };

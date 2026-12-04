@@ -95,6 +95,7 @@ export const treatmentGroupsFlat: TreatmentGroup[] = treatmentColumns.flat();
 export const mainLinks = [
   { href: "/dr-rahul-reddy/", label: "The doctor" },
   { href: "/clinic-and-visit/", label: "Your visit" },
+  { href: "/answers/", label: "Answers" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
@@ -104,6 +105,7 @@ export const clinicLinks = [
   { href: "/clinic-and-visit/", label: "Your visit" },
   { href: "/#concerns", label: "Concerns" },
   { href: "/faq/", label: "FAQ" },
+  { href: "/answers/", label: "Answers" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 

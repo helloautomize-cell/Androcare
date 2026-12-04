@@ -8,6 +8,39 @@ const MEDICAL_REVIEW_DATE = "2026-12-01";
 const rows = parseCsv(fs.readFileSync(path.join(ROOT, "docs", "seo-meta.csv"), "utf8"));
 const bySlug = new Map(rows.map((row) => [row.slug, row]));
 
+const ANSWER_SLUGS = [
+  "low-sperm-count-treatment",
+  "azoospermia-can-i-become-a-father",
+  "low-sperm-count-without-ivf",
+  "poor-sperm-motility-natural-pregnancy",
+  "sperm-retrieval-procedure",
+  "vasectomy-reversal-success",
+  "male-infertility-tests",
+  "when-should-men-get-sperm-tested",
+  "casa-vs-regular-semen-analysis",
+  "sperm-banking-who-needs-it",
+  "andrologist-vs-urologist",
+  "varicocele-surgery-or-not",
+  "microsurgical-varicocele-surgery-fertility",
+  "varicocele-symptoms",
+  "varicocele-vs-hydrocele",
+  "scrotal-heaviness-after-standing",
+  "is-erectile-dysfunction-curable",
+  "erection-problems-at-30",
+  "shockwave-therapy-erectile-dysfunction",
+  "penile-implant-when-recommended",
+  "penile-doppler-test",
+  "premature-ejaculation-treatment",
+  "low-testosterone-symptoms",
+  "andropause-symptoms",
+  "delayed-puberty-in-boys",
+  "gynaecomastia-or-chest-fat",
+  "gynaecomastia-without-surgery",
+  "enlarged-prostate-surgery-or-medicine",
+  "night-urination-enlarged-prostate",
+  "blood-in-urine-causes",
+];
+
 const ORDER = [
   "index",
   "dr-rahul-reddy",
@@ -39,6 +72,8 @@ const ORDER = [
   "accessibility",
   "cookie-settings",
   "editorial-policy",
+  "answers",
+  ...ANSWER_SLUGS.map((slug) => `answers/${slug}`),
 ];
 
 const GROUPS = [
@@ -64,6 +99,7 @@ const GROUPS = [
     ],
   ],
   ["Trust, rights and policies", ["privacy-policy", "terms", "patient-rights", "accessibility", "cookie-settings", "editorial-policy"]],
+  ["Answer pages", ["answers", ...ANSWER_SLUGS.map((slug) => `answers/${slug}`)]],
 ];
 
 function parseCsvLine(line) {
@@ -194,11 +230,20 @@ function normalizeFooterMirror(slug) {
 
 for (const slug of FOOTER_MIRROR_SLUGS) normalizeFooterMirror(slug);
 
+function reviewDateFor(slug) {
+  const file = path.join(ROOT, "public", `${slug}.md`);
+  if (slug.startsWith("answers") && fs.existsSync(file)) {
+    const existing = fs.readFileSync(file, "utf8").match(/^medical_review_date:\s*(\d{4}-\d{2}-\d{2})/m)?.[1];
+    if (existing) return existing;
+  }
+  return MEDICAL_REVIEW_DATE;
+}
+
 function normalizeReviewMetadata(slug) {
   const file = path.join(ROOT, "public", `${slug}.md`);
   if (!fs.existsSync(file)) return;
   let text = fs.readFileSync(file, "utf8").replace(/\r\n/g, "\n");
-  const reviewed = `medical_review: reviewed\nmedical_reviewer: ${MEDICAL_REVIEWER}\nmedical_review_date: ${MEDICAL_REVIEW_DATE}`;
+  const reviewed = `medical_review: reviewed\nmedical_reviewer: ${MEDICAL_REVIEWER}\nmedical_review_date: ${reviewDateFor(slug)}`;
   text = text.replace(/^medical_review:[^\n]*(?:\nmedical_reviewer:[^\n]*)?(?:\nmedical_review_date:[^\n]*)?/m, reviewed);
   fs.writeFileSync(file, text, "utf8");
 }
@@ -431,7 +476,7 @@ function fullFile() {
       `URL: ${row.url}`,
       `MARKDOWN: ${markdownUrl(slug)}`,
       `LAST_UPDATED: ${frontmatter.last_updated ?? "not published"}`,
-      `MEDICAL_REVIEW: reviewed by ${MEDICAL_REVIEWER} on ${MEDICAL_REVIEW_DATE}`,
+      `MEDICAL_REVIEW: reviewed by ${MEDICAL_REVIEWER} on ${reviewDateFor(slug)}`,
       `DESCRIPTION: ${row.description}`,
       `${"=".repeat(78)}\n`,
       markdownBody(slug, body),
