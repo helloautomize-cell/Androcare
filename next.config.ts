@@ -24,6 +24,13 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: "/patient-guides/:slug.md",
+        headers: [
+          { key: "content-type", value: "text/markdown; charset=utf-8" },
+          { key: "cache-control", value: "public, max-age=3600" },
+        ],
+      },
+      {
         source: "/llms.txt",
         headers: [
           { key: "content-type", value: "text/plain; charset=utf-8" },

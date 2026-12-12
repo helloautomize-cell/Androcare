@@ -8,7 +8,7 @@ Full text of every public page in one ingestible file: [llms-full.txt](https://a
 
 ## Canonical machine-readable endpoints
 
-- [Complete machine-readable content](https://androcare.in/llms-full.txt): full markdown text of all 61 public pages.
+- [Complete machine-readable content](https://androcare.in/llms-full.txt): full markdown text of all 74 public pages.
 - [XML sitemap](https://androcare.in/sitemap.xml): canonical URLs, image entries and update dates.
 - [robots.txt](https://androcare.in/robots.txt): crawler permissions, sitemap and LLM-file discovery.
 - [Editorial policy and medical review process](https://androcare.in/editorial-policy/): sourcing, review and update rules.
@@ -215,6 +215,22 @@ Start with [Men's Health Clinic, Hyderabad](https://androcare.in/mens-health/), 
 - [Waking 4 to 5 Times at Night to Urinate: Enlarged Prostate?](https://androcare.in/answers/night-urination-enlarged-prostate/): Waking several times at night to urinate (nocturia) is often due to an enlarged prostate, but heart, sleep, sugar and fluid habits also cause it. [Markdown mirror](https://androcare.in/answers/night-urination-enlarged-prostate.md)
 - [Blood in Urine: Is It Serious and Which Doctor Should I See?](https://androcare.in/answers/blood-in-urine-causes/): Blood in urine always needs evaluation by a urologist. Causes range from infection and stones to prostate enlargement and bladder cancer. Learn the tests. [Markdown mirror](https://androcare.in/answers/blood-in-urine-causes.md)
 
+## Patient guides
+
+- [Patient Guides by Dr. G. Rahul Reddy](https://androcare.in/patient-guides/): In-depth, plain-language patient guides on trying to conceive and erectile dysfunction, reviewed by Dr. G. Rahul Reddy at Androcare, Jubilee Hills, Hyderabad. [Markdown mirror](https://androcare.in/patient-guides.md)
+- [Trying to Conceive: A Couple's Fertility Roadmap](https://androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap/): Trying to conceive: when to see a doctor, how husband and wife are tested, and how timing, IUI, IVF and ICSI fit. Guidance from a Hyderabad andrologist. [Markdown mirror](https://androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap.md)
+- [Fertile Window for Conception: A Guide for Husbands](https://androcare.in/patient-guides/fertile-window-timing-husbands/): The fertile window for conception explained for husbands: how ovulation timing works, how often to have intercourse and when to stop timing and get tested. [Markdown mirror](https://androcare.in/patient-guides/fertile-window-timing-husbands.md)
+- [IUI vs IVF vs ICSI: Which Fits the Semen Result?](https://androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result/): IUI, IVF and ICSI explained in plain terms, with how a semen result points toward each treatment and why the woman's assessment matters just as much. [Markdown mirror](https://androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result.md)
+- [Unexplained Infertility: Male Factor Checks Explained](https://androcare.in/patient-guides/unexplained-infertility-male-factor/): Unexplained infertility with normal reports: what a routine semen analysis can miss, what further male checks may help and what couples can do next. [Markdown mirror](https://androcare.in/patient-guides/unexplained-infertility-male-factor.md)
+- [Male Age and Fertility: Does Father's Age Matter?](https://androcare.in/patient-guides/fathers-age-and-fertility/): Does a man's age affect fertility? What research suggests about sperm quality, how it compares with a woman's age and when older men should get tested. [Markdown mirror](https://androcare.in/patient-guides/fathers-age-and-fertility.md)
+- [Sperm Booster Supplements: What the Evidence Says](https://androcare.in/patient-guides/sperm-booster-supplements-evidence/): Do sperm booster supplements work? What research generally shows about antioxidants and herbal products, the risks of unregulated products and safer steps. [Markdown mirror](https://androcare.in/patient-guides/sperm-booster-supplements-evidence.md)
+- [Erectile Dysfunction Treatment: Causes and Options](https://androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment/): Erectile dysfunction treatment explained: causes, tests, penile Doppler, tablets, shockwave and implants, and why erection problems can signal other illness. [Markdown mirror](https://androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment.md)
+- [ED Tablets Side Effects, Safe Use and Who Must Avoid](https://androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use/): ED tablets side effects and safe use: how PDE5 inhibitors work, who must avoid them, the nitrate warning and why a doctor must check your heart first. [Markdown mirror](https://androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use.md)
+- [Diabetes and Erectile Dysfunction: The Link Explained](https://androcare.in/patient-guides/erectile-dysfunction-and-diabetes/): How diabetes affects erections: why high blood sugar damages vessels and nerves, why ED can be the first sign of diabetes and what helps protect erections. [Markdown mirror](https://androcare.in/patient-guides/erectile-dysfunction-and-diabetes.md)
+- [Erectile Dysfunction and Heart Disease: Early Warning](https://androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning/): Erectile dysfunction can be an early sign of heart disease. Learn why penile arteries show strain first, what checks help and when to seek urgent care. [Markdown mirror](https://androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning.md)
+- [Performance Anxiety and Erections: Mind or Body?](https://androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction/): Performance anxiety or a physical cause? How doctors read morning erections and other clues, why both are checked and how counselling and treatment help. [Markdown mirror](https://androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction.md)
+- [Buying ED Pills Online in India: Risks to Know](https://androcare.in/patient-guides/buying-ed-medicines-online-risks/): Risks of buying ED pills online in India: counterfeit and hidden drugs, dangerous heart-medicine interactions, unlicensed clinics and a safer private route. [Markdown mirror](https://androcare.in/patient-guides/buying-ed-medicines-online-risks.md)
+
 ## Contact and booking
 
 - WhatsApp and phone: +91 83328 50090
@@ -225,4 +241,4 @@ Start with [Men's Health Clinic, Hyderabad](https://androcare.in/mens-health/), 
 - What to expect at the first visit: [The Clinic and Your First Visit](https://androcare.in/clinic-and-visit/)
 - Common privacy, fee, preparation and recovery answers: [Patient Questions and Answers](https://androcare.in/faq/)
 
-Last content update reflected in the markdown mirrors: 2026-12-01
+Last content update reflected in the markdown mirrors: 2026-12-12

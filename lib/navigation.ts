@@ -96,6 +96,7 @@ export const mainLinks = [
   { href: "/dr-rahul-reddy/", label: "The doctor" },
   { href: "/clinic-and-visit/", label: "Your visit" },
   { href: "/answers/", label: "Answers" },
+  { href: "/patient-guides/", label: "Guides" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
@@ -106,6 +107,7 @@ export const clinicLinks = [
   { href: "/#concerns", label: "Concerns" },
   { href: "/faq/", label: "FAQ" },
   { href: "/answers/", label: "Answers" },
+  { href: "/patient-guides/", label: "Patient guides" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 

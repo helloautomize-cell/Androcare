@@ -55,6 +55,21 @@ const ANSWER_SLUGS = [
   "blood-in-urine-causes",
 ];
 
+const GUIDE_SLUGS = [
+  "trying-to-conceive-couple-fertility-roadmap",
+  "fertile-window-timing-husbands",
+  "iui-vs-ivf-vs-icsi-semen-result",
+  "unexplained-infertility-male-factor",
+  "fathers-age-and-fertility",
+  "sperm-booster-supplements-evidence",
+  "erectile-dysfunction-causes-tests-treatment",
+  "erection-tablets-pde5-inhibitors-safe-use",
+  "erectile-dysfunction-and-diabetes",
+  "erectile-dysfunction-heart-disease-warning",
+  "performance-anxiety-psychological-erectile-dysfunction",
+  "buying-ed-medicines-online-risks",
+];
+
 const ORDER: { path: string; images?: string[] }[] = [
   { path: "/", images: IMAGES.home },
   { path: "/dr-rahul-reddy/", images: IMAGES.doctor },
@@ -88,6 +103,8 @@ const ORDER: { path: string; images?: string[] }[] = [
   { path: "/editorial-policy/" },
   { path: "/answers/" },
   ...ANSWER_SLUGS.map((slug) => ({ path: `/answers/${slug}/` })),
+  { path: "/patient-guides/" },
+  ...GUIDE_SLUGS.map((slug) => ({ path: `/patient-guides/${slug}/` })),
 ];
 
 const HUBS = new Set(["male-infertility", "sexual-health", "microsurgery", "day-care-surgery", "mens-health"]);
@@ -127,8 +144,8 @@ function priorityAndFrequency(slug: string): Pick<MetadataRoute.Sitemap[number],
   if (slug === "index") return { priority: 1, changeFrequency: "monthly" };
   if (HUBS.has(slug)) return { priority: 0.9, changeFrequency: "monthly" };
   if (GUIDES.has(slug)) return { priority: 0.85, changeFrequency: "monthly" };
-  if (slug === "faq" || slug === "contact" || slug === "answers") return { priority: 0.8, changeFrequency: "monthly" };
-  if (slug.startsWith("answers/")) return { priority: 0.75, changeFrequency: "monthly" };
+  if (slug === "faq" || slug === "contact" || slug === "answers" || slug === "patient-guides") return { priority: 0.8, changeFrequency: "monthly" };
+  if (slug.startsWith("answers/") || slug.startsWith("patient-guides/")) return { priority: 0.75, changeFrequency: "monthly" };
   if (slug === "dr-rahul-reddy" || slug === "clinic-and-visit") return { priority: 0.8, changeFrequency: "yearly" };
   if (LEGAL.has(slug)) return { priority: 0.3, changeFrequency: "yearly" };
   return { priority: 0.6, changeFrequency: "monthly" };

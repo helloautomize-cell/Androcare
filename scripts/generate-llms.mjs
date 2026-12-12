@@ -41,6 +41,21 @@ const ANSWER_SLUGS = [
   "blood-in-urine-causes",
 ];
 
+const GUIDE_SLUGS = [
+  "trying-to-conceive-couple-fertility-roadmap",
+  "fertile-window-timing-husbands",
+  "iui-vs-ivf-vs-icsi-semen-result",
+  "unexplained-infertility-male-factor",
+  "fathers-age-and-fertility",
+  "sperm-booster-supplements-evidence",
+  "erectile-dysfunction-causes-tests-treatment",
+  "erection-tablets-pde5-inhibitors-safe-use",
+  "erectile-dysfunction-and-diabetes",
+  "erectile-dysfunction-heart-disease-warning",
+  "performance-anxiety-psychological-erectile-dysfunction",
+  "buying-ed-medicines-online-risks",
+];
+
 const ORDER = [
   "index",
   "dr-rahul-reddy",
@@ -74,6 +89,8 @@ const ORDER = [
   "editorial-policy",
   "answers",
   ...ANSWER_SLUGS.map((slug) => `answers/${slug}`),
+  "patient-guides",
+  ...GUIDE_SLUGS.map((slug) => `patient-guides/${slug}`),
 ];
 
 const GROUPS = [
@@ -100,6 +117,7 @@ const GROUPS = [
   ],
   ["Trust, rights and policies", ["privacy-policy", "terms", "patient-rights", "accessibility", "cookie-settings", "editorial-policy"]],
   ["Answer pages", ["answers", ...ANSWER_SLUGS.map((slug) => `answers/${slug}`)]],
+  ["Patient guides", ["patient-guides", ...GUIDE_SLUGS.map((slug) => `patient-guides/${slug}`)]],
 ];
 
 function parseCsvLine(line) {
@@ -232,7 +250,7 @@ for (const slug of FOOTER_MIRROR_SLUGS) normalizeFooterMirror(slug);
 
 function reviewDateFor(slug) {
   const file = path.join(ROOT, "public", `${slug}.md`);
-  if (slug.startsWith("answers") && fs.existsSync(file)) {
+  if ((slug.startsWith("answers") || slug.startsWith("patient-guides")) && fs.existsSync(file)) {
     const existing = fs.readFileSync(file, "utf8").match(/^medical_review_date:\s*(\d{4}-\d{2}-\d{2})/m)?.[1];
     if (existing) return existing;
   }
