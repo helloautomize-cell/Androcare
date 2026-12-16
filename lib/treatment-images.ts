@@ -2,10 +2,10 @@
 export type PlacedImg = { base: string; w: number; h: number; alt: string; caption: string };
 
 const doc = (base: string, w: number, h: number, alt: string): PlacedImg => ({
-  base: `/images/doctors/${base}`, w, h, alt, caption: "AI-enhanced portrait",
+  base: `/images/doctors/${base}`, w, h, alt, caption: "",
 });
 const scene = (base: string, w: number, h: number, alt: string): PlacedImg => ({
-  base: `/images/scenes/${base}`, w, h, alt, caption: "AI-generated illustration",
+  base: `/images/scenes/${base}`, w, h, alt, caption: "",
 });
 
 export const treatmentImages: Record<string, { hero?: PlacedImg; sections?: Record<string, PlacedImg> }> = {

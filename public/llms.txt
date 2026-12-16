@@ -179,7 +179,7 @@ Start with [Men's Health Clinic, Hyderabad](https://androcare.in/mens-health/), 
 - [Patient Rights and Responsibilities](https://androcare.in/patient-rights/): Your rights as a patient at Androcare, Jubilee Hills: information, consent, privacy, second opinions, records, fair fees and a clear way to raise a complaint. [Markdown mirror](https://androcare.in/patient-rights.md)
 - [Accessibility Statement](https://androcare.in/accessibility/): How the Androcare website and clinic in Jubilee Hills are made usable for everyone: larger text, keyboard access, screen reader support and help in Telugu. [Markdown mirror](https://androcare.in/accessibility.md)
 - [Cookie Settings and Preferences](https://androcare.in/cookie-settings/): See what the Androcare website stores on your device, turn optional analytics on or off, and clear saved preferences. Essential storage only, unless you agree. [Markdown mirror](https://androcare.in/cookie-settings.md)
-- [Editorial Policy and Medical Review](https://androcare.in/editorial-policy/): How Androcare writes, reviews and updates its health pages: medical review by Dr. G. Rahul Reddy, trusted sources, no paid content and clear AI image labels. [Markdown mirror](https://androcare.in/editorial-policy.md)
+- [Editorial Policy and Medical Review](https://androcare.in/editorial-policy/): How Androcare writes, reviews and updates its health pages: medical review by Dr. G. Rahul Reddy, trusted sources and no paid content. [Markdown mirror](https://androcare.in/editorial-policy.md)
 
 ## Answer pages
 

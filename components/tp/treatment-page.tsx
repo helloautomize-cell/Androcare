@@ -54,7 +54,6 @@ function PlacedImage({ img }: { img: PlacedImg }) {
           />
         </picture>
       </div>
-      <figcaption className="im-cap">{img.caption}</figcaption>
     </figure>
   );
 }
@@ -79,7 +78,6 @@ function HeroMedia({ img }: { img: PlacedImg }) {
           />
         </picture>
       </figure>
-      <span className="p8-badge">{img.caption}</span>
     </div>
   );
 }
@@ -692,7 +690,6 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
                   sizes="(max-width: 760px) calc(100vw - 36px), 340px"
                 />
               </picture>
-              <span className="p8-badge p9-badge">AI-enhanced portrait</span>
             </figure>
           </div>
         </div>

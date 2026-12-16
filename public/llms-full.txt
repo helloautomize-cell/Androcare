@@ -8723,7 +8723,7 @@ URL: https://androcare.in/editorial-policy/
 MARKDOWN: https://androcare.in/editorial-policy.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
-DESCRIPTION: How Androcare writes, reviews and updates its health pages: medical review by Dr. G. Rahul Reddy, trusted sources, no paid content and clear AI image labels.
+DESCRIPTION: How Androcare writes, reviews and updates its health pages: medical review by Dr. G. Rahul Reddy, trusted sources and no paid content.
 ==============================================================================
 
 # How we write and review our health pages
@@ -8778,14 +8778,10 @@ We do not use forums, social media posts or commercial product claims as evidenc
 - No claims of being the "best", "first" or "only" unless backed by a named, dated award, and then only as the award's own wording.
 
 ## Images on this site
-**In plain words:** Real where it matters, clearly labelled where not.
+**In plain words:** Real where it matters.
 
 - **Real photographs:** the clinic entrance, reception, logo wall and award photographs are real photographs supplied by Androcare.
-- **AI-enhanced portraits:** some portraits of Dr. G. Rahul Reddy were created with AI image tools, using his real photographs as the reference. They are marked "AI-enhanced portrait". Dr. Rahul has approved each one in writing.
-- **AI-generated illustrations:** some images of rooms, equipment and people seen from behind are AI-generated, to show what a visit or procedure looks like without photographing real patients. They are marked "AI-generated illustration". They show typical settings and may not match our rooms exactly.
 - **Medical illustrations and diagrams:** drawn for this website to explain anatomy and procedures. They are simplified on purpose.
-
-List for transparency.
 
 ## Keeping pages up to date
 **In plain words:** Reviewed every year, sooner when evidence changes.
@@ -8821,9 +8817,6 @@ Writing tools, including AI, may help with drafting, structure or plain-language
 
 **Who checks the medical information on this website?**
 Dr. G. Rahul Reddy, consultant microsurgical andrologist, TSMC Reg. No. 58330, reviews every health page before it is published.
-
-**Are the photos of the doctor real?**
-Some are real photographs and some are AI-enhanced portraits made from his real photos. AI images are labelled, and he has approved each one.
 
 **Why are there no patient reviews on the website?**
 Indian medical conduct rules discourage testimonials on a doctor's own website, and we want readers to judge the information on its merits.
