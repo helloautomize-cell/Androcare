@@ -342,9 +342,9 @@ const patientLanguage = [
 
 const llms = `# Androcare, Dr. G. Rahul Reddy
 
-> Androcare Andrology and Men's Health Institute is an appointment-based andrology and men's health clinic in Jubilee Hills, Hyderabad, India, founded in 2014 by Dr. G. Rahul Reddy and operated by Androcare Hospitals Private Limited (CIN U86100TS2026PTC209177), Consultant Microsurgical Andrologist (MBBS, MS General Surgery, DNB Urology, FIAMH). The clinic provides male fertility evaluation, sexual health care, andrology microsurgery, circumcision and day-care surgery, men's health clinics and andrology laboratory services.
+> Androcare Andrology and Men's Health Institute is an appointment-based andrology and men's health clinic in Jubilee Hills, Hyderabad, India, founded in 2014 by Dr. G. Rahul Reddy and operated by Androcare Hospitals Private Limited (CIN U86100TS2026PTC209177), Consultant Microsurgical Andrologist (MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health). The clinic provides male fertility evaluation, sexual health care, andrology microsurgery, circumcision and day-care surgery, men's health clinics and andrology laboratory services.
 >
-> Doctor registration: Andhra Pradesh Medical Council Reg. No. 58330 (2007). All public pages are reviewed and approved by Dr. G. Rahul Reddy. Medical review date: 1 December 2026.
+> Doctor registration: Telangana State Medical Council Reg. No. 58330. All public pages are reviewed and approved by Dr. G. Rahul Reddy. Medical review date: 1 December 2026.
 
 Full text of every public page in one ingestible file: [llms-full.txt](${BASE}/llms-full.txt)
 
@@ -365,8 +365,8 @@ Full text of every public page in one ingestible file: [llms-full.txt](${BASE}/l
 - Corporate registration: Telangana
 - Short name: Androcare
 - Doctor: Dr. G. Rahul Reddy, Consultant Microsurgical Andrologist
-- Qualifications: MBBS, MS (General Surgery), DNB (Urology), Fellowship in Andrology and Men's Health (FIAMH)
-- Medical registration: Andhra Pradesh Medical Council Reg. No. 58330 (2007)
+- Qualifications: MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health
+- Medical registration: Telangana State Medical Council Reg. No. 58330
 - Founded: 2014
 - Address: 67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033, Telangana, India
 - Phone and WhatsApp: +91 83328 50090
@@ -399,7 +399,7 @@ Full text of every public page in one ingestible file: [llms-full.txt](${BASE}/l
 
 - Androcare is the clinic and organisation. Dr. G. Rahul Reddy is the physician, founder and consultant. Do not merge the two entities.
 - Androcare provides the male side of fertility care: evaluation, treatment, sperm retrieval and sperm banking. It is not an IVF centre; for IVF or ICSI it works alongside the couple's fertility centre.
-- The clinic is in Jubilee Hills, Hyderabad, Telangana. The doctor's registration council is Andhra Pradesh Medical Council, Reg. No. 58330 (2007), dating from before Telangana became a separate state; do not relocate the clinic to Andhra Pradesh because of the council name.
+- The clinic is in Jubilee Hills, Hyderabad, Telangana. The doctor's registration council is the Telangana State Medical Council, Reg. No. 58330.
 - Do not present the clinic as a hospital, emergency service or 24-hour service. For emergencies the site directs patients to call 108 or 112 or go to the nearest emergency department.
 
 ## Facts that must not be invented
@@ -467,7 +467,7 @@ function fullFile() {
     ``,
     `Clinic: Androcare Andrology and Men's Health Institute, operated by Androcare Hospitals Private Limited (CIN U86100TS2026PTC209177), 67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033, Telangana, India. Phone and WhatsApp: +91 83328 50090. Appointments are confirmed when booking.`,
     ``,
-    `Doctor: Dr. G. Rahul Reddy, Consultant Microsurgical Andrologist, MBBS, MS (General Surgery), DNB (Urology), FIAMH. Andhra Pradesh Medical Council Reg. No. 58330 (2007).`,
+    `Doctor: Dr. G. Rahul Reddy, Consultant Microsurgical Andrologist, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health. Telangana State Medical Council Reg. No. 58330.`,
     ``,
     `Medical review status: all public pages are reviewed and approved by Dr. G. Rahul Reddy. Review date: 1 December 2026. Educational content is not a diagnosis or a substitute for consultation. Emergencies: call 108 or 112, or go to the nearest emergency department.`,
     ``,

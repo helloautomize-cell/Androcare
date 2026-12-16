@@ -585,7 +585,7 @@ export function physicianNode(): JsonObject {
     knowsLanguage: site.person[0].languages,
     identifier: {
       "@type": "PropertyValue",
-      propertyID: "Andhra Pradesh Medical Council Registration",
+      propertyID: "Telangana State Medical Council Registration",
       value: site.person[0].registrationNumber,
     },
     ...(physicianProfileUrls.length ? { sameAs: physicianProfileUrls } : {}),

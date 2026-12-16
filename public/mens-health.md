@@ -19,7 +19,7 @@ Ask a private question What matters at your age
 
 - In-house andrology lab
 
-- APMC Reg. No. 58330
+- TSMC Reg. No. 58330
 
 Why see an andrologist
 
@@ -259,9 +259,9 @@ Who you will see
 
 ## Dr. G. Rahul Reddy
 
-Consultant andrologist, trained in general surgery and urology, who founded Androcare as a dedicated centre for men's health. His practice includes a dedicated prostatitis clinic and a puberty clinic, and he consults in English and Telugu.
+Consultant andrologist, trained in general surgery, who founded Androcare as a dedicated centre for men's health. His practice includes a dedicated prostatitis clinic and a puberty clinic, and he consults in English and Telugu.
 
-MS General Surgery DNB Urology, Apollo Hospitals FIAMH, RGUHS APMC Reg. No. 58330 English and Telugu
+MS General Surgery DNB, Apollo Hospitals Fellowship in Andrology & Men's Health, RGUHS TSMC Reg. No. 58330 English and Telugu
 
 Androcare, Road No. 70 Jubilee Hills, Hyderabad. By appointment.
 

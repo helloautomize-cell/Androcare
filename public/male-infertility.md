@@ -15,11 +15,11 @@ About half of couples who struggle to conceive have a male factor. At Androcare,
 
 Book a fertility consultation Read your semen report
 
-- DNB Urology, Fellowship in Andrology
+- DNB, Fellowship in Andrology
 
 - In-house andrology lab
 
-- APMC Reg. No. 58330
+- TSMC Reg. No. 58330
 
 Why check the male side early
 
@@ -265,9 +265,9 @@ Who you will see
 
 ## Dr. G. Rahul Reddy
 
-Consultant microsurgical andrologist and founder of Androcare, Jubilee Hills. He trained in general surgery and urology, completed a fellowship in andrology and men's health, and has focused on male fertility since founding Androcare in 2014.
+Consultant microsurgical andrologist and founder of Androcare, Jubilee Hills. He trained in general surgery, completed a fellowship in andrology and men's health, and has focused on male fertility since founding Androcare in 2014.
 
-MS General Surgery DNB Urology, Apollo Hospitals FIAMH, RGUHS APMC Reg. No. 58330 English and Telugu
+MS General Surgery DNB, Apollo Hospitals Fellowship in Andrology & Men's Health, RGUHS TSMC Reg. No. 58330 English and Telugu
 
 Androcare, Road No. 70 Jubilee Hills, Hyderabad. By appointment.
 

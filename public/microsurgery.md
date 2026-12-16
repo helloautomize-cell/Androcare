@@ -19,7 +19,7 @@ Ask about microsurgery See varicocele grades
 
 - Usually day care
 
-- APMC Reg. No. 58330
+- TSMC Reg. No. 58330
 
 Why the microscope
 
@@ -255,9 +255,9 @@ Your surgeon
 
 ## Dr. G. Rahul Reddy
 
-Consultant microsurgical andrologist. After general surgery and urology training, including DNB Urology at Apollo Hospitals, he completed a university fellowship in andrology and built Androcare around microsurgery in 2014.
+Consultant microsurgical andrologist. After general surgery training and a DNB at Apollo Hospitals, he completed a university fellowship in andrology and built Androcare around microsurgery in 2014.
 
-MS General Surgery DNB Urology FIAMH, RGUHS Best Junior Surgeon Award, Apollo Group APMC Reg. No. 58330
+MS General Surgery DNB Fellowship in Andrology & Men's Health, RGUHS Best Junior Surgeon Award, Apollo Group TSMC Reg. No. 58330
 
 Androcare, Road No. 70 Jubilee Hills, Hyderabad. By appointment.
 

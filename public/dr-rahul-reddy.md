@@ -11,13 +11,13 @@ Home / The doctor Your doctor
 
 # Dr. G. Rahul Reddy microsurgical andrologist
 
-Founder of Androcare in Jubilee Hills, Hyderabad. A surgeon trained in general surgery and urology, with a university fellowship in andrology, who has spent his career on one subject: the health of men, from fertility and sexual health to microsurgery and hormones.
+Founder of Androcare in Jubilee Hills, Hyderabad. A surgeon trained in general surgery, with a university fellowship in andrology, who has spent his career on one subject: the health of men, from fertility and sexual health to microsurgery and hormones.
 
-MBBS, MS, DNB (Urology), FIAMH APMC Reg. No. 58330 English and Telugu
+MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health TSMC Reg. No. 58330 English and Telugu
 
 Book with Dr. Rahul See all 15 honours
 
-2010 DNB Urology, Apollo
+2010 DNB, Apollo
 
 2014 Founded Androcare
 
@@ -39,7 +39,7 @@ His story
 
 Many men put off seeing a doctor about fertility, erections or a lump in the scrotum. Some do not know which specialist to see. Others feel embarrassed and wait, sometimes for years. Dr. G. Rahul Reddy built his career around removing that delay.
 
-He studied medicine at MR Medical College in Gulbarga, then trained as a surgeon, completing his MS in General Surgery at Rajah Muthiah Medical College in Chidambaram. Urology came next, with a DNB in Urology at Apollo Hospitals, Jubilee Hills, where he received the Apollo Group's award for the best junior surgeon in 2010 to 2011. He then completed a Fellowship in Andrology and Men's Health through the Rajiv Gandhi University of Health Sciences, Bangalore.
+He studied medicine at MR Medical College in Gulbarga, then trained as a surgeon, completing his MS in General Surgery at Rajah Muthiah Medical College in Chidambaram. A DNB came next, at Apollo Hospitals, Jubilee Hills, where he received the Apollo Group's award for the best junior surgeon in 2010 to 2011. He then completed a Fellowship in Andrology and Men's Health through the Rajiv Gandhi University of Health Sciences, Bangalore.
 
 Andrology is the branch of medicine devoted to the male reproductive and sexual system. It sits between urology, endocrinology and fertility medicine, and it needs both fine surgical skill and patience in conversation. Dr. Rahul has also taught surgery, serving as a Professor of General Surgery at GEMS Medical College, Srikakulam.
 
@@ -93,7 +93,7 @@ Training
 
 Medicine, then surgery, then urology, then andrology: each stage narrowed the focus towards the health of men. Scroll to follow the line.
 
-2002MBBS 2007MS, General Surgery 2010DNB, Urology 2013FIAMH, Andrology
+2002MBBS 2007MS, General Surgery 2010DNB 2013Fellowship, Andrology
 
 1997 to 2002
 
@@ -117,13 +117,13 @@ Surgical technique Wound care
 
 2007 to 2010
 
-### DNB, Urology
+### DNB
 
 Apollo Hospitals, Jubilee Hills
 
-Specialist training in the kidneys, bladder, prostate and male genital organs. Registered with the Andhra Pradesh Medical Council in 2007, Reg. No. 58330.
+Specialist training in the kidneys, bladder, prostate and male genital organs. Registered with the Telangana State Medical Council, Reg. No. 58330.
 
-Urology Endoscopy APMC 58330
+Urology Endoscopy TSMC 58330
 
 2010 to 2011
 
@@ -141,7 +141,7 @@ First award
 
 Rajiv Gandhi University of Health Sciences, Bangalore
 
-Focused training in male infertility, sexual medicine and the microsurgical techniques used for varicocele and sperm retrieval. This is the FIAMH after his name.
+Focused training in male infertility, sexual medicine and the microsurgical techniques used for varicocele and sperm retrieval. This is the fellowship after his name.
 
 Male infertility Sexual medicine Microsurgery
 
@@ -411,7 +411,7 @@ If your question is not here, send it on WhatsApp and the team will answer.
 
 ### What is an andrologist?
 
-A doctor who specialises in the male reproductive and sexual system: fertility, erections and ejaculation, the testes and prostate, and male hormones. Dr. Rahul is trained in urology and has a fellowship in andrology.
+A doctor who specialises in the male reproductive and sexual system: fertility, erections and ejaculation, the testes and prostate, and male hormones. Dr. Rahul is trained in general surgery and has a fellowship in andrology and men's health.
 
 ### Will I see Dr. Rahul himself?
 
@@ -439,7 +439,7 @@ Androcare is in Journalist Colony, Road No. 70, Jubilee Hills, Hyderabad. Direct
 
 ### How do I verify his registration?
 
-Dr. G. Rahul Reddy is registered with the Andhra Pradesh Medical Council, Reg. No. 58330, since 2007. Registration details can be checked with the council.
+Dr. G. Rahul Reddy is registered with the Telangana State Medical Council, Reg. No. 58330. Registration details can be checked with the council.
 
 Ready when you are
 

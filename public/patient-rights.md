@@ -35,7 +35,7 @@ You have the right to clear information, in English or Telugu, about:
 - what we think is causing your symptoms, and how sure we are;
 - which tests we suggest, why, what they involve and what they cost;
 - the treatment options, including doing nothing for now, with their likely benefits, risks, side effects and recovery time;
-- the name and qualifications of the doctor treating you. Your consultant is Dr. G. Rahul Reddy, MS, DNB (Urology), FIAMH, APMC Reg. No. 58330.
+- the name and qualifications of the doctor treating you. Your consultant is Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, TSMC Reg. No. 58330.
 
 If something is not clear, ask again. We would rather explain twice than have you leave unsure. You may bring your partner or a family member into the explanation if you want to.
 

@@ -19,7 +19,7 @@ Book a private consultation Take the 5-question check
 
 - Penile Doppler in clinic
 
-- APMC Reg. No. 58330
+- TSMC Reg. No. 58330
 
 Why it is worth a visit
 
@@ -265,7 +265,7 @@ Who you will see
 
 Consultant microsurgical andrologist and founder of Androcare. Sexual medicine is a core part of his practice, and he is a member of the International Society for Sexual Medicine and the South Asian Society for Sexual Medicine. He consults in English and Telugu.
 
-DNB Urology, Apollo Hospitals FIAMH, RGUHS Member, ISSM Member, SASSM APMC Reg. No. 58330
+DNB, Apollo Hospitals Fellowship in Andrology & Men's Health, RGUHS Member, ISSM Member, SASSM TSMC Reg. No. 58330
 
 Androcare, Road No. 70 Jubilee Hills, Hyderabad. By appointment.
 

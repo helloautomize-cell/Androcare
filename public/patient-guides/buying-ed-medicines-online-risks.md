@@ -13,7 +13,7 @@ Home / Patient guides / Buying ED pills online
 
 Embarrassment drives many men to search for how to buy ED pills online in India instead of visiting a doctor. Advertisements promise fast, private results. Unfortunately, products sold this way can be unsafe. This article explains the risks and a safer, still private, route.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

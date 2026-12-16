@@ -20,13 +20,13 @@ const SECTION_LABEL = "Patient guides";
 const BASE = "https://androcare.in";
 const PHONE_E164 = "+918332850090";
 const PHONE_DISPLAY = "+91 83328 50090";
-const QUALIFICATIONS = "MBBS, MS (General Surgery), DNB (Urology), FIAMH";
+const QUALIFICATIONS = "MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health";
 const STREET_ADDRESS =
   "67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills";
 const WA_BOOKING =
   "https://wa.me/918332850090?text=Hello%20Androcare%2C%20I%20would%20like%20to%20book%20a%20consultation.";
 const REVIEWER_LINE =
-  "Medically reviewed by <b>Dr. G. Rahul Reddy</b>, MS, DNB (Urology), FIAMH. APMC Reg. No. 58330.";
+  "Medically reviewed by <b>Dr. G. Rahul Reddy</b>, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health. TSMC Reg. No. 58330.";
 
 // Per-article presentation metadata, keyed by article number.
 const ARTICLES = {

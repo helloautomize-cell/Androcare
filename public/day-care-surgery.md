@@ -19,7 +19,7 @@ Ask about the procedure Compare techniques
 
 - Four techniques
 
-- APMC Reg. No. 58330
+- TSMC Reg. No. 58330
 
 Why day care
 
@@ -41,7 +41,7 @@ Careful
 
 ### A specialist, not a shortcut.
 
-The procedure is done by a surgeon trained in urology, who looks for the cause of the problem, such as diabetes or a skin condition, and treats it too.
+The procedure is done by a surgeon trained in andrology, who looks for the cause of the problem, such as diabetes or a skin condition, and treats it too.
 
 Lasting relief
 
@@ -251,9 +251,9 @@ Your surgeon
 
 ## Dr. G. Rahul Reddy
 
-Consultant microsurgical andrologist, trained in general surgery and urology. He performs every foreskin procedure himself and explains each technique so that you can choose with confidence.
+Consultant microsurgical andrologist, trained in general surgery. He performs every foreskin procedure himself and explains each technique so that you can choose with confidence.
 
-MS General Surgery DNB Urology, Apollo Hospitals FIAMH, RGUHS APMC Reg. No. 58330 English and Telugu
+MS General Surgery DNB, Apollo Hospitals Fellowship in Andrology & Men's Health, RGUHS TSMC Reg. No. 58330 English and Telugu
 
 Androcare, Road No. 70 Jubilee Hills, Hyderabad. By appointment.
 

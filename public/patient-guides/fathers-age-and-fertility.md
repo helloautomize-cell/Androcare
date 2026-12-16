@@ -13,7 +13,7 @@ Home / Patient guides / Father's age and fertility
 
 Many men marry later or start a family after establishing a career. They often ask whether male age and fertility are linked the way a woman's age and fertility are. The honest answer is yes, but more gradually. This article explains what research suggests, how it compares with the female partner's age and what a man can do.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

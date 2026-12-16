@@ -23,7 +23,7 @@ Since 2014 Jubilee Hills, Hyderabad
 
 Excellence in Andrology ServicesWorldwide Achievers Healthcare Excellence Awards, 2015
 
-DNB (Urology), FIAMH APMC Reg. No. 58330
+DNB, Fellowship in Andrology & Men's Health TSMC Reg. No. 58330
 
 In-house andrology lab CASA, DFI, sperm banking
 
@@ -247,13 +247,13 @@ Meet your doctor
 
 ## Dr. G. Rahul Reddy
 
-Consultant microsurgical andrologist and founder of Androcare. He trained in general surgery and urology, completed a university fellowship in andrology, and founded Androcare in 2014 to give men one place for every andrology question.
+Consultant microsurgical andrologist and founder of Androcare. He trained in general surgery, completed a university fellowship in andrology, and founded Androcare in 2014 to give men one place for every andrology question.
 
-DNB (Urology) Apollo Hospitals
+DNB Apollo Hospitals
 
-FIAMH Fellowship, RGUHS
+Fellowship in Andrology & Men's Health, RGUHS
 
-APMC Reg. No. 58330 registered 2007
+TSMC Reg. No. 58330 Telangana State Medical Council
 
 12 years leading Androcare
 
@@ -279,7 +279,7 @@ All 15 honours
 
 2007 MS General Surgery, Rajah Muthiah Medical College
 
-2010 DNB Urology, Apollo Hospitals, Jubilee Hills
+2010 DNB, Apollo Hospitals, Jubilee Hills
 
 2013 Fellowship in Andrology and Men's Health, RGUHS
 
@@ -507,7 +507,7 @@ No. The doctor first examines you and reviews your tests. If surgery is right fo
 
 Dr. Rahul Reddy consults in English and Telugu.
 
-Medically reviewed by Dr. G. Rahul Reddy, MS, DNB (Urology), FIAMH. APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health. TSMC Reg. No. 58330.
 
 Ready when you are
 

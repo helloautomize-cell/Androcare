@@ -4,7 +4,7 @@ This file contains the full markdown text of all 74 public pages on https://andr
 
 Clinic: Androcare Andrology and Men's Health Institute, operated by Androcare Hospitals Private Limited (CIN U86100TS2026PTC209177), 67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033, Telangana, India. Phone and WhatsApp: +91 83328 50090. Appointments are confirmed when booking.
 
-Doctor: Dr. G. Rahul Reddy, Consultant Microsurgical Andrologist, MBBS, MS (General Surgery), DNB (Urology), FIAMH. Andhra Pradesh Medical Council Reg. No. 58330 (2007).
+Doctor: Dr. G. Rahul Reddy, Consultant Microsurgical Andrologist, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health. Telangana State Medical Council Reg. No. 58330.
 
 Medical review status: all public pages are reviewed and approved by Dr. G. Rahul Reddy. Review date: 1 December 2026. Educational content is not a diagnosis or a substitute for consultation. Emergencies: call 108 or 112, or go to the nearest emergency department.
 
@@ -115,7 +115,7 @@ Since 2014 Jubilee Hills, Hyderabad
 
 Excellence in Andrology ServicesWorldwide Achievers Healthcare Excellence Awards, 2015
 
-DNB (Urology), FIAMH APMC Reg. No. 58330
+DNB, Fellowship in Andrology & Men's Health TSMC Reg. No. 58330
 
 In-house andrology lab CASA, DFI, sperm banking
 
@@ -339,13 +339,13 @@ Meet your doctor
 
 ## Dr. G. Rahul Reddy
 
-Consultant microsurgical andrologist and founder of Androcare. He trained in general surgery and urology, completed a university fellowship in andrology, and founded Androcare in 2014 to give men one place for every andrology question.
+Consultant microsurgical andrologist and founder of Androcare. He trained in general surgery, completed a university fellowship in andrology, and founded Androcare in 2014 to give men one place for every andrology question.
 
-DNB (Urology) Apollo Hospitals
+DNB Apollo Hospitals
 
-FIAMH Fellowship, RGUHS
+Fellowship in Andrology & Men's Health, RGUHS
 
-APMC Reg. No. 58330 registered 2007
+TSMC Reg. No. 58330 Telangana State Medical Council
 
 12 years leading Androcare
 
@@ -371,7 +371,7 @@ All 15 honours
 
 2007 MS General Surgery, Rajah Muthiah Medical College
 
-2010 DNB Urology, Apollo Hospitals, Jubilee Hills
+2010 DNB, Apollo Hospitals, Jubilee Hills
 
 2013 Fellowship in Andrology and Men's Health, RGUHS
 
@@ -599,7 +599,7 @@ No. The doctor first examines you and reviews your tests. If surgery is right fo
 
 Dr. Rahul Reddy consults in English and Telugu.
 
-Medically reviewed by Dr. G. Rahul Reddy, MS, DNB (Urology), FIAMH. APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health. TSMC Reg. No. 58330.
 
 Ready when you are
 
@@ -635,13 +635,13 @@ Home / The doctor Your doctor
 
 # Dr. G. Rahul Reddy microsurgical andrologist
 
-Founder of Androcare in Jubilee Hills, Hyderabad. A surgeon trained in general surgery and urology, with a university fellowship in andrology, who has spent his career on one subject: the health of men, from fertility and sexual health to microsurgery and hormones.
+Founder of Androcare in Jubilee Hills, Hyderabad. A surgeon trained in general surgery, with a university fellowship in andrology, who has spent his career on one subject: the health of men, from fertility and sexual health to microsurgery and hormones.
 
-MBBS, MS, DNB (Urology), FIAMH APMC Reg. No. 58330 English and Telugu
+MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health TSMC Reg. No. 58330 English and Telugu
 
 Book with Dr. Rahul See all 15 honours
 
-2010 DNB Urology, Apollo
+2010 DNB, Apollo
 
 2014 Founded Androcare
 
@@ -663,7 +663,7 @@ His story
 
 Many men put off seeing a doctor about fertility, erections or a lump in the scrotum. Some do not know which specialist to see. Others feel embarrassed and wait, sometimes for years. Dr. G. Rahul Reddy built his career around removing that delay.
 
-He studied medicine at MR Medical College in Gulbarga, then trained as a surgeon, completing his MS in General Surgery at Rajah Muthiah Medical College in Chidambaram. Urology came next, with a DNB in Urology at Apollo Hospitals, Jubilee Hills, where he received the Apollo Group's award for the best junior surgeon in 2010 to 2011. He then completed a Fellowship in Andrology and Men's Health through the Rajiv Gandhi University of Health Sciences, Bangalore.
+He studied medicine at MR Medical College in Gulbarga, then trained as a surgeon, completing his MS in General Surgery at Rajah Muthiah Medical College in Chidambaram. A DNB came next, at Apollo Hospitals, Jubilee Hills, where he received the Apollo Group's award for the best junior surgeon in 2010 to 2011. He then completed a Fellowship in Andrology and Men's Health through the Rajiv Gandhi University of Health Sciences, Bangalore.
 
 Andrology is the branch of medicine devoted to the male reproductive and sexual system. It sits between urology, endocrinology and fertility medicine, and it needs both fine surgical skill and patience in conversation. Dr. Rahul has also taught surgery, serving as a Professor of General Surgery at GEMS Medical College, Srikakulam.
 
@@ -717,7 +717,7 @@ Training
 
 Medicine, then surgery, then urology, then andrology: each stage narrowed the focus towards the health of men. Scroll to follow the line.
 
-2002MBBS 2007MS, General Surgery 2010DNB, Urology 2013FIAMH, Andrology
+2002MBBS 2007MS, General Surgery 2010DNB 2013Fellowship, Andrology
 
 1997 to 2002
 
@@ -741,13 +741,13 @@ Surgical technique Wound care
 
 2007 to 2010
 
-### DNB, Urology
+### DNB
 
 Apollo Hospitals, Jubilee Hills
 
-Specialist training in the kidneys, bladder, prostate and male genital organs. Registered with the Andhra Pradesh Medical Council in 2007, Reg. No. 58330.
+Specialist training in the kidneys, bladder, prostate and male genital organs. Registered with the Telangana State Medical Council, Reg. No. 58330.
 
-Urology Endoscopy APMC 58330
+Urology Endoscopy TSMC 58330
 
 2010 to 2011
 
@@ -765,7 +765,7 @@ First award
 
 Rajiv Gandhi University of Health Sciences, Bangalore
 
-Focused training in male infertility, sexual medicine and the microsurgical techniques used for varicocele and sperm retrieval. This is the FIAMH after his name.
+Focused training in male infertility, sexual medicine and the microsurgical techniques used for varicocele and sperm retrieval. This is the fellowship after his name.
 
 Male infertility Sexual medicine Microsurgery
 
@@ -1035,7 +1035,7 @@ If your question is not here, send it on WhatsApp and the team will answer.
 
 ### What is an andrologist?
 
-A doctor who specialises in the male reproductive and sexual system: fertility, erections and ejaculation, the testes and prostate, and male hormones. Dr. Rahul is trained in urology and has a fellowship in andrology.
+A doctor who specialises in the male reproductive and sexual system: fertility, erections and ejaculation, the testes and prostate, and male hormones. Dr. Rahul is trained in general surgery and has a fellowship in andrology and men's health.
 
 ### Will I see Dr. Rahul himself?
 
@@ -1063,7 +1063,7 @@ Androcare is in Journalist Colony, Road No. 70, Jubilee Hills, Hyderabad. Direct
 
 ### How do I verify his registration?
 
-Dr. G. Rahul Reddy is registered with the Andhra Pradesh Medical Council, Reg. No. 58330, since 2007. Registration details can be checked with the council.
+Dr. G. Rahul Reddy is registered with the Telangana State Medical Council, Reg. No. 58330. Registration details can be checked with the council.
 
 Ready when you are
 
@@ -1095,11 +1095,11 @@ About half of couples who struggle to conceive have a male factor. At Androcare,
 
 Book a fertility consultation Read your semen report
 
-- DNB Urology, Fellowship in Andrology
+- DNB, Fellowship in Andrology
 
 - In-house andrology lab
 
-- APMC Reg. No. 58330
+- TSMC Reg. No. 58330
 
 Why check the male side early
 
@@ -1345,9 +1345,9 @@ Who you will see
 
 ## Dr. G. Rahul Reddy
 
-Consultant microsurgical andrologist and founder of Androcare, Jubilee Hills. He trained in general surgery and urology, completed a fellowship in andrology and men's health, and has focused on male fertility since founding Androcare in 2014.
+Consultant microsurgical andrologist and founder of Androcare, Jubilee Hills. He trained in general surgery, completed a fellowship in andrology and men's health, and has focused on male fertility since founding Androcare in 2014.
 
-MS General Surgery DNB Urology, Apollo Hospitals FIAMH, RGUHS APMC Reg. No. 58330 English and Telugu
+MS General Surgery DNB, Apollo Hospitals Fellowship in Andrology & Men's Health, RGUHS TSMC Reg. No. 58330 English and Telugu
 
 Androcare, Road No. 70 Jubilee Hills, Hyderabad. By appointment.
 
@@ -1429,7 +1429,7 @@ Book a private consultation Take the 5-question check
 
 - Penile Doppler in clinic
 
-- APMC Reg. No. 58330
+- TSMC Reg. No. 58330
 
 Why it is worth a visit
 
@@ -1675,7 +1675,7 @@ Who you will see
 
 Consultant microsurgical andrologist and founder of Androcare. Sexual medicine is a core part of his practice, and he is a member of the International Society for Sexual Medicine and the South Asian Society for Sexual Medicine. He consults in English and Telugu.
 
-DNB Urology, Apollo Hospitals FIAMH, RGUHS Member, ISSM Member, SASSM APMC Reg. No. 58330
+DNB, Apollo Hospitals Fellowship in Andrology & Men's Health, RGUHS Member, ISSM Member, SASSM TSMC Reg. No. 58330
 
 Androcare, Road No. 70 Jubilee Hills, Hyderabad. By appointment.
 
@@ -1757,7 +1757,7 @@ Ask about microsurgery See varicocele grades
 
 - Usually day care
 
-- APMC Reg. No. 58330
+- TSMC Reg. No. 58330
 
 Why the microscope
 
@@ -1993,9 +1993,9 @@ Your surgeon
 
 ## Dr. G. Rahul Reddy
 
-Consultant microsurgical andrologist. After general surgery and urology training, including DNB Urology at Apollo Hospitals, he completed a university fellowship in andrology and built Androcare around microsurgery in 2014.
+Consultant microsurgical andrologist. After general surgery training and a DNB at Apollo Hospitals, he completed a university fellowship in andrology and built Androcare around microsurgery in 2014.
 
-MS General Surgery DNB Urology FIAMH, RGUHS Best Junior Surgeon Award, Apollo Group APMC Reg. No. 58330
+MS General Surgery DNB Fellowship in Andrology & Men's Health, RGUHS Best Junior Surgeon Award, Apollo Group TSMC Reg. No. 58330
 
 Androcare, Road No. 70 Jubilee Hills, Hyderabad. By appointment.
 
@@ -2077,7 +2077,7 @@ Ask about the procedure Compare techniques
 
 - Four techniques
 
-- APMC Reg. No. 58330
+- TSMC Reg. No. 58330
 
 Why day care
 
@@ -2099,7 +2099,7 @@ Careful
 
 ### A specialist, not a shortcut.
 
-The procedure is done by a surgeon trained in urology, who looks for the cause of the problem, such as diabetes or a skin condition, and treats it too.
+The procedure is done by a surgeon trained in andrology, who looks for the cause of the problem, such as diabetes or a skin condition, and treats it too.
 
 Lasting relief
 
@@ -2309,9 +2309,9 @@ Your surgeon
 
 ## Dr. G. Rahul Reddy
 
-Consultant microsurgical andrologist, trained in general surgery and urology. He performs every foreskin procedure himself and explains each technique so that you can choose with confidence.
+Consultant microsurgical andrologist, trained in general surgery. He performs every foreskin procedure himself and explains each technique so that you can choose with confidence.
 
-MS General Surgery DNB Urology, Apollo Hospitals FIAMH, RGUHS APMC Reg. No. 58330 English and Telugu
+MS General Surgery DNB, Apollo Hospitals Fellowship in Andrology & Men's Health, RGUHS TSMC Reg. No. 58330 English and Telugu
 
 Androcare, Road No. 70 Jubilee Hills, Hyderabad. By appointment.
 
@@ -2401,7 +2401,7 @@ Ask a private question What matters at your age
 
 - In-house andrology lab
 
-- APMC Reg. No. 58330
+- TSMC Reg. No. 58330
 
 Why see an andrologist
 
@@ -2641,9 +2641,9 @@ Who you will see
 
 ## Dr. G. Rahul Reddy
 
-Consultant andrologist, trained in general surgery and urology, who founded Androcare as a dedicated centre for men's health. His practice includes a dedicated prostatitis clinic and a puberty clinic, and he consults in English and Telugu.
+Consultant andrologist, trained in general surgery, who founded Androcare as a dedicated centre for men's health. His practice includes a dedicated prostatitis clinic and a puberty clinic, and he consults in English and Telugu.
 
-MS General Surgery DNB Urology, Apollo Hospitals FIAMH, RGUHS APMC Reg. No. 58330 English and Telugu
+MS General Surgery DNB, Apollo Hospitals Fellowship in Andrology & Men's Health, RGUHS TSMC Reg. No. 58330 English and Telugu
 
 Androcare, Road No. 70 Jubilee Hills, Hyderabad. By appointment.
 
@@ -8263,7 +8263,7 @@ Before any procedure, the doctor explains what it involves, the expected benefit
 
 Indian medical, ART and advertising laws apply.
 
-- Professional conduct: the Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002 and later rules of the National Medical Commission. Dr. G. Rahul Reddy is registered with the Andhra Pradesh Medical Council, Reg. No. 58330 (2007). The registration predates the formation of Telangana as a separate state.
+- Professional conduct: the Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002 and later rules of the National Medical Commission. Dr. G. Rahul Reddy is registered with the Telangana State Medical Council, Reg. No. 58330.
 
 - Assisted reproduction: the ART (Regulation) Act, 2021 for sperm processing, retrieval and banking.
 
@@ -8363,7 +8363,7 @@ You have the right to clear information, in English or Telugu, about:
 - what we think is causing your symptoms, and how sure we are;
 - which tests we suggest, why, what they involve and what they cost;
 - the treatment options, including doing nothing for now, with their likely benefits, risks, side effects and recovery time;
-- the name and qualifications of the doctor treating you. Your consultant is Dr. G. Rahul Reddy, MS, DNB (Urology), FIAMH, APMC Reg. No. 58330.
+- the name and qualifications of the doctor treating you. Your consultant is Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, TSMC Reg. No. 58330.
 
 If something is not clear, ask again. We would rather explain twice than have you leave unsure. You may bring your partner or a family member into the explanation if you want to.
 
@@ -8745,7 +8745,7 @@ Our pages are written using the clinic's own experience and published evidence. 
 ## Medical review
 **In plain words:** No health page goes live without the doctor's review.
 
-Every page about a condition, test or treatment is reviewed by **Dr. G. Rahul Reddy**, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330. He checks that the page is medically accurate, reflects how care is actually given at Androcare, and does not overstate results. The reviewer line and the date of the last review appear at the top of each page.
+Every page about a condition, test or treatment is reviewed by **Dr. G. Rahul Reddy**, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330. He checks that the page is medically accurate, reflects how care is actually given at Androcare, and does not overstate results. The reviewer line and the date of the last review appear at the top of each page.
 
 Review sign-off date: 1 December 2026.
 
@@ -8820,7 +8820,7 @@ Writing tools, including AI, may help with drafting, structure or plain-language
 ## Questions
 
 **Who checks the medical information on this website?**
-Dr. G. Rahul Reddy, consultant microsurgical andrologist, APMC Reg. No. 58330, reviews every health page before it is published.
+Dr. G. Rahul Reddy, consultant microsurgical andrologist, TSMC Reg. No. 58330, reviews every health page before it is published.
 
 **Are the photos of the doctor real?**
 Some are real photographs and some are AI-enhanced portraits made from his real photos. AI images are labelled, and he has approved each one.
@@ -12917,7 +12917,7 @@ Most couples expect pregnancy to happen within a few months, and many do conceiv
 
 > **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -13199,7 +13199,7 @@ Home / Patient guides / Fertile window for conception
 
 When a couple is trying for a baby, timing becomes the topic of every conversation. For a husband, it can feel like being handed a schedule. This article explains how the fertile window for conception works, how often to have intercourse and when timing is not the real question.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -13304,7 +13304,7 @@ Home / Patient guides / IUI vs IVF vs ICSI
 
 A semen report shapes the choice between IUI, IVF and ICSI, but it never decides it alone. The female partner's assessment, her age and the couple's preferences count as much. This article explains the three treatments in plain terms and how semen findings point toward each.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -13427,7 +13427,7 @@ Home / Patient guides / Unexplained infertility
 
 Few results feel as frustrating as being told that everything looks normal while no pregnancy has happened. Doctors call this unexplained infertility. It does not mean nothing is wrong. It means the standard tests did not find a cause. This article explains the male factor in unexplained infertility, what may still be examined and what couples can do.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -13529,7 +13529,7 @@ Home / Patient guides / Father's age and fertility
 
 Many men marry later or start a family after establishing a career. They often ask whether male age and fertility are linked the way a woman's age and fertility are. The honest answer is yes, but more gradually. This article explains what research suggests, how it compares with the female partner's age and what a man can do.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -13631,7 +13631,7 @@ Home / Patient guides / Sperm booster supplements
 
 Walk into any pharmacy or scroll online, and you will find sperm booster supplements promising to raise sperm count within weeks. Men trying to conceive understandably wonder if they help. This article explains what research generally shows, where the risks lie and what has better support.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -13747,7 +13747,7 @@ Erection difficulty is one of the most common reasons men see a doctor, and one 
 
 > **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -14058,7 +14058,7 @@ Home / Patient guides / Erection tablets
 
 Prescription tablets that improve blood flow to the penis are the most commonly used medical treatment for erection difficulty. They help many men, but they are not harmless for everyone. This article explains how they work in general terms, the ED tablets side effects to know about, who should avoid them and why the first step is always a doctor's check. It does not give doses, schedules or product names.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -14168,7 +14168,7 @@ Home / Patient guides / Diabetes and erections
 
 Diabetes and erectile dysfunction often travel together. Many men are surprised to learn that a change in erections can come before a diabetes diagnosis. This article explains how high blood sugar affects the vessels and nerves involved in erections, and what a man can do about it.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -14284,7 +14284,7 @@ Home / Patient guides / ED and heart disease
 
 A man who notices erection difficulty may not think of his heart. Yet doctors know that erectile dysfunction and heart disease are linked, because both depend on healthy arteries. This article explains the connection and what sensible checks look like. It does not diagnose and it is not a reason for panic.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -14387,7 +14387,7 @@ Home / Patient guides / Performance anxiety
 
 When erections falter, many men look for a single explanation. They wonder whether the cause is physical, or whether psychological erectile dysfunction is the answer. The truth is usually a mix. This article explains how doctors tell the difference, what performance anxiety does and what helps, without blame.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -14495,7 +14495,7 @@ Home / Patient guides / Buying ED pills online
 
 Embarrassment drives many men to search for how to buy ED pills online in India instead of visiting a doctor. Advertisements promise fast, private results. Unfortunately, products sold this way can be unsafe. This article explains the risks and a safer, still private, route.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -14595,5 +14595,5 @@ Stop using it and seek medical help. For an erection lasting more than four hour
 
 ==============================================================================
 END OF COMPLETE MACHINE-READABLE CONTENT
-Generated: 2026-12-12
+Generated: 2026-12-16
 ==============================================================================

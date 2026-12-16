@@ -13,7 +13,7 @@ Home / Patient guides / Diabetes and erections
 
 Diabetes and erectile dysfunction often travel together. Many men are surprised to learn that a change in erections can come before a diabetes diagnosis. This article explains how high blood sugar affects the vessels and nerves involved in erections, and what a man can do about it.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

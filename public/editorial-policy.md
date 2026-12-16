@@ -26,7 +26,7 @@ Our pages are written using the clinic's own experience and published evidence. 
 ## Medical review
 **In plain words:** No health page goes live without the doctor's review.
 
-Every page about a condition, test or treatment is reviewed by **Dr. G. Rahul Reddy**, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330. He checks that the page is medically accurate, reflects how care is actually given at Androcare, and does not overstate results. The reviewer line and the date of the last review appear at the top of each page.
+Every page about a condition, test or treatment is reviewed by **Dr. G. Rahul Reddy**, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330. He checks that the page is medically accurate, reflects how care is actually given at Androcare, and does not overstate results. The reviewer line and the date of the last review appear at the top of each page.
 
 Review sign-off date: 1 December 2026.
 
@@ -101,7 +101,7 @@ Writing tools, including AI, may help with drafting, structure or plain-language
 ## Questions
 
 **Who checks the medical information on this website?**
-Dr. G. Rahul Reddy, consultant microsurgical andrologist, APMC Reg. No. 58330, reviews every health page before it is published.
+Dr. G. Rahul Reddy, consultant microsurgical andrologist, TSMC Reg. No. 58330, reviews every health page before it is published.
 
 **Are the photos of the doctor real?**
 Some are real photographs and some are AI-enhanced portraits made from his real photos. AI images are labelled, and he has approved each one.

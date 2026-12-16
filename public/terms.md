@@ -115,7 +115,7 @@ Before any procedure, the doctor explains what it involves, the expected benefit
 
 Indian medical, ART and advertising laws apply.
 
-- Professional conduct: the Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002 and later rules of the National Medical Commission. Dr. G. Rahul Reddy is registered with the Andhra Pradesh Medical Council, Reg. No. 58330 (2007). The registration predates the formation of Telangana as a separate state.
+- Professional conduct: the Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002 and later rules of the National Medical Commission. Dr. G. Rahul Reddy is registered with the Telangana State Medical Council, Reg. No. 58330.
 
 - Assisted reproduction: the ART (Regulation) Act, 2021 for sperm processing, retrieval and banking.
 

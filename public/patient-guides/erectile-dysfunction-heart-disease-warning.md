@@ -13,7 +13,7 @@ Home / Patient guides / ED and heart disease
 
 A man who notices erection difficulty may not think of his heart. Yet doctors know that erectile dysfunction and heart disease are linked, because both depend on healthy arteries. This article explains the connection and what sensible checks look like. It does not diagnose and it is not a reason for panic.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

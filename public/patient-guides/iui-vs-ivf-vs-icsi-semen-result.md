@@ -13,7 +13,7 @@ Home / Patient guides / IUI vs IVF vs ICSI
 
 A semen report shapes the choice between IUI, IVF and ICSI, but it never decides it alone. The female partner's assessment, her age and the couple's preferences count as much. This article explains the three treatments in plain terms and how semen findings point toward each.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

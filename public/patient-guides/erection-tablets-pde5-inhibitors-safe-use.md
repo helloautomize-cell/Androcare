@@ -13,7 +13,7 @@ Home / Patient guides / Erection tablets
 
 Prescription tablets that improve blood flow to the penis are the most commonly used medical treatment for erection difficulty. They help many men, but they are not harmless for everyone. This article explains how they work in general terms, the ED tablets side effects to know about, who should avoid them and why the first step is always a doctor's check. It does not give doses, schedules or product names.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB (Urology), FIAMH, Consultant Microsurgical Andrologist, APMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
