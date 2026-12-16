@@ -4,6 +4,7 @@ import { IconSprite } from "@/components/icon-sprite";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { MobileBar } from "@/components/mobile-bar";
+import { DesktopQuickActions } from "@/components/desktop-quick-actions";
 import { site } from "@/lib/site";
 import "./globals.css";
 import "./shell.css";
@@ -91,6 +92,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {children}
         <SiteFooter />
         <MobileBar />
+        <DesktopQuickActions />
         <div className="cursor" id="cursor" aria-hidden="true" />
       </body>
     </html>
