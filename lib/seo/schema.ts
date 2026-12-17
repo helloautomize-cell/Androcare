@@ -426,6 +426,13 @@ const SERVICES = [
   service("Stapler circumcision", "/stapler-circumcision/"),
   service("Preputioplasty", "/cosmetic-circumcision-preputioplasty/"),
   service("Sperm cryopreservation", "/sperm-banking/", "MedicalProcedure"),
+  service("Low-intensity shockwave therapy", "/shockwave-therapy/"),
+  service("Platelet-rich plasma injection", "/prp-p-shot/"),
+  service("Pelvic floor magnetic stimulation therapy", "/pelvic-floor-therapy/"),
+  service("Microsurgical denervation of the spermatic cord", "/testicular-pain-clinic/"),
+  service("Hydrocelectomy", "/hydrocele-surgery/"),
+  service("Inguinal hernia repair with mesh", "/inguinal-hernia-surgery/"),
+  service("Testicular prosthesis implantation", "/testicular-implants/"),
 ];
 
 export function websiteNode(): JsonObject {

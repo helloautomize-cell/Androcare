@@ -10,8 +10,9 @@
   "Stapler circumcision,",
   "neat and quick"
  ],
- "dek": "Stapler circumcision removes the foreskin with a single-use device that cuts and seals in one movement. In comparative studies it took about a third of the time of the conventional method, with less bleeding, less early pain and a neater line.",
+ "dek": "Stapler circumcision removes the foreskin with a single-use device that cuts and seals in one movement. Androcare is a certified centre for ZSR stapler circumcision. In comparative studies it took about a third of the time of the conventional method, with less bleeding, less early pain and a neater line.",
  "read": 8,
+ "updated": "17 December 2026",
  "glance": [
   [
    "clock",
@@ -63,6 +64,75 @@
     "The outcome",
     "In one Indian study, 77% of men rated the appearance as excellent at 4 weeks after stapler circumcision, against 47% after the conventional method. [[1]]"
    ]
+  ]
+ },
+ "spot": {
+  "toc": "Circumcision clinic",
+  "eb": "Circumcision clinic",
+  "h2": [
+   "One clinic,",
+   "three ways to treat."
+  ],
+  "intro": "Not every foreskin problem needs the same operation. The circumcision clinic offers stapler circumcision, cosmetic circumcision and foreskin-saving preputioplasty, and helps you choose the one that fits your problem and your wishes.",
+  "cards": [
+   {
+    "s": "d",
+    "i": "stapler-ring",
+    "k": "Androcare",
+    "t": "Certified centre for ZSR stapler circumcision",
+    "p": "The ZSR device cuts and seals in one step, for a quick day-care procedure with a neat, even line.",
+    "n": "ZSR"
+   },
+   {
+    "s": "w",
+    "i": "stapler-ring",
+    "k": "Stapler circumcision",
+    "t": "Fast, neat and day care",
+    "p": "Usually 10 to 20 minutes under local or short general anaesthesia, home the same day, with less bleeding and early pain than the conventional method."
+   },
+   {
+    "s": "s",
+    "i": "spark",
+    "k": "Cosmetic circumcision",
+    "t": "A tidy, planned line",
+    "p": "The cut line is marked carefully for an even, natural look, with fine absorbable stitches."
+   },
+   {
+    "s": "s",
+    "i": "foreskin-plasty",
+    "k": "Preputioplasty",
+    "t": "Keeps the foreskin",
+    "p": "For a tight foreskin, small cuts widen the opening and the foreskin is kept."
+   },
+   {
+    "s": "w",
+    "i": "clock",
+    "k": "Recovery",
+    "t": "Back to desk work in days",
+    "p": "Most men return to desk work within a few days. Staples fall away by themselves in about 2 to 3 weeks."
+   },
+   {
+    "s": "s",
+    "i": "shield",
+    "k": "Privacy",
+    "t": "Private and discreet",
+    "p": "A private consultation, clear costs and a single visit for most procedures."
+   },
+   {
+    "s": "f",
+    "i": "users",
+    "k": "Who comes to the clinic",
+    "t": "Tight foreskin, infections or personal choice",
+    "p": "Men with phimosis, repeated infections, tears during sex, or who simply prefer to be circumcised. Boys are assessed with a parent present."
+   }
+  ],
+  "marquee": [
+   "Certified centre for ZSR stapler circumcision",
+   "Stapler circumcision",
+   "Cosmetic circumcision",
+   "Preputioplasty",
+   "Day care",
+   "Less bleeding"
   ]
  },
  "what": {
@@ -554,14 +624,14 @@
   [
    "cosmetic-circumcision-preputioplasty.html",
    "Treatment guide",
-   "Tight foreskin and preputioplasty",
+   "Cosmetic circumcision and preputioplasty",
    "Read the guide",
    false
   ],
   [
-   "erectile-dysfunction-penile-doppler.html",
+   "hydrocele-surgery.html",
    "Treatment guide",
-   "Erectile dysfunction",
+   "Hydrocele surgery",
    "Read the guide",
    false
   ]

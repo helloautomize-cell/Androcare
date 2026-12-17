@@ -12,6 +12,7 @@
  ],
  "dek": "Azoospermia means no sperm are seen in the semen. It sounds final, but it is not. Many men with azoospermia still have sperm inside the testis or the tubes, and a small operation can find them for IVF with ICSI.",
  "read": 10,
+ "updated": "17 December 2026",
  "glance": [
   [
    "users",
@@ -63,6 +64,75 @@
     "The outcome",
     "With a blockage, sperm are usually found. Without one, micro-TESE finds sperm in roughly 4 to 6 in 10 men. [[2]]"
    ]
+  ]
+ },
+ "spot": {
+  "toc": "Retrieval methods",
+  "eb": "Sperm retrieval",
+  "h2": [
+   "Three ways",
+   "to find sperm."
+  ],
+  "intro": "The method depends on why there are no sperm in the semen. Androcare offers all three: PESA, TESA and Micro-TESE, matched to your test results and planned with your IVF team.",
+  "cards": [
+   {
+    "s": "d",
+    "i": "sperm-retrieval",
+    "k": "Micro-TESE",
+    "t": "Under the operating microscope",
+    "p": "The surgeon searches the testis under high magnification for the small pockets where sperm are still being made, removing as little tissue as possible.",
+    "n": "x20"
+   },
+   {
+    "s": "w",
+    "i": "sperm-retrieval",
+    "k": "PESA",
+    "t": "Needle into the epididymis",
+    "p": "For men with a blockage. A fine needle draws sperm from the coiled tube behind the testis, usually under local anaesthesia."
+   },
+   {
+    "s": "s",
+    "i": "flask",
+    "k": "TESA",
+    "t": "Needle into the testis",
+    "p": "A quick needle sample from the testis, often used when there is a blockage."
+   },
+   {
+    "s": "s",
+    "i": "micro",
+    "k": "Microsurgery",
+    "t": "Gentle on the testis",
+    "p": "Magnification protects blood supply and hormone production."
+   },
+   {
+    "s": "w",
+    "i": "cryo-bank",
+    "k": "Freezing",
+    "t": "Sperm saved for IVF",
+    "p": "Sperm found can be frozen, so the operation may not need repeating for each IVF cycle."
+   },
+   {
+    "s": "s",
+    "i": "users",
+    "k": "Team work",
+    "t": "With your IVF clinic",
+    "p": "Timing is planned with your IVF and ICSI team."
+   },
+   {
+    "s": "f",
+    "i": "dna",
+    "k": "Before surgery",
+    "t": "Hormone and genetic tests",
+    "p": "Blood hormones and genetic tests show the likely cause and the best method before any operation."
+   }
+  ],
+  "marquee": [
+   "Micro-TESE",
+   "TESA",
+   "PESA",
+   "Sperm freezing",
+   "Genetic testing",
+   "Planned with your IVF team"
   ]
  },
  "what": {

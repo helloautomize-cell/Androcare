@@ -8,7 +8,7 @@ Full text of every public page in one ingestible file: [llms-full.txt](https://a
 
 ## Canonical machine-readable endpoints
 
-- [Complete machine-readable content](https://androcare.in/llms-full.txt): full markdown text of all 74 public pages.
+- [Complete machine-readable content](https://androcare.in/llms-full.txt): full markdown text of all 81 public pages.
 - [XML sitemap](https://androcare.in/sitemap.xml): canonical URLs, image entries and update dates.
 - [robots.txt](https://androcare.in/robots.txt): crawler permissions, sitemap and LLM-file discovery.
 - [Editorial policy and medical review process](https://androcare.in/editorial-policy/): sourcing, review and update rules.
@@ -171,6 +171,13 @@ Start with [Men's Health Clinic, Hyderabad](https://androcare.in/mens-health/), 
 - [Sperm Banking and Sperm Freezing](https://androcare.in/sperm-banking/): Sperm freezing explained: who should bank sperm, how to prepare, blood tests, freezing and storage, and how frozen sperm is used later. [Markdown mirror](https://androcare.in/sperm-banking.md)
 - [Stapler Circumcision, Hyderabad](https://androcare.in/stapler-circumcision/): Stapler circumcision explained: who it suits, how the device works, and how it compares with conventional circumcision for pain, time and appearance. [Markdown mirror](https://androcare.in/stapler-circumcision.md)
 - [Varicocele Treatment by Microsurgery](https://androcare.in/varicocele-treatment/): Varicocele explained: symptoms, who needs treatment, how microsurgical varicocele ligation works, results, risks and recovery. [Markdown mirror](https://androcare.in/varicocele-treatment.md)
+- [Hydrocele Surgery, Hyderabad](https://androcare.in/hydrocele-surgery/): Hydrocele explained: causes, when to treat, surgery versus needle drainage, risks, recurrence and recovery. Day care in Jubilee Hills. [Markdown mirror](https://androcare.in/hydrocele-surgery.md)
+- [Inguinal Hernia Surgery, Hyderabad](https://androcare.in/inguinal-hernia-surgery/): Inguinal hernia repair explained: mesh hernioplasty by open or keyhole surgery, chronic pain and recurrence figures, and recovery. [Markdown mirror](https://androcare.in/inguinal-hernia-surgery.md)
+- [Pelvic Floor Therapy and Tesla Chair](https://androcare.in/pelvic-floor-therapy/): Pelvic floor therapy and the Tesla chair for premature ejaculation, prostatitis and pelvic pain: how it works, sessions and evidence. [Markdown mirror](https://androcare.in/pelvic-floor-therapy.md)
+- [PRP and P-Shot for ED, Hyderabad](https://androcare.in/prp-p-shot/): Platelet-rich plasma (P-shot) for erectile dysfunction: preparation, the injection, what trials show, side effects and who it suits. [Markdown mirror](https://androcare.in/prp-p-shot.md)
+- [Shockwave Therapy for ED, Hyderabad](https://androcare.in/shockwave-therapy/): Low-intensity shockwave therapy for ED, Peyronie's pain and pelvic pain: how it works, evidence, sessions, and the four machines at Androcare. [Markdown mirror](https://androcare.in/shockwave-therapy.md)
+- [Testicular Implant Surgery, Hyderabad](https://androcare.in/testicular-implants/): Testicular implants explained: who they suit, how size is chosen, the day-care operation, satisfaction, risks and recovery. [Markdown mirror](https://androcare.in/testicular-implants.md)
+- [Testicular Pain Clinic, Hyderabad](https://androcare.in/testicular-pain-clinic/): Chronic testicular pain explained: causes, tests, the spermatic cord block and microsurgical denervation of the spermatic cord. [Markdown mirror](https://androcare.in/testicular-pain-clinic.md)
 
 ## Trust, rights and policies
 
@@ -241,4 +248,4 @@ Start with [Men's Health Clinic, Hyderabad](https://androcare.in/mens-health/), 
 - What to expect at the first visit: [The Clinic and Your First Visit](https://androcare.in/clinic-and-visit/)
 - Common privacy, fee, preparation and recovery answers: [Patient Questions and Answers](https://androcare.in/faq/)
 
-Last content update reflected in the markdown mirrors: 2026-12-12
+Last content update reflected in the markdown mirrors: 2026-12-17

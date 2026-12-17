@@ -12,6 +12,7 @@
  ],
  "dek": "Erectile dysfunction is common, treatable and nothing to be ashamed of. It is also an early signal about the health of your blood vessels. Finding the cause, sometimes with a penile Doppler scan, leads to the treatment that fits.",
  "read": 10,
+ "updated": "17 December 2026",
  "glance": [
   [
    "heart",
@@ -63,6 +64,74 @@
     "The outcome",
     "Most men find an option that works. With 50 mg of sildenafil, about 77% of men had improved erections in trials, against 25% on placebo. [[1]]"
    ]
+  ]
+ },
+ "spot": {
+  "toc": "Our treatments",
+  "eb": "Erectile dysfunction clinic",
+  "h2": [
+   "From tablets",
+   "to implants."
+  ],
+  "intro": "Androcare offers every step of erectile dysfunction care under one roof, from tests and tablets to shockwave, PRP and penile implants, so treatment moves forward without changing doctors.",
+  "cards": [
+   {
+    "s": "d",
+    "i": "shockwave",
+    "k": "Androcare",
+    "t": "Types of shockwave machine",
+    "p": "Androcare is the only centre in India with four types of shockwave therapy machines: ED1000, Renova from Direx, Dornier and Piezowave 2 from Richard Wolf, Germany.",
+    "n": "4"
+   },
+   {
+    "s": "w",
+    "i": "doppler-scan",
+    "k": "Penile Doppler",
+    "t": "Find the cause first",
+    "p": "An ultrasound scan measures blood flow in and out of the penis, so the treatment matches the cause."
+   },
+   {
+    "s": "s",
+    "i": "pill",
+    "k": "Tablets",
+    "t": "Help most men",
+    "p": "Sildenafil or tadalafil, with advice on how to use them well."
+   },
+   {
+    "s": "s",
+    "i": "prp-tube",
+    "k": "PRP or P-shot",
+    "t": "Your own platelets",
+    "p": "Platelet-rich plasma from your blood, injected into the penis. Evidence is still early."
+   },
+   {
+    "s": "w",
+    "i": "shockwave",
+    "k": "Shockwave therapy",
+    "t": "Pulses for better blood flow",
+    "p": "Low-intensity shockwave sessions aim to improve the small blood vessels of the penis. Reviews of trials show a modest gain in erection scores."
+   },
+   {
+    "s": "s",
+    "i": "implant-device",
+    "k": "Penile implants",
+    "t": "Centre of excellence",
+    "p": "When other treatments fail, an implant gives reliable erections."
+   },
+   {
+    "s": "f",
+    "i": "heart",
+    "k": "Heart health",
+    "t": "Erections and blood vessels",
+    "p": "ED can be an early sign of vessel disease, so blood pressure, sugar and cholesterol are checked as part of the visit."
+   }
+  ],
+  "marquee": [
+   "Only centre in India with 4 types of shockwave machine",
+   "Penile Doppler",
+   "PRP and P-shot",
+   "Centre of excellence for penile implants",
+   "Tablets and injections"
   ]
  },
  "what": {
@@ -626,16 +695,16 @@
    false
   ],
   [
-   "penile-implants.html",
+   "shockwave-therapy.html",
    "Treatment guide",
-   "Penile implants",
+   "Shockwave therapy",
    "Read the guide",
    false
   ],
   [
-   "premature-delayed-ejaculation.html",
+   "prp-p-shot.html",
    "Treatment guide",
-   "Premature and delayed ejaculation",
+   "PRP and P-shot",
    "Read the guide",
    false
   ]

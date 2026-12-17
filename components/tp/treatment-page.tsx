@@ -142,7 +142,7 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
               <img src="/images/doctors/dr-g-rahul-reddy-avatar.webp" alt="" width={800} height={800} loading="lazy" decoding="async" />
               <div>
                 <b>Medically reviewed by Dr. G. Rahul Reddy</b>
-                <span>Consultant andrologist · Updated 1 December 2026 · {P.read} minute read</span>
+                <span>Consultant andrologist · Updated {P.updated ?? "1 December 2026"} · {P.read} minute read</span>
               </div>
             </div>
           </div>
@@ -227,6 +227,51 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
                   </div>
                 ))}
               </div>
+            </section>
+          )}
+
+          {P.spot && (
+            <section className="tp-sec" id="spot">
+              <SecHead eb={P.spot.eb} h2={P.spot.h2} />
+              {P.spot.intro && (
+                <p className="tp-up">
+                  <T t={P.spot.intro} as="span" />
+                </p>
+              )}
+              <div className="tp-bento">
+                {P.spot.cards.map((c, i) => (
+                  <div className={`tp-bc tp-bc-${c.s} tp-up${D[i % 4]}`} key={i}>
+                    <span className="tp-bc-glow" aria-hidden="true" />
+                    {c.s === "d" && (
+                      <svg className="tp-bc-wave" viewBox="0 0 200 200" aria-hidden="true">
+                        <circle cx="160" cy="40" r="20" />
+                        <circle cx="160" cy="40" r="50" />
+                        <circle cx="160" cy="40" r="80" />
+                        <circle cx="160" cy="40" r="110" />
+                      </svg>
+                    )}
+                    <div className="tp-bc-top">
+                      <Ic n={c.i} />
+                      <span className="tp-bc-k">{c.k}</span>
+                    </div>
+                    {c.n && <span className="tp-bc-n">{c.n}</span>}
+                    <b>{c.t}</b>
+                    <T t={c.p} />
+                  </div>
+                ))}
+              </div>
+              {P.spot.marquee && (
+                <div className="tp-mq tp-up" aria-label={P.spot.marquee.join(", ")}>
+                  <div className="tp-mq-in" aria-hidden="true">
+                    {[...P.spot.marquee, ...P.spot.marquee].map((m, i) => (
+                      <span key={i}>
+                        <Ic n="check" />
+                        {m}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
             </section>
           )}
 

@@ -22,10 +22,16 @@ export type TreatmentPage = {
   h1: [string, string];
   dek: string;
   read: number;
+  updated?: string;
   glance: [string, string, string][];
   wa: string;
   ask: string;
   quick?: { cards: [string, string, string][] };
+  spot?: {
+    toc: string; eb: string; h2: [string, string]; intro?: string;
+    cards: { s: "w" | "t" | "s" | "d" | "f"; i: string; k: string; t: string; p: string; n?: string }[];
+    marquee?: string[];
+  };
   what?: {
     toc: string; eb: string; h2: [string, string];
     paras: string[]; note?: string; hs: [number, number, string][]; cap: string;
@@ -114,6 +120,6 @@ export function waLink(text: string): string {
 
 /** Canonical section order; sections render only when present. */
 export const SECTION_ORDER = [
-  "quick", "what", "signs", "check", "fit", "tests",
+  "quick", "spot", "what", "signs", "check", "fit", "tests",
   "procedure", "compare", "results", "recovery", "faq",
 ] as const;

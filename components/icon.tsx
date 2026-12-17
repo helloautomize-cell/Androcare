@@ -50,6 +50,14 @@ export const iconNames = [
   "hormone-low",
   "growth-up",
   "vein-ligation",
+  "shockwave",
+  "pelvic-chair",
+  "prp-tube",
+  "testis-implant",
+  "hydrocele",
+  "hernia-mesh",
+  "nerve",
+  "bolt-device",
 ] as const;
 
 export type IconName = (typeof iconNames)[number];

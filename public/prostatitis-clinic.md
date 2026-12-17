@@ -1,21 +1,33 @@
 ---
 title: Prostatitis and Pelvic Pain Clinic | Androcare
 url: https://androcare.in/prostatitis-clinic/
-last_updated: 2026-12-01
+last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
 medical_review_date: 2026-12-01
 ---
 
-Home / Men's health / Prostatitis Treatment guide
+Home
 
-# Prostatitis and pelvic pain clinic
+/
+
+Men's health
+
+/
+
+Prostatitis and CPPS
+
+TREATMENT GUIDE
+
+# Prostatitis and CPPS clinic
 
 Prostatitis is not one disease. A sudden infection with fever needs antibiotics fast. Long-lasting pain in the pelvis, the most common form, is rarely an infection at all, and it responds best to a plan built around your own symptoms.
 
-Medically reviewed by Dr. G. Rahul Reddy Consultant andrologist · Updated 1 December 2026 · 9 minute read
+Medically reviewed by Dr. G. Rahul Reddy
 
-At a glance
+Consultant andrologist · Updated 17 December 2026 · 9 minute read
+
+AT A GLANCE
 
 How common
 
@@ -39,29 +51,31 @@ Treatment matched to your symptoms 3
 
 Ask privately
 
-On this page
-
-- In 60 seconds
-
-- What it is
-
-- Symptoms
-
-- Tracking progress
-
-- Tests
-
-- Your plan
-
-- Treatments compared
-
-- Results
-
-- Your progress
-
-- Questions
+ON THIS PAGE
 
 In 60 seconds
+
+Beyond tablets
+
+What it is
+
+Symptoms
+
+Tracking progress
+
+Tests
+
+Your plan
+
+Treatments compared
+
+Results
+
+Your progress
+
+Questions
+
+IN 60 SECONDS
 
 ## The short answer.
 
@@ -81,7 +95,57 @@ The outcome
 
 Progress is measured with a symptom score, where a 6-point fall counts as a real improvement. 1 Most men improve with a structured plan.
 
-What it is
+PROSTATITIS AND CPPS CLINIC
+
+## More than antibiotics.
+
+Long-lasting pelvic pain usually comes from tight pelvic muscles, irritated nerves and inflammation together, not from one infection. The clinic combines treatments that work on each of these, many of them without medicine.
+
+ANDROCARE
+
+4
+
+Types of shockwave machine
+
+Androcare is the only centre in India with four types of shockwave therapy machines: ED1000, Renova from Direx, Dornier and Piezowave 2 from Richard Wolf, Germany.
+
+SHOCKWAVE FOR CPPS
+
+Gentle pulses to the perineum
+
+Weekly sessions, no anaesthesia and no needles. In a randomised trial, men treated with shockwave had lower pain and symptom scores than men given a sham treatment.
+
+TESLA CHAIR
+
+Pelvic floor stimulation
+
+You sit fully clothed while a magnetic field works the pelvic floor muscles, helping tight muscles relax and recover.
+
+SEMINAL VESICULITIS
+
+Checked and treated
+
+Inflammation of the seminal vesicles can cause pain on ejaculation or blood in semen. Tests find it and treatment is targeted.
+
+PELVIC FLOOR THERAPY
+
+Kegels chair and physiotherapy
+
+Guided exercises and relaxation teach the pelvic floor to let go, which eases pain, urgency and discomfort after sex.
+
+MEDICINES WHEN NEEDED
+
+Antibiotics only for infection
+
+Alpha-blockers, pain relief or antibiotics are used where tests show they help.
+
+ONE PLAN FOR YOU
+
+Built around your own symptoms
+
+Your symptom score guides the plan, and it is repeated over time so you can see what is working.
+
+WHAT IT IS
 
 ## A small gland, a lot of discomfort.
 
@@ -93,47 +157,93 @@ Chronic pelvic pain syndrome is by far the most common form. Pain in the perineu
 
 Good to know. Long-lasting pelvic pain is real and treatable, even when tests are normal. A plan that covers the muscles, nerves, bladder and stress together works better than any single medicine. 3
 
+1
+
+2
+
+3
+
+4
+
+5
+
 Tap a number to see each part.
 
-Symptoms
+SYMPTOMS
 
 ## What you might notice.
 
 Tick anything that sounds familiar over the last few months. Nothing you tick is stored or sent.
 
-0 of 6 Tick what applies to you.
+Pain between the scrotum and back passage
+
+Pain in the testes, penis or lower abdomen
+
+Pain during or after ejaculation
+
+Burning or frequent passing of urine
+
+A weak stream or feeling of not emptying
+
+Symptoms that come and go for 3 months or more
+
+0 of 6
+
+Tick what applies to you.
 
 Fever with pelvic pain, or being unable to pass urine, is an emergency. It can be acute bacterial prostatitis or urine retention. Call 108 or 112, or go to the nearest emergency department.
 
-Tracking progress
+TRACKING PROGRESS
 
 ## How improvement is measured.
 
 Doctors use the NIH Chronic Prostatitis Symptom Index (NIH-CPSI), a short questionnaire that scores pain, urinary symptoms and quality of life from 0 to 43. It is validated for this condition. 4 Move the slider to see what a fall in your score means.
 
+Fall in your score
+
+4
+
+points
+
+0 points
+
+20 points
+
+Some change, but not yet a meaningful response. The plan is usually adjusted or another treatment added.
+
+A drop of 6 points or more is counted as a meaningful response in clinical studies. [[1]]
+
 Because chronic pelvic pain has several drivers, doctors often sort symptoms into groups, an approach called UPOINT: urinary, psychosocial, organ-specific, infection, neurological or systemic, tenderness of the muscles, and sexual. 3 Each group points to a different treatment, and most men have more than one.
 
-Tests
+TESTS
 
 ## Finding the real driver.
 
-Symptom score 5 minutes
+Symptom score
+
+5 minutes
 
 The NIH-CPSI questionnaire, repeated over time to measure progress. 4
 
-Urine tests Before and after
+Urine tests
+
+Before and after
 
 A urine sample before and after gentle prostate massage checks for infection, a simple version of the classic test. 4
 
-Examination 10 minutes
+Examination
+
+10 minutes
 
 Checks the abdomen, genitals and prostate, and whether pelvic floor muscles are tender.
 
-Flow and scan If needed
+Flow and scan
+
+If needed
 
 A urine flow test and a scan of bladder emptying, for urinary symptoms.
 
-Your plan
+YOUR PLAN
 
 ## A plan built around you.
 
@@ -175,41 +285,123 @@ A physiotherapist teaches you to relax tense pelvic floor muscles, often a major
 
 The questionnaire is repeated. A 6-point fall counts as a real response. 1
 
-Treatments compared
+TREATMENTS COMPARED
 
 ## Options for pelvic pain.
 
 Most men do best with two or three of these together. Sort by what matters to you.
 
-Treatment Best for How Evidence Effort
+Strongest evidence
 
-Antibiotics Quinolone or tetracycline Proven infection, or early response 4 to 6 weeks or longer if helping 3 Recommended when infection is likely 3 Tablets
+No medicine
 
-Alpha-blockers Relax the bladder neck Urinary symptoms Daily tablet Moderate but real benefit 3 Tablets
+Quickest to start
 
-Pelvic floor physiotherapy Muscle relaxation Tender, tense muscles Sessions plus home practice Helpful in many men 3 Weekly sessions
+TREATMENT
 
-Acupuncture Fine needles Pain Course of sessions Better than sham in a trial 3 Several visits
+BEST FOR
 
-Psychological support Talking therapy Stress and pain coping Course of sessions Benefit similar to medicines short term 3 Several sessions
+HOW
 
-Pain relief Anti-inflammatories and others Flares Short courses Part of a combined plan 3 Tablets
+EVIDENCE
+
+EFFORT
+
+Antibiotics
+
+Quinolone or tetracycline
+
+Proven infection, or early response
+
+4 to 6 weeks or longer if helping 3
+
+Recommended when infection is likely 3
+
+Tablets
+
+Alpha-blockers
+
+Relax the bladder neck
+
+Urinary symptoms
+
+Daily tablet
+
+Moderate but real benefit 3
+
+Tablets
+
+Pelvic floor physiotherapy
+
+Muscle relaxation
+
+Tender, tense muscles
+
+Sessions plus home practice
+
+Helpful in many men 3
+
+Weekly sessions
+
+Acupuncture
+
+Fine needles
+
+Pain
+
+Course of sessions
+
+Better than sham in a trial 3
+
+Several visits
+
+Psychological support
+
+Talking therapy
+
+Stress and pain coping
+
+Course of sessions
+
+Benefit similar to medicines short term 3
+
+Several sessions
+
+Pain relief
+
+Anti-inflammatories and others
+
+Flares
+
+Short courses
+
+Part of a combined plan 3
+
+Tablets
 
 Bars show effort relative to the other options. Evidence summaries are from the European Association of Urology chronic pelvic pain guideline.
 
-Results
+RESULTS
 
 ## What the evidence says.
 
-Share of chronic prostatitis that is pelvic pain syndrome Chronic pelvic pain syndrome compared with chronic bacterial prostatitis.
+Share of chronic prostatitis that is pelvic pain syndrome
 
-Pelvic pain syndrome over 90%
+Chronic pelvic pain syndrome compared with chronic bacterial prostatitis.
 
-Chronic bacterial under 10%
+Pelvic pain syndrome
+
+over 90%
+
+Chronic bacterial
+
+under 10%
 
 American Academy of Family Physicians review. 1
 
-About 1 in 12 positive cultures in men with suspected prostate pain, about the same rate as in men without symptoms.
+About 1 in 12 positive cultures
+
+in men with suspected prostate pain, about the same rate as in men without symptoms.
 
 European Association of Urology guideline, about 8%. 4
 
@@ -219,96 +411,106 @@ Alpha-blockers have a moderate but real benefit, especially for urinary symptoms
 
 Improvement is usually gradual. Tracking the symptom score every few weeks shows what is working, and a 6-point fall counts as a meaningful response. 1 Flares can happen even when overall progress is good, and having a plan for them helps.
 
-Common
+COMMON
 
-- Flares with stress, long sitting or cycling
+Flares with stress, long sitting or cycling
 
-- Side effects of medicines such as dizziness with alpha-blockers
+Side effects of medicines such as dizziness with alpha-blockers
 
-Possible
+POSSIBLE
 
-- Symptoms lasting months despite treatment
+Symptoms lasting months despite treatment
 
-- Effects on mood, sleep and sex life, which are treated too
+Effects on mood, sleep and sex life, which are treated too
 
-Needs urgent care
+NEEDS URGENT CARE
 
-- Fever with pelvic pain
+Fever with pelvic pain
 
-- Being unable to pass urine
+Being unable to pass urine
 
-Your progress
+YOUR PROGRESS
 
 ## A typical few months.
 
 Everyone's pace is different. Here is a common path.
 
-First visit Score, tests and a plan matched to your symptoms
+First visit
 
-4 to 6 weeks Review, score repeated, plan adjusted 3
+Score, tests and a plan matched to your symptoms
 
-3 months Most men see steady improvement; next steps agreed if not
+4 to 6 weeks
 
-Questions
+Review, score repeated, plan adjusted 3
+
+3 months
+
+Most men see steady improvement; next steps agreed if not
+
+QUESTIONS
 
 ## What men usually ask.
 
-### Is prostatitis a sexually transmitted infection?
+Is prostatitis a sexually transmitted infection?
 
 Usually not. Most chronic prostatitis is not caused by infection at all. If an infection is found, the team advises on testing partners.
 
-### Can prostatitis cause cancer?
+Can prostatitis cause cancer?
 
-There is no clear evidence that it does. Some symptoms overlap with other prostate problems, which is why an assessment helps.
+Why did antibiotics not help me?
 
-### Why did antibiotics not help me?
+Will it affect my fertility?
 
-Because most long-lasting pelvic pain is not caused by infection. 4 Treatment that targets muscles, nerves and the bladder often works better.
+Does cycling make it worse?
 
-### Will it affect my fertility?
+Can stress really cause pelvic pain?
 
-Chronic pelvic pain syndrome usually does not. Bacterial prostatitis can affect semen, and a semen test can check.
+How long will treatment take?
 
-### Does cycling make it worse?
+Is the prostate examination painful?
 
-Long periods of pressure on the perineum can trigger flares. A padded or split saddle and regular breaks help.
+SOURCES
 
-### Can stress really cause pelvic pain?
+Holt JD and colleagues, Common questions about chronic prostatitis, American Family Physician, 2016.
 
-Stress does not cause it alone, but it tightens pelvic muscles and amplifies pain. Treating stress is part of a good plan. 3
+NHS, Prostatitis, NHS patient information, reviewed 2024.
 
-### How long will treatment take?
+European Association of Urology, Chronic pelvic pain guideline: management, EAU, current edition.
 
-Most men need several weeks to a few months. The symptom score shows progress along the way.
+European Association of Urology, Chronic pelvic pain guideline: diagnostic evaluation, EAU, current edition.
 
-### Is the prostate examination painful?
+MEDICAL REVIEW PENDING This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
 
-It may be uncomfortable for a few seconds, especially if the prostate is tender. You can ask to pause at any time.
-
-Sources
-
-- Holt JD and colleagues, Common questions about chronic prostatitis, American Family Physician, 2016.
-
-- NHS, Prostatitis, NHS patient information, reviewed 2024.
-
-- European Association of Urology, Chronic pelvic pain guideline: management, EAU, current edition.
-
-- European Association of Urology, Chronic pelvic pain guideline: diagnostic evaluation, EAU, current edition.
-
-Medical review pending This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
-
-Keep reading
+KEEP READING
 
 ## Related guides.
 
-Service hub Men's health at Androcare Back to the overview Treatment guide Low testosterone Read the guide Treatment guide Premature and delayed ejaculation Read the guide
+SERVICE HUB
 
-Ready when you are
+Men's health at Androcare
+
+Back to the overview
+
+TREATMENT GUIDE
+
+Shockwave therapy
+
+Read the guide
+
+TREATMENT GUIDE
+
+Pelvic floor therapy and Tesla chair
+
+Read the guide
+
+READY WHEN YOU ARE
 
 ## Pelvic pain is real, and treatable.
 
 Bring any past tests and prescriptions. The first visit sets a baseline and a plan. WhatsApp opens with your message written for you.
 
-Book on WhatsApp +91 83328 50090
+Book on WhatsApp
+
++91 83328 50090
 
 Fever with pelvic pain, or being unable to pass urine, is an emergency. Call 108 or 112.

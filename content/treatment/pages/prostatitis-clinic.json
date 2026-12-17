@@ -1,17 +1,18 @@
 {
- "title": "Prostatitis and Chronic Pelvic Pain Treatment in Hyderabad | Androcare",
+ "title": "Prostatitis and CPPS Clinic: Chronic Pelvic Pain Treatment in Hyderabad | Androcare",
  "meta": "Prostatitis explained: acute and chronic bacterial prostatitis, chronic pelvic pain syndrome, the symptom score doctors use, and treatments that work, from antibiotics to pelvic floor physiotherapy. Jubilee Hills, Hyderabad.",
  "hub": [
   "mens-health.html",
   "Men's health"
  ],
- "crumb": "Prostatitis",
+ "crumb": "Prostatitis and CPPS",
  "h1": [
   "Prostatitis and",
-  "pelvic pain clinic"
+  "CPPS clinic"
  ],
  "dek": "Prostatitis is not one disease. A sudden infection with fever needs antibiotics fast. Long-lasting pain in the pelvis, the most common form, is rarely an infection at all, and it responds best to a plan built around your own symptoms.",
  "read": 9,
+ "updated": "17 December 2026",
  "glance": [
   [
    "users",
@@ -63,6 +64,77 @@
     "The outcome",
     "Progress is measured with a symptom score, where a 6-point fall counts as a real improvement. [[1]] Most men improve with a structured plan."
    ]
+  ]
+ },
+ "spot": {
+  "toc": "Beyond tablets",
+  "eb": "Prostatitis and CPPS clinic",
+  "h2": [
+   "More than",
+   "antibiotics."
+  ],
+  "intro": "Long-lasting pelvic pain usually comes from tight pelvic muscles, irritated nerves and inflammation together, not from one infection. The clinic combines treatments that work on each of these, many of them without medicine.",
+  "cards": [
+   {
+    "s": "d",
+    "i": "shockwave",
+    "k": "Androcare",
+    "t": "Types of shockwave machine",
+    "p": "Androcare is the only centre in India with four types of shockwave therapy machines: ED1000, Renova from Direx, Dornier and Piezowave 2 from Richard Wolf, Germany.",
+    "n": "4"
+   },
+   {
+    "s": "w",
+    "i": "shockwave",
+    "k": "Shockwave for CPPS",
+    "t": "Gentle pulses to the perineum",
+    "p": "Weekly sessions, no anaesthesia and no needles. In a randomised trial, men treated with shockwave had lower pain and symptom scores than men given a sham treatment."
+   },
+   {
+    "s": "s",
+    "i": "pelvic-chair",
+    "k": "Tesla chair",
+    "t": "Pelvic floor stimulation",
+    "p": "You sit fully clothed while a magnetic field works the pelvic floor muscles, helping tight muscles relax and recover."
+   },
+   {
+    "s": "s",
+    "i": "flask",
+    "k": "Seminal vesiculitis",
+    "t": "Checked and treated",
+    "p": "Inflammation of the seminal vesicles can cause pain on ejaculation or blood in semen. Tests find it and treatment is targeted."
+   },
+   {
+    "s": "w",
+    "i": "pelvic-shield",
+    "k": "Pelvic floor therapy",
+    "t": "Kegels chair and physiotherapy",
+    "p": "Guided exercises and relaxation teach the pelvic floor to let go, which eases pain, urgency and discomfort after sex."
+   },
+   {
+    "s": "s",
+    "i": "pill",
+    "k": "Medicines when needed",
+    "t": "Antibiotics only for infection",
+    "p": "Alpha-blockers, pain relief or antibiotics are used where tests show they help."
+   },
+   {
+    "s": "f",
+    "i": "users",
+    "k": "One plan for you",
+    "t": "Built around your own symptoms",
+    "p": "Your symptom score guides the plan, and it is repeated over time so you can see what is working."
+   }
+  ],
+  "marquee": [
+   "Only centre in India with 4 types of shockwave machine",
+   "ED1000",
+   "Renova by Direx",
+   "Dornier",
+   "Piezowave 2 by Richard Wolf",
+   "Tesla chair",
+   "Kegels chair",
+   "Seminal vesiculitis care"
   ]
  },
  "what": {
@@ -546,16 +618,16 @@
    false
   ],
   [
-   "low-testosterone.html",
+   "shockwave-therapy.html",
    "Treatment guide",
-   "Low testosterone",
+   "Shockwave therapy",
    "Read the guide",
    false
   ],
   [
-   "premature-delayed-ejaculation.html",
+   "pelvic-floor-therapy.html",
    "Treatment guide",
-   "Premature and delayed ejaculation",
+   "Pelvic floor therapy and Tesla chair",
    "Read the guide",
    false
   ]

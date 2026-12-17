@@ -1,21 +1,33 @@
 ---
 title: Premature and Delayed Ejaculation | Androcare
 url: https://androcare.in/premature-delayed-ejaculation/
-last_updated: 2026-12-01
+last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
 medical_review_date: 2026-12-01
 ---
 
-Home / Sexual health / Ejaculation problems Treatment guide
+Home
+
+/
+
+Sexual health
+
+/
+
+Ejaculation problems
+
+TREATMENT GUIDE
 
 # Premature and delayed ejaculation
 
 Coming too soon, or not being able to come at all, can quietly strain confidence and relationships. Both are recognised medical conditions with clear definitions, and both respond to treatment. Many men feel better after a single conversation.
 
-Medically reviewed by Dr. G. Rahul Reddy Consultant andrologist · Updated 1 December 2026 · 9 minute read
+Medically reviewed by Dr. G. Rahul Reddy
 
-At a glance
+Consultant andrologist · Updated 17 December 2026 · 9 minute read
+
+AT A GLANCE
 
 Premature
 
@@ -39,29 +51,31 @@ Confidential, with or without a partner
 
 Ask privately
 
-On this page
-
-- In 60 seconds
-
-- What it is
-
-- Where do I sit?
-
-- Is it a problem?
-
-- Tests
-
-- Stop-start
-
-- Treatments compared
-
-- Results and risks
-
-- Your plan
-
-- Questions
+ON THIS PAGE
 
 In 60 seconds
+
+Our options
+
+What it is
+
+Where do I sit?
+
+Is it a problem?
+
+Tests
+
+Stop-start
+
+Treatments compared
+
+Results and risks
+
+Your plan
+
+Questions
+
+IN 60 SECONDS
 
 ## The short answer.
 
@@ -81,7 +95,57 @@ The outcome
 
 Most men improve with a combination of techniques, medicine and, where helpful, therapy. First-line medicines for PE are SSRIs. 1
 
-What it is
+EJACULATION CLINIC
+
+## Every option, in one place.
+
+Most men improve with simple steps. For those who do not, Androcare offers pelvic floor training on the Tesla chair and Kegels chair, and selective dorsal neurectomy for carefully chosen men with lifelong premature ejaculation.
+
+PELVIC FLOOR TRAINING
+
+82%
+
+Of men gained control in one study
+
+In a study of pelvic floor rehabilitation for lifelong premature ejaculation, 33 of 40 men gained control of their ejaculation within 12 weeks.
+
+TESLA CHAIR AND KEGELS CHAIR
+
+Training without medicine
+
+You sit fully clothed while magnetic pulses exercise the pelvic floor, the same muscles that control ejaculation. Sessions take about 20 to 30 minutes.
+
+MEDICINES
+
+First-line for many
+
+Daily or on-demand tablets and numbing sprays, chosen after an assessment.
+
+COUPLE COUNSELLING
+
+Anxiety and habits
+
+Sessions help with performance worry, which sits behind both early and delayed ejaculation.
+
+SELECTIVE DORSAL NEURECTOMY
+
+Microsurgery for selected men
+
+Some of the small nerves on the top of the penis are divided under magnification to lower sensitivity. Results vary, and current guidelines do not recommend it as routine, so it is offered only after other treatments and a full discussion.
+
+HONEST ADVICE
+
+Surgery is the last step
+
+We explain the risks, including numbness, before any operation.
+
+DELAYED EJACULATION
+
+Often the medicine list
+
+A review of current medicines and hormones is often the quickest way to fix delayed ejaculation.
+
+WHAT IT IS
 
 ## A question of timing and control.
 
@@ -93,49 +157,93 @@ Delayed ejaculation is less talked about but just as real. Common causes include
 
 Good to know. The time it takes to ejaculate varies a lot between men and between occasions. What matters most is whether you and your partner feel in control and satisfied, not a stopwatch.
 
+1
+
+2
+
+3
+
+4
+
+5
+
 Tap a number to read the curves.
 
-Where do I sit?
+WHERE DO I SIT?
 
 ## Slide to your usual time.
 
 Think about the usual time from penetration to ejaculation over the last few months, not your best or worst night. Move the slider to see how doctors usually describe it. This is a guide, not a diagnosis, and nothing is saved.
 
-Is it a problem?
+Usual time
+
+6.0
+
+minutes
+
+0 minutes
+
+40 minutes
+
+Within the range most men report. If you still feel out of control, a conversation can still help.
+
+Definitions also require distress or avoidance. Time alone does not make a diagnosis. [[1]]
+
+IS IT A PROBLEM?
 
 ## When to seek help.
 
 Choose the situation closest to yours.
 
-Worth a consultation
+Always quick since my first time
 
-Reassurance and simple steps
+It was fine, now it is fast
+
+Started a new medicine, now cannot finish
+
+We are trying for a baby
+
+Quick only with a new partner
+
+About 5 minutes, but I want more
+
+WORTH A CONSULTATION
+
+REASSURANCE AND SIMPLE STEPS
 
 Pick a situation above.
 
-Tests
+TESTS
 
 ## What the visit involves.
 
 Most men need only a conversation and a brief examination. Tests are added when something points to a cause.
 
-Conversation 20 to 30 minutes
+Conversation
+
+20 to 30 minutes
 
 Timing, control, relationships, medicines and erections, asked privately and without judgement.
 
-Examination 5 minutes
+Examination
+
+5 minutes
 
 A brief check of the genitals and, if needed, the prostate.
 
-Blood tests If needed
+Blood tests
+
+If needed
 
 Sugar, thyroid or testosterone, especially for acquired PE or delayed ejaculation.
 
-Erection check Always asked
+Erection check
+
+Always asked
 
 Erection difficulties often drive acquired PE, and treating them can fix both.
 
-Stop-start
+STOP-START
 
 ## The stop-start technique.
 
@@ -177,41 +285,147 @@ Repeat the cycle three or four times before allowing ejaculation.
 
 Over weeks, most men find they can stay near the line for longer. The squeeze variation works in a similar way.
 
-Treatments compared
+TREATMENTS COMPARED
 
 ## Options for both conditions.
 
 Treatment is often a combination. Sort by what matters to you.
 
-Treatment For How Good to know Effort
+Fastest effect
 
-Daily SSRI Low-dose antidepressant Premature Taken every day First-line medicine for PE 1 Daily tablet
+No medicine
 
-On-demand tablet Short-acting SSRI, such as dapoxetine Premature Taken a few hours before sex Less steady effect than daily use Plan ahead
+Helps delayed ejaculation
 
-Numbing spray or cream Local anaesthetic Premature Applied before sex Can numb the partner unless used as directed Before sex
+TREATMENT
 
-Stop-start and squeeze Behavioural techniques Premature Practised over weeks No side effects; works best combined Practice
+FOR
 
-Sex therapy Individual or couple Both Sessions with a therapist Helps anxiety and habits behind both Several sessions
+HOW
 
-Medicine review Switch or adjust causes Delayed Review of current medicines Often the quickest fix for delayed ejaculation 1 One visit
+GOOD TO KNOW
+
+EFFORT
+
+Daily SSRI
+
+Low-dose antidepressant
+
+Premature
+
+Taken every day
+
+First-line medicine for PE 1
+
+Daily tablet
+
+On-demand tablet
+
+Short-acting SSRI, such as dapoxetine
+
+Premature
+
+Taken a few hours before sex
+
+Less steady effect than daily use
+
+Plan ahead
+
+Numbing spray or cream
+
+Local anaesthetic
+
+Premature
+
+Applied before sex
+
+Can numb the partner unless used as directed
+
+Before sex
+
+Stop-start and squeeze
+
+Behavioural techniques
+
+Premature
+
+Practised over weeks
+
+No side effects; works best combined
+
+Practice
+
+Sex therapy
+
+Individual or couple
+
+Both
+
+Sessions with a therapist
+
+Helps anxiety and habits behind both
+
+Several sessions
+
+Medicine review
+
+Switch or adjust causes
+
+Delayed
+
+Review of current medicines
+
+Often the quickest fix for delayed ejaculation 1
+
+One visit
+
+Pelvic floor training
+
+Tesla chair or Kegels chair
+
+Premature
+
+Sessions over several weeks
+
+Builds control without medicine
+
+Several sessions
+
+Selective dorsal neurectomy
+
+Microsurgery on penile nerves
+
+Lifelong premature
+
+Day-care operation
+
+For selected men only; can reduce sensation 3
+
+Surgery
 
 Bars show effort relative to the other options. Medicines for premature ejaculation are prescribed after assessment; some are used outside their original licence.
 
-Results and risks
+RESULTS AND RISKS
 
 ## What to realistically expect.
 
-How common is premature ejaculation? Using a 2-minute definition, from AAFP clinical review.
+How common is premature ejaculation?
 
-Men meeting the definition about 5%
+Using a 2-minute definition, from AAFP clinical review.
 
-Help-seekers who last over 2 minutes about 20%
+Men meeting the definition
+
+about 5%
+
+Help-seekers who last over 2 minutes
+
+about 20%
 
 American Academy of Family Physicians, 2025. 1
 
-About 1 in 5 men who seek help actually last longer than two minutes. Reassurance and simple steps help many of them.
+About 1 in 5 men who seek help
+
+actually last longer than two minutes. Reassurance and simple steps help many of them.
 
 American Academy of Family Physicians, 2025. 1
 
@@ -221,92 +435,104 @@ For delayed ejaculation, the most common fix is reviewing medicines, especially 
 
 Progress takes time. Most men notice change within weeks, but a stable result can take a few months. Involving a partner, when you are comfortable, often speeds things up and lowers the pressure for both of you.
 
-Common
+COMMON
 
-- Mild nausea, tiredness or dizziness with SSRIs
+Mild nausea, tiredness or dizziness with SSRIs
 
-- Reduced sensation with numbing products
+Reduced sensation with numbing products
 
-Uncommon
+UNCOMMON
 
-- Lower libido or erection changes with some medicines
+Lower libido or erection changes with some medicines
 
-- Return of symptoms when medicine is stopped
+Return of symptoms when medicine is stopped
 
-Rare
+RARE
 
-- Mood changes on SSRIs, report them promptly
+Mood changes on SSRIs, report them promptly
 
-- Fainting with on-demand tablets, especially with alcohol
+Fainting with on-demand tablets, especially with alcohol
 
-Your plan
+YOUR PLAN
 
 ## A typical few months.
 
 Everyone's pace is different. Here is a common path.
 
-First visit Cause assessed, plan agreed, techniques explained
+First visit
 
-4 to 6 weeks Review of medicine and practice; dose adjusted
+Cause assessed, plan agreed, techniques explained
 
-3 months Most men see steady control; next steps agreed if needed
+4 to 6 weeks
 
-Questions
+Review of medicine and practice; dose adjusted
+
+3 months
+
+Most men see steady control; next steps agreed if needed
+
+QUESTIONS
 
 ## What men usually ask.
 
-### How long should sex last?
+How long should sex last?
 
 There is no correct number. Studies show a wide range, and most couples care more about control and closeness than minutes.
 
-### Can premature ejaculation be cured?
+Can premature ejaculation be cured?
 
-Acquired PE often resolves once the trigger is treated. Lifelong PE is usually managed rather than cured, very effectively, with medicine and techniques.
+Are the medicines addictive?
 
-### Are the medicines addictive?
+Do numbing sprays work?
 
-No. The SSRIs used for PE are not addictive, although stopping suddenly is not advised. The doctor guides any changes.
+Is delayed ejaculation caused by masturbation habits?
 
-### Do numbing sprays work?
+Can ejaculation problems affect fertility?
 
-They can, for men who prefer not to take tablets. Used as directed, they are less likely to affect the partner.
+Will you need to examine me?
 
-### Is delayed ejaculation caused by masturbation habits?
+Can my partner come?
 
-Sometimes a very specific style of self-stimulation makes partnered sex less stimulating. Therapy can retrain this, without judgement.
+SOURCES
 
-### Can ejaculation problems affect fertility?
+American Academy of Family Physicians, Ejaculatory disorders, Male sexual disorders, FP Essentials, 2025.
 
-Delayed ejaculation can. Options include treatment, home insemination, and assisted conception. The team can advise.
+International Society for Sexual Medicine, What is premature ejaculation?, patient information.
 
-### Will you need to examine me?
+Ambusaidi and colleagues, Selective dorsal neurectomy for premature ejaculation, Translational Andrology and Urology, 2023.
 
-Usually only briefly. Much of the assessment is a private conversation.
+MEDICAL REVIEW PENDING This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
 
-### Can my partner come?
-
-Yes, if you wish. Many couples find that talking together eases pressure and helps the techniques work.
-
-Sources
-
-- American Academy of Family Physicians, Ejaculatory disorders, Male sexual disorders, FP Essentials, 2025.
-
-- International Society for Sexual Medicine, What is premature ejaculation?, patient information.
-
-Medical review pending This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
-
-Keep reading
+KEEP READING
 
 ## Related guides.
 
-Service hub Sexual health at Androcare Back to the overview Treatment guide Erectile dysfunction and penile Doppler Read the guide Treatment guide Couple fertility evaluation Read the guide
+SERVICE HUB
 
-Ready when you are
+Sexual health at Androcare
+
+Back to the overview
+
+TREATMENT GUIDE
+
+Pelvic floor therapy and Tesla chair
+
+Read the guide
+
+TREATMENT GUIDE
+
+Erectile dysfunction and penile Doppler
+
+Read the guide
+
+READY WHEN YOU ARE
 
 ## One private talk can change a lot.
 
 Book a confidential consultation, alone or with your partner. WhatsApp opens with your message written for you.
 
-Book on WhatsApp +91 83328 50090
+Book on WhatsApp
+
++91 83328 50090
 
 Chest pain during sex, or an erection lasting more than 4 hours, is an emergency. Call 108 or 112.

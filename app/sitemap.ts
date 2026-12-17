@@ -97,6 +97,13 @@ const ORDER: { path: string; images?: string[] }[] = [
   { path: "/stapler-circumcision/" },
   { path: "/terms/" },
   { path: "/varicocele-treatment/" },
+  { path: "/hydrocele-surgery/" },
+  { path: "/inguinal-hernia-surgery/" },
+  { path: "/pelvic-floor-therapy/" },
+  { path: "/prp-p-shot/" },
+  { path: "/shockwave-therapy/" },
+  { path: "/testicular-implants/" },
+  { path: "/testicular-pain-clinic/" },
   { path: "/patient-rights/" },
   { path: "/accessibility/" },
   { path: "/cookie-settings/" },
@@ -124,6 +131,13 @@ const GUIDES = new Set([
   "sperm-banking",
   "stapler-circumcision",
   "varicocele-treatment",
+  "hydrocele-surgery",
+  "inguinal-hernia-surgery",
+  "pelvic-floor-therapy",
+  "prp-p-shot",
+  "shockwave-therapy",
+  "testicular-implants",
+  "testicular-pain-clinic",
 ]);
 
 function slugFromPath(pathname: string): string {

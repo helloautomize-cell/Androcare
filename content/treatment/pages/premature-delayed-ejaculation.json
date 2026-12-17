@@ -12,6 +12,7 @@
  ],
  "dek": "Coming too soon, or not being able to come at all, can quietly strain confidence and relationships. Both are recognised medical conditions with clear definitions, and both respond to treatment. Many men feel better after a single conversation.",
  "read": 9,
+ "updated": "17 December 2026",
  "glance": [
   [
    "clock",
@@ -63,6 +64,75 @@
     "The outcome",
     "Most men improve with a combination of techniques, medicine and, where helpful, therapy. First-line medicines for PE are SSRIs. [[1]]"
    ]
+  ]
+ },
+ "spot": {
+  "toc": "Our options",
+  "eb": "Ejaculation clinic",
+  "h2": [
+   "Every option,",
+   "in one place."
+  ],
+  "intro": "Most men improve with simple steps. For those who do not, Androcare offers pelvic floor training on the Tesla chair and Kegels chair, and selective dorsal neurectomy for carefully chosen men with lifelong premature ejaculation.",
+  "cards": [
+   {
+    "s": "d",
+    "i": "timer-control",
+    "k": "Pelvic floor training",
+    "t": "Of men gained control in one study",
+    "p": "In a study of pelvic floor rehabilitation for lifelong premature ejaculation, 33 of 40 men gained control of their ejaculation within 12 weeks.",
+    "n": "82%"
+   },
+   {
+    "s": "w",
+    "i": "pelvic-chair",
+    "k": "Tesla chair and Kegels chair",
+    "t": "Training without medicine",
+    "p": "You sit fully clothed while magnetic pulses exercise the pelvic floor, the same muscles that control ejaculation. Sessions take about 20 to 30 minutes."
+   },
+   {
+    "s": "s",
+    "i": "pill",
+    "k": "Medicines",
+    "t": "First-line for many",
+    "p": "Daily or on-demand tablets and numbing sprays, chosen after an assessment."
+   },
+   {
+    "s": "s",
+    "i": "chat",
+    "k": "Couple counselling",
+    "t": "Anxiety and habits",
+    "p": "Sessions help with performance worry, which sits behind both early and delayed ejaculation."
+   },
+   {
+    "s": "w",
+    "i": "nerve",
+    "k": "Selective dorsal neurectomy",
+    "t": "Microsurgery for selected men",
+    "p": "Some of the small nerves on the top of the penis are divided under magnification to lower sensitivity. Results vary, and current guidelines do not recommend it as routine, so it is offered only after other treatments and a full discussion."
+   },
+   {
+    "s": "s",
+    "i": "shield",
+    "k": "Honest advice",
+    "t": "Surgery is the last step",
+    "p": "We explain the risks, including numbness, before any operation."
+   },
+   {
+    "s": "f",
+    "i": "users",
+    "k": "Delayed ejaculation",
+    "t": "Often the medicine list",
+    "p": "A review of current medicines and hormones is often the quickest way to fix delayed ejaculation."
+   }
+  ],
+  "marquee": [
+   "Tesla chair",
+   "Kegels chair",
+   "Pelvic floor training",
+   "Selective dorsal neurectomy",
+   "Couple counselling",
+   "Medicine review"
   ]
  },
  "what": {
@@ -418,6 +488,46 @@
       "One visit"
      ]
     ]
+   },
+   {
+    "name": [
+     "Pelvic floor training",
+     "Tesla chair or Kegels chair"
+    ],
+    "k": {
+     "fast": "5",
+     "nomed": "1",
+     "de": "6"
+    },
+    "cells": [
+     "Premature",
+     "Sessions over several weeks",
+     "Builds control without medicine",
+     [
+      45,
+      "Several sessions"
+     ]
+    ]
+   },
+   {
+    "name": [
+     "Selective dorsal neurectomy",
+     "Microsurgery on penile nerves"
+    ],
+    "k": {
+     "fast": "6",
+     "nomed": "3",
+     "de": "6"
+    },
+    "cells": [
+     "Lifelong premature",
+     "Day-care operation",
+     "For selected men only; can reduce sensation [[3]]",
+     [
+      70,
+      "Surgery"
+     ]
+    ]
    }
   ],
   "note": "Bars show effort relative to the other options. Medicines for premature ejaculation are prescribed after assessment; some are used outside their original licence."
@@ -545,6 +655,11 @@
     "International Society for Sexual Medicine, What is premature ejaculation?",
     "https://www.issm.info/sexual-health-qa/what-is-premature-ejaculation",
     "patient information."
+   ],
+   [
+    "Ambusaidi and colleagues, Selective dorsal neurectomy for premature ejaculation",
+    "https://tau.amegroups.org/article/view/118485/html",
+    "Translational Andrology and Urology, 2023."
    ]
   ]
  },
@@ -557,16 +672,16 @@
    false
   ],
   [
-   "erectile-dysfunction-penile-doppler.html",
+   "pelvic-floor-therapy.html",
    "Treatment guide",
-   "Erectile dysfunction and penile Doppler",
+   "Pelvic floor therapy and Tesla chair",
    "Read the guide",
    false
   ],
   [
-   "couple-fertility-evaluation.html",
+   "erectile-dysfunction-penile-doppler.html",
    "Treatment guide",
-   "Couple fertility evaluation",
+   "Erectile dysfunction and penile Doppler",
    "Read the guide",
    false
   ]

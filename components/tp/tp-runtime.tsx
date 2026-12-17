@@ -37,8 +37,17 @@ export function TpRuntime() {
       }),
       { threshold: 0.15, rootMargin: "0px 0px -6% 0px" }
     );
-    $$(".tp-up,.tp-fig,.tp-chart,.tp-mx,.tp-cal,.tp-track").forEach((el) => io.observe(el));
+    $$(".tp-up,.tp-fig,.tp-chart,.tp-mx,.tp-cal,.tp-track,.tp-bento").forEach((el) => io.observe(el));
     cleanups.push(() => io.disconnect());
+
+    // bento spotlight follows the pointer
+    $$(".tp-bc").forEach((c) => {
+      on(c, "pointermove", ((e: PointerEvent) => {
+        const r = c.getBoundingClientRect();
+        c.style.setProperty("--mx", `${e.clientX - r.left}px`);
+        c.style.setProperty("--my", `${e.clientY - r.top}px`);
+      }) as EventListener);
+    });
 
     // dots: light the first N
     $$(".tp-dots").forEach((d) => {

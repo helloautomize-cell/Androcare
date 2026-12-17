@@ -1,21 +1,33 @@
 ---
 title: Erectile Dysfunction and Penile Doppler | Androcare
 url: https://androcare.in/erectile-dysfunction-penile-doppler/
-last_updated: 2026-12-01
+last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
 medical_review_date: 2026-12-01
 ---
 
-Home / Sexual health / Erectile dysfunction Treatment guide
+Home
+
+/
+
+Sexual health
+
+/
+
+Erectile dysfunction
+
+TREATMENT GUIDE
 
 # Erectile dysfunction and penile Doppler
 
 Erectile dysfunction is common, treatable and nothing to be ashamed of. It is also an early signal about the health of your blood vessels. Finding the cause, sometimes with a penile Doppler scan, leads to the treatment that fits.
 
-Medically reviewed by Dr. G. Rahul Reddy Consultant andrologist · Updated 1 December 2026 · 10 minute read
+Medically reviewed by Dr. G. Rahul Reddy
 
-At a glance
+Consultant andrologist · Updated 17 December 2026 · 10 minute read
+
+AT A GLANCE
 
 Heart link
 
@@ -39,29 +51,31 @@ Private consultation and scan room
 
 Ask privately
 
-On this page
-
-- In 60 seconds
-
-- How erections work
-
-- Doppler numbers
-
-- Do I need a scan?
-
-- Tests
-
-- The Doppler
-
-- Treatments compared
-
-- Results and risks
-
-- What to expect
-
-- Questions
+ON THIS PAGE
 
 In 60 seconds
+
+Our treatments
+
+How erections work
+
+Doppler numbers
+
+Do I need a scan?
+
+Tests
+
+The Doppler
+
+Treatments compared
+
+Results and risks
+
+What to expect
+
+Questions
+
+IN 60 SECONDS
 
 ## The short answer.
 
@@ -81,7 +95,57 @@ The outcome
 
 Most men find an option that works. With 50 mg of sildenafil, about 77% of men had improved erections in trials, against 25% on placebo. 1
 
-How erections work
+ERECTILE DYSFUNCTION CLINIC
+
+## From tablets to implants.
+
+Androcare offers every step of erectile dysfunction care under one roof, from tests and tablets to shockwave, PRP and penile implants, so treatment moves forward without changing doctors.
+
+ANDROCARE
+
+4
+
+Types of shockwave machine
+
+Androcare is the only centre in India with four types of shockwave therapy machines: ED1000, Renova from Direx, Dornier and Piezowave 2 from Richard Wolf, Germany.
+
+PENILE DOPPLER
+
+Find the cause first
+
+An ultrasound scan measures blood flow in and out of the penis, so the treatment matches the cause.
+
+TABLETS
+
+Help most men
+
+Sildenafil or tadalafil, with advice on how to use them well.
+
+PRP OR P-SHOT
+
+Your own platelets
+
+Platelet-rich plasma from your blood, injected into the penis. Evidence is still early.
+
+SHOCKWAVE THERAPY
+
+Pulses for better blood flow
+
+Low-intensity shockwave sessions aim to improve the small blood vessels of the penis. Reviews of trials show a modest gain in erection scores.
+
+PENILE IMPLANTS
+
+Centre of excellence
+
+When other treatments fail, an implant gives reliable erections.
+
+HEART HEALTH
+
+Erections and blood vessels
+
+ED can be an early sign of vessel disease, so blood pressure, sugar and cholesterol are checked as part of the visit.
+
+HOW ERECTIONS WORK
 
 ## Blood in, pressure held.
 
@@ -93,47 +157,95 @@ The arteries in the penis are narrower than those in the heart, so they often sh
 
 Good to know. Erection problems now and then are normal, especially with tiredness, alcohol or stress. ED is a pattern over several weeks or months, not a single bad night.
 
+1
+
+2
+
+3
+
+4
+
+5
+
 Tap a number to see each part of the shaft.
 
-Doppler numbers
+DOPPLER NUMBERS
 
 ## Reading a Doppler report.
 
 A penile Doppler measures how fast blood flows into the penis after a small injection, and whether it stays in. Move the slider to see how each reading is usually interpreted. 2 The doctor always reads these together with your symptoms and examination.
 
-Do I need a scan?
+Peak speed (PSV)
+
+End speed (EDV)
+
+Resistive index
+
+38
+
+cm/s
+
+0 cm/s
+
+60 cm/s
+
+Good arterial inflow.
+
+Peak systolic velocity. Below 25 cm/s suggests poor arterial inflow; above 35 cm/s is usually normal. [[2]]
+
+DO I NEED A SCAN?
 
 ## Who needs a Doppler.
 
 Most men do not need a scan to start treatment. Choose the situation closest to yours.
 
-Doppler often helpful
+Tablets have not worked
 
-Start with simpler steps
+Curved erection or a lump
+
+Young man, after an injury
+
+New ED, not yet tried treatment
+
+Erections fine on waking, not with a partner
+
+Taking nitrate heart medicines
+
+DOPPLER OFTEN HELPFUL
+
+START WITH SIMPLER STEPS
 
 Pick a situation above.
 
-Tests
+TESTS
 
 ## Four checks for the right plan.
 
-History and exam 20 minutes
+History and exam
+
+20 minutes
 
 Symptoms, medicines, a short questionnaire, and an examination including blood pressure.
 
-Blood tests Morning sample
+Blood tests
+
+Morning sample
 
 Sugar, cholesterol and testosterone, as ED often shares causes with these. 1
 
-Penile Doppler 30 to 45 minutes
+Penile Doppler
+
+30 to 45 minutes
 
 An ultrasound after a small injection, measuring blood flow in and out. 2
 
-Heart check If advised
+Heart check
+
+If advised
 
 Some men are referred for a heart assessment, since ED can be an early sign of vessel disease. 1
 
-The Doppler
+THE DOPPLER
 
 ## A penile Doppler, step by step.
 
@@ -175,51 +287,143 @@ As the erection firms, flow should fall. Flow that stays above 5 cm/s suggests a
 
 Results are explained with you the same day. If the erection lasts too long, it is safely reversed before you leave.
 
-Treatments compared
+TREATMENTS COMPARED
 
 ## From tablets to implants.
 
 Treatment is a ladder, starting with the simplest. Sort by what matters to you.
 
-Treatment How Works for Main drawback Effort
+Most effective
 
-Tablets (PDE5 inhibitors) Sildenafil, tadalafil and others Taken before sex, or daily 56 to 84% with sildenafil, by dose 1 Not with nitrates; headache, flushing A tablet
+Least invasive
 
-Daily tadalafil Low dose every day 5 mg once a day Similar to on-demand 1 Daily medicine A tablet
+Most spontaneous
 
-Penile injections Alprostadil into the shaft Self-injected before sex Over 70% 1 Many stop using it 1 Needle each time
+TREATMENT
 
-Vacuum device Pump and ring Draws blood in, ring holds it Satisfaction 27 to 94% 1 Cold, numb feel A few minutes
+HOW
 
-Shockwave therapy Low-intensity pulses Course of sessions Weaker evidence 1 Mild ED only Several visits
+WORKS FOR
 
-Penile implant Inflatable or malleable Operation Satisfaction 92 to 100% 1 Surgery; infection risk One operation
+MAIN DRAWBACK
+
+EFFORT
+
+Tablets (PDE5 inhibitors)
+
+Sildenafil, tadalafil and others
+
+Taken before sex, or daily
+
+56 to 84% with sildenafil, by dose 1
+
+Not with nitrates; headache, flushing
+
+A tablet
+
+Daily tadalafil
+
+Low dose every day
+
+5 mg once a day
+
+Similar to on-demand 1
+
+Daily medicine
+
+A tablet
+
+Penile injections
+
+Alprostadil into the shaft
+
+Self-injected before sex
+
+Over 70% 1
+
+Many stop using it 1
+
+Needle each time
+
+Vacuum device
+
+Pump and ring
+
+Draws blood in, ring holds it
+
+Satisfaction 27 to 94% 1
+
+Cold, numb feel
+
+A few minutes
+
+Shockwave therapy
+
+Low-intensity pulses
+
+Course of sessions
+
+Weaker evidence 1
+
+Mild ED only
+
+Several visits
+
+Penile implant
+
+Inflatable or malleable
+
+Operation
+
+Satisfaction 92 to 100% 1
+
+Surgery; infection risk
+
+One operation
 
 Bars show effort relative to the other options. Success figures come from trials summarised in the European Association of Urology guideline.
 
-Results and risks
+RESULTS AND RISKS
 
 ## How well tablets work.
 
-Improved erections with sildenafil Share of men reporting improvement in 24-week trials.
+Improved erections with sildenafil
 
-100 mg 84%
+Share of men reporting improvement in 24-week trials.
 
-50 mg 77%
+100 mg
 
-25 mg 56%
+84%
 
-Placebo 25%
+50 mg
+
+77%
+
+25 mg
+
+56%
+
+Placebo
+
+25%
 
 European Association of Urology guideline. 1
 
-Improved erections with tadalafil Share of men reporting improvement in 12-week trials.
+Improved erections with tadalafil
 
-20 mg 81%
+Share of men reporting improvement in 12-week trials.
 
-10 mg 67%
+20 mg
 
-Placebo 35%
+81%
+
+10 mg
+
+67%
+
+Placebo
+
+35%
 
 European Association of Urology guideline. 1
 
@@ -229,92 +433,102 @@ Tablets must never be taken with nitrate medicines for chest pain, or with poppe
 
 When tablets do not help, injections into the side of the shaft work in more than 7 in 10 men, although many stop using them over time. 1 A penile implant, placed in a single operation, gives the highest satisfaction of all options, between 92 and 100% in published studies. 1
 
-Common
+COMMON
 
-- Headache, flushing or a blocked nose with tablets
+Headache, flushing or a blocked nose with tablets
 
-- Bruising at an injection site
+Bruising at an injection site
 
-Uncommon
+UNCOMMON
 
-- Indigestion or back ache with tadalafil
+Indigestion or back ache with tadalafil
 
-- A curve or scarring after long-term injections
+A curve or scarring after long-term injections
 
-Rare
+RARE
 
-- An erection lasting more than 4 hours (priapism), an emergency 2
+An erection lasting more than 4 hours (priapism), an emergency 2
 
-- Sudden loss of vision or hearing on tablets, stop and seek help
+Sudden loss of vision or hearing on tablets, stop and seek help
 
-What to expect
+WHAT TO EXPECT
 
 ## Your first few months.
 
 Finding the right treatment can take a few tries. Here is a typical path.
 
-First visit Cause assessed, health checked, and a first treatment agreed
+First visit
 
-4 to 8 weeks Review of how treatment is working, with the dose adjusted
+Cause assessed, health checked, and a first treatment agreed
 
-3 to 6 months Lifestyle changes start to show; next step agreed if needed
+4 to 8 weeks
 
-Questions
+Review of how treatment is working, with the dose adjusted
+
+3 to 6 months
+
+Lifestyle changes start to show; next step agreed if needed
+
+QUESTIONS
 
 ## What men usually ask.
 
-### Is ED just part of getting older?
+Is ED just part of getting older?
 
 It becomes more common with age, but it is not inevitable, and it is treatable at any age. It is also worth checking because of its link with heart health. 1
 
-### Can I buy tablets without seeing a doctor?
+Can I buy tablets without seeing a doctor?
 
-It is not safe. Some heart medicines, especially nitrates, make tablets dangerous, and an assessment can find causes such as diabetes or low testosterone. 1
+Is the Doppler injection painful?
 
-### Is the Doppler injection painful?
+What if the erection after the scan does not go down?
 
-It uses a very fine needle and feels like a brief sting. Most men find it easier than expected.
+Can ED be cured?
 
-### What if the erection after the scan does not go down?
+Do lifestyle changes really help?
 
-The team waits with you, and if it lasts too long, it is reversed safely before you leave. Any erection lasting more than 4 hours is an emergency. 2
+Will my partner need to know?
 
-### Can ED be cured?
+What is the best tablet?
 
-Sometimes. When the cause is reversible, such as a medicine, low testosterone or anxiety, erections can return to normal. Otherwise, treatment controls it very effectively.
+SOURCES
 
-### Do lifestyle changes really help?
+European Association of Urology, Management of erectile dysfunction, Guidelines on sexual and reproductive health, EAU, current edition.
 
-Yes. Stopping smoking, losing weight, exercising and controlling sugar and blood pressure improve blood flow, and they help tablets work better.
+Jung DC, Park SY, Lee JY, Penile Doppler ultrasonography revisited, Ultrasonography, 2018.
 
-### Will my partner need to know?
+MEDICAL REVIEW PENDING This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
 
-That is your choice. Many couples find that talking together reduces pressure, and partners are welcome at consultations.
-
-### What is the best tablet?
-
-There is no single best one. Sildenafil acts for a shorter time, tadalafil for longer. The choice depends on your routine, other medicines and side effects.
-
-Sources
-
-- European Association of Urology, Management of erectile dysfunction, Guidelines on sexual and reproductive health, EAU, current edition.
-
-- Jung DC, Park SY, Lee JY, Penile Doppler ultrasonography revisited, Ultrasonography, 2018.
-
-Medical review pending This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
-
-Keep reading
+KEEP READING
 
 ## Related guides.
 
-Service hub Sexual health at Androcare Back to the overview Treatment guide Penile implants Read the guide Treatment guide Premature and delayed ejaculation Read the guide
+SERVICE HUB
 
-Ready when you are
+Sexual health at Androcare
+
+Back to the overview
+
+TREATMENT GUIDE
+
+Shockwave therapy
+
+Read the guide
+
+TREATMENT GUIDE
+
+PRP and P-shot
+
+Read the guide
+
+READY WHEN YOU ARE
 
 ## Talk privately, get answers.
 
 One confidential visit is often enough to find the cause and start treatment. WhatsApp opens with your message written for you.
 
-Book on WhatsApp +91 83328 50090
+Book on WhatsApp
+
++91 83328 50090
 
 An erection lasting more than 4 hours, or chest pain during sex, is an emergency. Call 108 or 112.
