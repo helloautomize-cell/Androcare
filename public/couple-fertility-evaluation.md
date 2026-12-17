@@ -287,7 +287,7 @@ Sources
 
 - Agarwal A and colleagues, The Society for Translational Medicine: clinical practice guidelines for sperm DNA fragmentation testing in male infertility, Translational Andrology and Urology, 2017.
 
-Medical review pending This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 Keep reading
 

@@ -303,7 +303,7 @@ Yes. Your visit, reports and conversations stay private and are never shared wit
 
 Sources. Boston University Sexual Medicine, Epidemiology of ED (Massachusetts Male Aging Study). Urology Care Foundation, Premature ejaculation (2023) and Erectile dysfunction. NHS, Erection problems (2023) and Ejaculation problems (2023).
 
-Medical review pending This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 Related care
 

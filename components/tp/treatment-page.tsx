@@ -660,8 +660,8 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
                   ))}
                 </ol>
                 <p>
-                  <span className="fh-rev">Medical review pending</span> This page will be reviewed by Dr. G. Rahul
-                  Reddy before publishing. It is for education and does not replace a consultation.
+                  <span className="fh-rev">Medically reviewed</span> This page has been reviewed by Dr. G. Rahul
+                  Reddy. It is for education and does not replace a consultation.
                 </p>
               </div>
             {timg?.sections?.["faq"] ? <PlacedImage img={timg.sections["faq"]} /> : null}

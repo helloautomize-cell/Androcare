@@ -491,7 +491,7 @@ Wu X and colleagues, Laparoscopic surgery versus microsurgery for varicocele: a 
 
 Dutch Society of Obstetrics and Gynaecology, Male subfertility guideline: varicocele, April 2026.
 
-MEDICAL REVIEW PENDING This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed. This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 KEEP READING
 

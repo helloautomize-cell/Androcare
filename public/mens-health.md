@@ -303,7 +303,7 @@ Yes. Your visit, reports and conversations stay private and are never shared wit
 
 Sources. NHS, The male menopause (2022), Prostatitis (2024), Enlarged prostate (2025) and Gynaecomastia (2024). American Family Physician, Common questions about chronic prostatitis (2016). Cleveland Clinic Journal of Medicine, Does my patient have testosterone deficiency? (2024), summarising the AUA guideline. BSPED, Pubertal gynaecomastia (2022). MSD Manual, Delayed puberty (2026).
 
-Medical review pending This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 Related care
 

@@ -297,7 +297,7 @@ Sources
 
 - MacKenna A and colleagues, Semen quality before cryopreservation and after thawing in 543 patients with testicular cancer, JBRA Assisted Reproduction, 2017.
 
-Medical review pending This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 Keep reading
 

@@ -299,7 +299,7 @@ Yes. Your visit and records stay private and are never shared without your permi
 
 Sources. NHS, Phimosis (2026) and Circumcision (2026).
 
-Medical review pending This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 Related care
 

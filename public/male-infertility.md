@@ -305,7 +305,7 @@ Yes. Your visit, your reports and your conversations stay private, and nothing i
 
 Sources. World Health Organization, 1 in 6 people globally affected by infertility (2023). WHO laboratory manual for the examination and processing of human semen, sixth edition (2021), lower reference limits. American Society for Reproductive Medicine, Male fertility evaluation (2023).
 
-Medical review pending This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 Related care
 

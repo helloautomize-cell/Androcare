@@ -291,7 +291,7 @@ Sources
 
 - American Society for Reproductive Medicine, Male fertility evaluation: what do I need to know?, ReproductiveFacts, revised 2023.
 
-Medical review pending This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 Keep reading
 

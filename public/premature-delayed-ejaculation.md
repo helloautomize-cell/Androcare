@@ -501,7 +501,7 @@ International Society for Sexual Medicine, What is premature ejaculation?, patie
 
 Ambusaidi and colleagues, Selective dorsal neurectomy for premature ejaculation, Translational Andrology and Urology, 2023.
 
-MEDICAL REVIEW PENDING This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed. This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 KEEP READING
 

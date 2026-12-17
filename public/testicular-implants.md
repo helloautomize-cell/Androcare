@@ -473,7 +473,7 @@ Hayon S, Michael J, Coward RM, The modern testicular prosthesis: patient selecti
 
 Testicular prosthesis: patient satisfaction and sexual dysfunctions in testis cancer survivors, Archivio Italiano di Urologia e Andrologia, 2016.
 
-MEDICAL REVIEW PENDING This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed. This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 KEEP READING
 

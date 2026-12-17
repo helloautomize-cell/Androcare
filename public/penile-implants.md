@@ -531,7 +531,7 @@ Patel S and colleagues, Penile prosthesis: a review of device types, outcomes an
 
 European Association of Urology, Management of erectile dysfunction, Guidelines on sexual and reproductive health, EAU, current edition.
 
-MEDICAL REVIEW PENDING This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed. This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 KEEP READING
 

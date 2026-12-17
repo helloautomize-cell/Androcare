@@ -497,7 +497,7 @@ European Association of Urology, Management of erectile dysfunction, Guidelines 
 
 Jung DC, Park SY, Lee JY, Penile Doppler ultrasonography revisited, Ultrasonography, 2018.
 
-MEDICAL REVIEW PENDING This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed. This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 KEEP READING
 

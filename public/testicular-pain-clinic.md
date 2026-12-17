@@ -501,7 +501,7 @@ Parekattil SJ, Ergun O, Gudeloglu A, Management of chronic orchialgia: challenge
 
 European Association of Urology, Chronic pelvic pain guideline: management, EAU, current edition.
 
-MEDICAL REVIEW PENDING This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed. This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 KEEP READING
 

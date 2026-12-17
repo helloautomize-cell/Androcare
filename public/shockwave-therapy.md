@@ -491,7 +491,7 @@ Vahdatpour B and colleagues, Extracorporeal shock wave therapy for chronic pelvi
 
 European Association of Urology, Management of erectile dysfunction, EAU, current edition.
 
-MEDICAL REVIEW PENDING This page will be reviewed by Dr. G. Rahul Reddy before publishing. It is for education and does not replace a consultation.
+Medically reviewed. This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
 KEEP READING
 
