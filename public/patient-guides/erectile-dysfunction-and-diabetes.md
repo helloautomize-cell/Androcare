@@ -1,10 +1,10 @@
 ---
 title: Diabetes and Erectile Dysfunction: The Link Explained
 url: https://androcare.in/patient-guides/erectile-dysfunction-and-diabetes/
-last_updated: 2026-12-09
+last_updated: 2026-12-13
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-09
+medical_review_date: 2026-12-13
 ---
 
 Home / Patient guides / Diabetes and erections
@@ -13,7 +13,7 @@ Home / Patient guides / Diabetes and erections
 
 Diabetes and erectile dysfunction often travel together. Many men are surprised to learn that a change in erections can come before a diabetes diagnosis. This article explains how high blood sugar affects the vessels and nerves involved in erections, and what a man can do about it.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

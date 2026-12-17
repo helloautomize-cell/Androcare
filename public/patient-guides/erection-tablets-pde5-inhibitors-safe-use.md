@@ -1,10 +1,10 @@
 ---
 title: ED Tablets Side Effects, Safe Use and Who Must Avoid
 url: https://androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use/
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-08
+medical_review_date: 2026-12-11
 ---
 
 Home / Patient guides / Erection tablets
@@ -13,7 +13,7 @@ Home / Patient guides / Erection tablets
 
 Prescription tablets that improve blood flow to the penis are the most commonly used medical treatment for erection difficulty. They help many men, but they are not harmless for everyone. This article explains how they work in general terms, the ED tablets side effects to know about, who should avoid them and why the first step is always a doctor's check. It does not give doses, schedules or product names.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

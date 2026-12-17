@@ -13,7 +13,7 @@ Home / Patient guides / Fertile window for conception
 
 When a couple is trying for a baby, timing becomes the topic of every conversation. For a husband, it can feel like being handed a schedule. This article explains how the fertile window for conception works, how often to have intercourse and when timing is not the real question.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

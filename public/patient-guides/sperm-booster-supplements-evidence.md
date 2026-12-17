@@ -1,10 +1,10 @@
 ---
 title: Sperm Booster Supplements: What the Evidence Says
 url: https://androcare.in/patient-guides/sperm-booster-supplements-evidence/
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-06
+medical_review_date: 2026-12-08
 ---
 
 Home / Patient guides / Sperm booster supplements
@@ -13,7 +13,7 @@ Home / Patient guides / Sperm booster supplements
 
 Walk into any pharmacy or scroll online, and you will find sperm booster supplements promising to raise sperm count within weeks. Men trying to conceive understandably wonder if they help. This article explains what research generally shows, where the risks lie and what has better support.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

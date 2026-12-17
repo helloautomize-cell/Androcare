@@ -1,10 +1,10 @@
 ---
 title: Unexplained Infertility: Male Factor Checks Explained
 url: https://androcare.in/patient-guides/unexplained-infertility-male-factor/
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-04
+medical_review_date: 2026-12-05
 ---
 
 Home / Patient guides / Unexplained infertility
@@ -13,7 +13,7 @@ Home / Patient guides / Unexplained infertility
 
 Few results feel as frustrating as being told that everything looks normal while no pregnancy has happened. Doctors call this unexplained infertility. It does not mean nothing is wrong. It means the standard tests did not find a cause. This article explains the male factor in unexplained infertility, what may still be examined and what couples can do.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

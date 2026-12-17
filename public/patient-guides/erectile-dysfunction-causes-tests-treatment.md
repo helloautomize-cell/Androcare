@@ -1,10 +1,10 @@
 ---
 title: Erectile Dysfunction Treatment: Causes and Options
 url: https://androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment/
-last_updated: 2026-12-07
+last_updated: 2026-12-10
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-07
+medical_review_date: 2026-12-10
 ---
 
 Home / Patient guides / Erectile dysfunction
@@ -15,7 +15,7 @@ Erection difficulty is one of the most common reasons men see a doctor, and one 
 
 > **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -121,7 +121,7 @@ Treatment follows a ladder, and many men improve without going to the top. Resul
 | Prescription tablets | Many men after a heart and medicine check | Unsafe with some heart medicines, and never from unregulated sources |
 | Treating low testosterone | Men with confirmed low testosterone and fitting symptoms | Can reduce sperm production |
 | Shockwave therapy | Some men with mild blood flow problems | Evidence is still evolving |
-| Other medical options | Men who cannot take tablets or do not respond | A specialist explains suitability |
+| Other medical options, including PRP (P-shot) | Men who cannot take tablets or do not respond | Evidence for PRP is limited, and a specialist explains suitability |
 | Penile implant | Men for whom other treatments have not worked | Surgery with risks, and permanent |
 
 ### Treat the cause and change lifestyle
@@ -142,15 +142,15 @@ If a morning blood test confirms low testosterone and symptoms fit, hormone trea
 
 ### Shockwave therapy
 
-Low-intensity shockwave therapy is discussed for some men with mild blood flow problems. The evidence is evolving, outcomes differ and it is not suitable for everyone, so any promise of a cure should be treated with caution.
+Low-intensity shockwave therapy is discussed for some men with mild blood flow problems. The evidence is evolving, outcomes differ and it is not suitable for everyone, so any promise of a cure should be treated with caution. Androcare offers low-intensity shockwave therapy, and the doctor explains whether it suits your situation before anything is started.
 
 ### Other medical options
 
-Other options exist for men who cannot take tablets or who do not respond. A specialist explains what is available and suitable, including mechanical devices.
+Other options exist for men who cannot take tablets or who do not respond. A specialist explains what is available and suitable, including mechanical devices. Platelet-rich plasma (PRP) injections, sometimes called P-shot, are also offered for erectile dysfunction. The evidence for PRP is limited and still developing, and it is not a proven cure, so the benefits, risks and uncertainty are discussed first.
 
 ### Penile implants
 
-A penile implant, also called a penile prosthesis, is a considered option when other treatments have not worked or are unsuitable. It is a surgical procedure with risks, including infection and mechanical failure, and it is a permanent change. Dr. Reddy's clinical interests include penile prosthesis surgery. A discussion covers benefits, risks and alternatives.
+A penile implant, also called a penile prosthesis, is a considered option when other treatments have not worked or are unsuitable. It is a surgical procedure with risks, including infection and mechanical failure, and it is a permanent change. Androcare performs penile implant surgery, including the three-piece inflatable implant with a scrotal pump, and the surgeon explains which type suits you. A discussion covers benefits, risks, alternatives and what recovery involves.
 
 
 ## Is Erectile Dysfunction Permanently Curable?
@@ -224,7 +224,7 @@ After starting a treatment, you are usually seen again to check how it is workin
 
 ## What Happens at a First Visit to Androcare?
 
-At Androcare Andrology and Men's Health Institute in Jubilee Hills, Hyderabad, the first visit is a private conversation in a closed room with Dr. G. Rahul Reddy, a Consultant Microsurgical Andrologist, who sees patients himself and explains each option in English or Telugu. Booking is done on WhatsApp, and a reason such as "a private matter" is enough. Reminder messages mention only the date, time and place unless you ask for more. The penile Doppler is available in clinic when a test will change the plan.
+At Androcare Andrology and Men's Health Institute in Jubilee Hills, Hyderabad, the first visit is a private conversation in a closed room with Dr. G. Rahul Reddy, a Consultant Microsurgical Andrologist, who sees patients himself and explains each option in English or Telugu. Booking is done on WhatsApp, and a reason such as "a private matter" is enough. Reminder messages mention only the date, time and place unless you ask for more. The penile Doppler is available in clinic when a test will change the plan. Androcare also runs clinics for male fertility, sexual dysfunction, premature ejaculation, puberty concerns, testicular pain, prostatitis and chronic pelvic pain syndrome (CPPS), so related concerns can be raised at the same visit.
 
 
 ## What Does Treatment Cost?

@@ -28,6 +28,22 @@ const WA_BOOKING =
 const REVIEWER_LINE =
   "Medically reviewed by <b>Dr. G. Rahul Reddy</b>, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health. TSMC Reg. No. 58330.";
 
+const PUBLISH_DATES = {
+  A01: "2026-12-01",
+  A02: "2026-12-02",
+  A03: "2026-12-04",
+  A04: "2026-12-05",
+  A05: "2026-12-07",
+  A06: "2026-12-08",
+  A07: "2026-12-10",
+  A08: "2026-12-11",
+  A09: "2026-12-13",
+  A10: "2026-12-14",
+  A11: "2026-12-16",
+  A12: "2026-12-17",
+};
+const INDEX_DATE = PUBLISH_DATES.A12;
+
 // Per-article presentation metadata, keyed by article number.
 const ARTICLES = {
   A01: { cluster: "Trying to conceive", icon: "couple-eval", crumb: "Trying to conceive", pillar: true },
@@ -234,7 +250,7 @@ for (const ch of chunks) {
   const id = `A${String(ch.n).padStart(2, "0")}`;
   const meta = ARTICLES[id];
   const { slug, titleTag, metaDesc } = seo[id];
-  const date = `2026-12-${String(ch.n).padStart(2, "0")}`;
+  const date = PUBLISH_DATES[id];
   const dateStr = monthName(date);
   guideSlugs.push(slug);
 
@@ -445,7 +461,7 @@ ${cleaned}
     })
     .join("\n");
 
-  const indexHtml = `<main id="top" class="sp"><section class="sp-hero sx-hero"><div class="wrap sp-hero-in"><div class="sp-hero-copy"><nav class="fh-crumb sp-up" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>${SECTION_LABEL}</b></nav><span class="sp-kick sp-up">${ic("file")}Patient guides</span><h1 class="sp-h1"><span class="sp-rv"><span>Fertility and erection problems,</span></span><span class="sp-ac sp-rv"><span>explained step by step.</span></span></h1><p class="sp-dek sp-up">12 in-depth patient guides on trying to conceive and on erectile dysfunction, written in plain language and medically reviewed by Dr. G. Rahul Reddy. Published through December 2026.<br><span class="sx-upd">${ic("clock")}Updated 12 December 2026</span></p><div class="sp-acts sp-up"><a class="btn btn-c" href="#c-${slugify(Object.keys(clusters)[0] ?? "")}">Browse the guides <span class="o">${ic("arrow")}</span></a></div></div><div class="sx-vis sp-up">${art("file")}</div></div></section>
+  const indexHtml = `<main id="top" class="sp"><section class="sp-hero sx-hero"><div class="wrap sp-hero-in"><div class="sp-hero-copy"><nav class="fh-crumb sp-up" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>${SECTION_LABEL}</b></nav><span class="sp-kick sp-up">${ic("file")}Patient guides</span><h1 class="sp-h1"><span class="sp-rv"><span>Fertility and erection problems,</span></span><span class="sp-ac sp-rv"><span>explained step by step.</span></span></h1><p class="sp-dek sp-up">12 in-depth patient guides on trying to conceive and on erectile dysfunction, written in plain language and medically reviewed by Dr. G. Rahul Reddy. Published through December 2026.<br><span class="sx-upd">${ic("clock")}Updated ${monthName(INDEX_DATE)}</span></p><div class="sp-acts sp-up"><a class="btn btn-c" href="#c-${slugify(Object.keys(clusters)[0] ?? "")}">Browse the guides <span class="o">${ic("arrow")}</span></a></div></div><div class="sx-vis sp-up">${art("file")}</div></div></section>
 ${sections}
 <section class="pad dark fh-cta" id="book"><div class="wrap"><span class="eb"><span class="b"></span>Ready when you are</span><h2 class="fh-h2">Prefer to talk it through? <span class="fh-ac">Book a visit.</span></h2><p class="lede">A consultation with Dr. G. Rahul Reddy is private and unhurried. Your name and a preferred day are enough to book on WhatsApp.</p><div class="fh-acts" style="justify-content:center"><a class="btn btn-c mag" href="${WA_BOOKING}" target="_blank" rel="noopener">Book on WhatsApp <span class="o">${ic("wa")}</span></a><a class="btn btn-g" href="tel:${PHONE_E164}">${ic("phone").replace('class="ic"', 'class="ic" style="font-size:19px"')}${PHONE_DISPLAY}</a></div><p class="fh-emerg">Medical emergency? Call 108 or 112, or go to the nearest emergency department.</p></div></section>
 </main>`;
@@ -465,7 +481,7 @@ ${sections}
         "@type": "CollectionPage", "@id": `${indexUrl}#webpage`, url: indexUrl,
         name: "Patient Guides by Dr. G. Rahul Reddy", description: "In-depth, plain-language patient guides on trying to conceive and erectile dysfunction, reviewed by Dr. G. Rahul Reddy.",
         inLanguage: "en-IN", isPartOf: { "@id": `${BASE}/#website` }, publisher: { "@id": `${BASE}/#organization` },
-        datePublished: "2026-12-01", dateModified: "2026-12-12", lastReviewed: "2026-12-12",
+        datePublished: "2026-12-01", dateModified: INDEX_DATE, lastReviewed: INDEX_DATE,
         about: [{ "@id": `${BASE}/#clinic` }], reviewedBy: { "@id": `${BASE}/#dr-g-rahul-reddy` },
         breadcrumb: { "@id": `${indexUrl}#breadcrumb` },
         mainEntity: {
@@ -506,10 +522,10 @@ ${sections}
   const indexMd = `---
 title: Patient Guides by Dr. G. Rahul Reddy | Androcare
 url: ${indexUrl}
-last_updated: 2026-12-12
+last_updated: ${INDEX_DATE}
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-12
+medical_review_date: ${INDEX_DATE}
 ---
 
 Home / ${SECTION_LABEL}
@@ -534,14 +550,17 @@ ${indexCards.map((c) => `- [${c.h1}](/${SECTION}/${c.slug}/)`).join("\n")}
 {
   const csvPath = path.join(ROOT, "docs", "seo-meta.csv");
   const lines = fs.readFileSync(csvPath, "utf8").split(/\r?\n/).filter((l) => l.trim());
-  const kept = lines.filter((l, i) => i === 0 || !/^patient-guides[,/]/.test(l));
   const rows = metaRows.map((r) => {
     const q = (s) => (s.includes(",") || s.includes('"') ? `"${s.replace(/"/g, '""')}"` : s);
     return [
       r.slug, r.url, q(r.title), r.title.length, q(r.desc), r.desc.length, r.faq, r.type ?? "guide",
     ].join(",");
   });
-  fs.writeFileSync(csvPath, [...kept, ...rows].join("\n") + "\n", "utf8");
+  const firstGuideAt = lines.findIndex((l, i) => i > 0 && /^patient-guides[,/]/.test(l));
+  const withoutGuides = lines.filter((l, i) => i === 0 || !/^patient-guides[,/]/.test(l));
+  const beforeCount = firstGuideAt === -1 ? withoutGuides.length : firstGuideAt;
+  const merged = [...withoutGuides.slice(0, beforeCount), ...rows, ...withoutGuides.slice(beforeCount)];
+  fs.writeFileSync(csvPath, merged.join("\n") + "\n", "utf8");
 }
 
 console.log(`wrote ${chunks.length} guide pages + index`);

@@ -15,7 +15,7 @@ Most couples expect pregnancy to happen within a few months, and many do conceiv
 
 > **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -107,7 +107,7 @@ When findings are mild and the couple is young, the doctor may advise continued 
 
 ### Treating specific causes
 
-On the male side, this might mean treating an infection, discussing varicocele repair when criteria are met, or addressing erection and ejaculation problems. On the female side, treating ovulation problems or tubal and uterine conditions. The couple's doctors coordinate.
+On the male side, this might mean treating an infection, discussing microsurgical varicocele ligation when criteria are met, or addressing erection and ejaculation problems. On the female side, treating ovulation problems or tubal and uterine conditions. The couple's doctors coordinate.
 
 ### IUI (intrauterine insemination)
 
@@ -136,7 +136,7 @@ IUI, IVF and ICSI differ in complexity, cost, time and the situations where they
 
 ## Who Provides What?
 
-An andrologist assesses and treats the male partner, including microsurgery and sperm retrieval. A gynaecologist or fertility specialist assesses the female partner. ART clinics provide IUI, IVF and ICSI, together with the couple's fertility doctor. These clinics are regulated in India, including under the Assisted Reproductive Technology (Regulation) Act, 2021, and a couple can ask any clinic about its registration and procedures. Androcare does not provide IVF services.
+An andrologist assesses and treats the male partner, including microsurgical varicocele ligation and sperm retrieval procedures such as TESA, PESA and Micro-TESE. A gynaecologist or fertility specialist assesses the female partner. ART clinics provide IUI, IVF and ICSI, together with the couple's fertility doctor. These clinics are regulated in India, including under the Assisted Reproductive Technology (Regulation) Act, 2021, and a couple can ask any clinic about its registration and procedures. Androcare does not provide IVF services.
 
 Sex selection of a baby is prohibited under Indian law, and no clinic may offer it.
 

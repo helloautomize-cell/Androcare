@@ -1,10 +1,10 @@
 ---
 title: Buying ED Pills Online in India: Risks to Know
 url: https://androcare.in/patient-guides/buying-ed-medicines-online-risks/
-last_updated: 2026-12-12
+last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-12
+medical_review_date: 2026-12-17
 ---
 
 Home / Patient guides / Buying ED pills online
@@ -13,7 +13,7 @@ Home / Patient guides / Buying ED pills online
 
 Embarrassment drives many men to search for how to buy ED pills online in India instead of visiting a doctor. Advertisements promise fast, private results. Unfortunately, products sold this way can be unsafe. This article explains the risks and a safer, still private, route.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

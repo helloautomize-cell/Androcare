@@ -1,10 +1,10 @@
 ---
 title: Performance Anxiety and Erections: Mind or Body?
 url: https://androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction/
-last_updated: 2026-12-11
+last_updated: 2026-12-16
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-11
+medical_review_date: 2026-12-16
 ---
 
 Home / Patient guides / Performance anxiety
@@ -13,7 +13,7 @@ Home / Patient guides / Performance anxiety
 
 When erections falter, many men look for a single explanation. They wonder whether the cause is physical, or whether psychological erectile dysfunction is the answer. The truth is usually a mix. This article explains how doctors tell the difference, what performance anxiety does and what helps, without blame.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

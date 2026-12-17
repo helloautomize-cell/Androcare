@@ -1,10 +1,10 @@
 ---
 title: Male Age and Fertility: Does Father's Age Matter?
 url: https://androcare.in/patient-guides/fathers-age-and-fertility/
-last_updated: 2026-12-05
+last_updated: 2026-12-07
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-05
+medical_review_date: 2026-12-07
 ---
 
 Home / Patient guides / Father's age and fertility
@@ -13,7 +13,7 @@ Home / Patient guides / Father's age and fertility
 
 Many men marry later or start a family after establishing a career. They often ask whether male age and fertility are linked the way a woman's age and fertility are. The honest answer is yes, but more gradually. This article explains what research suggests, how it compares with the female partner's age and what a man can do.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer

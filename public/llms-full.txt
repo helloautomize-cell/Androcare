@@ -18293,8 +18293,8 @@ SLUG: patient-guides
 TYPE: standard
 URL: https://androcare.in/patient-guides/
 MARKDOWN: https://androcare.in/patient-guides.md
-LAST_UPDATED: 2026-12-12
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-12
+LAST_UPDATED: 2026-12-17
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-17
 DESCRIPTION: In-depth, plain-language patient guides on trying to conceive and erectile dysfunction, reviewed by Dr. G. Rahul Reddy at Androcare, Jubilee Hills, Hyderabad.
 ==============================================================================
 
@@ -18337,7 +18337,7 @@ Most couples expect pregnancy to happen within a few months, and many do conceiv
 
 > **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -18429,7 +18429,7 @@ When findings are mild and the couple is young, the doctor may advise continued 
 
 ### Treating specific causes
 
-On the male side, this might mean treating an infection, discussing varicocele repair when criteria are met, or addressing erection and ejaculation problems. On the female side, treating ovulation problems or tubal and uterine conditions. The couple's doctors coordinate.
+On the male side, this might mean treating an infection, discussing microsurgical varicocele ligation when criteria are met, or addressing erection and ejaculation problems. On the female side, treating ovulation problems or tubal and uterine conditions. The couple's doctors coordinate.
 
 ### IUI (intrauterine insemination)
 
@@ -18458,7 +18458,7 @@ IUI, IVF and ICSI differ in complexity, cost, time and the situations where they
 
 ## Who Provides What?
 
-An andrologist assesses and treats the male partner, including microsurgery and sperm retrieval. A gynaecologist or fertility specialist assesses the female partner. ART clinics provide IUI, IVF and ICSI, together with the couple's fertility doctor. These clinics are regulated in India, including under the Assisted Reproductive Technology (Regulation) Act, 2021, and a couple can ask any clinic about its registration and procedures. Androcare does not provide IVF services.
+An andrologist assesses and treats the male partner, including microsurgical varicocele ligation and sperm retrieval procedures such as TESA, PESA and Micro-TESE. A gynaecologist or fertility specialist assesses the female partner. ART clinics provide IUI, IVF and ICSI, together with the couple's fertility doctor. These clinics are regulated in India, including under the Assisted Reproductive Technology (Regulation) Act, 2021, and a couple can ask any clinic about its registration and procedures. Androcare does not provide IVF services.
 
 Sex selection of a baby is prohibited under Indian law, and no clinic may offer it.
 
@@ -18619,7 +18619,7 @@ Home / Patient guides / Fertile window for conception
 
 When a couple is trying for a baby, timing becomes the topic of every conversation. For a husband, it can feel like being handed a schedule. This article explains how the fertile window for conception works, how often to have intercourse and when timing is not the real question.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -18713,8 +18713,8 @@ SLUG: patient-guides/iui-vs-ivf-vs-icsi-semen-result
 TYPE: guide
 URL: https://androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result/
 MARKDOWN: https://androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result.md
-LAST_UPDATED: 2026-12-03
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-03
+LAST_UPDATED: 2026-12-04
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-04
 DESCRIPTION: IUI, IVF and ICSI explained in plain terms, with how a semen result points toward each treatment and why the woman's assessment matters just as much.
 ==============================================================================
 
@@ -18724,7 +18724,7 @@ Home / Patient guides / IUI vs IVF vs ICSI
 
 A semen report shapes the choice between IUI, IVF and ICSI, but it never decides it alone. The female partner's assessment, her age and the couple's preferences count as much. This article explains the three treatments in plain terms and how semen findings point toward each.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -18836,8 +18836,8 @@ SLUG: patient-guides/unexplained-infertility-male-factor
 TYPE: guide
 URL: https://androcare.in/patient-guides/unexplained-infertility-male-factor/
 MARKDOWN: https://androcare.in/patient-guides/unexplained-infertility-male-factor.md
-LAST_UPDATED: 2026-12-04
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-04
+LAST_UPDATED: 2026-12-05
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-05
 DESCRIPTION: Unexplained infertility with normal reports: what a routine semen analysis can miss, what further male checks may help and what couples can do next.
 ==============================================================================
 
@@ -18847,7 +18847,7 @@ Home / Patient guides / Unexplained infertility
 
 Few results feel as frustrating as being told that everything looks normal while no pregnancy has happened. Doctors call this unexplained infertility. It does not mean nothing is wrong. It means the standard tests did not find a cause. This article explains the male factor in unexplained infertility, what may still be examined and what couples can do.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -18938,8 +18938,8 @@ SLUG: patient-guides/fathers-age-and-fertility
 TYPE: guide
 URL: https://androcare.in/patient-guides/fathers-age-and-fertility/
 MARKDOWN: https://androcare.in/patient-guides/fathers-age-and-fertility.md
-LAST_UPDATED: 2026-12-05
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-05
+LAST_UPDATED: 2026-12-07
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-07
 DESCRIPTION: Does a man's age affect fertility? What research suggests about sperm quality, how it compares with a woman's age and when older men should get tested.
 ==============================================================================
 
@@ -18949,7 +18949,7 @@ Home / Patient guides / Father's age and fertility
 
 Many men marry later or start a family after establishing a career. They often ask whether male age and fertility are linked the way a woman's age and fertility are. The honest answer is yes, but more gradually. This article explains what research suggests, how it compares with the female partner's age and what a man can do.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -19040,8 +19040,8 @@ SLUG: patient-guides/sperm-booster-supplements-evidence
 TYPE: guide
 URL: https://androcare.in/patient-guides/sperm-booster-supplements-evidence/
 MARKDOWN: https://androcare.in/patient-guides/sperm-booster-supplements-evidence.md
-LAST_UPDATED: 2026-12-06
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-06
+LAST_UPDATED: 2026-12-08
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-08
 DESCRIPTION: Do sperm booster supplements work? What research generally shows about antioxidants and herbal products, the risks of unregulated products and safer steps.
 ==============================================================================
 
@@ -19051,7 +19051,7 @@ Home / Patient guides / Sperm booster supplements
 
 Walk into any pharmacy or scroll online, and you will find sperm booster supplements promising to raise sperm count within weeks. Men trying to conceive understandably wonder if they help. This article explains what research generally shows, where the risks lie and what has better support.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -19154,8 +19154,8 @@ SLUG: patient-guides/erectile-dysfunction-causes-tests-treatment
 TYPE: guide
 URL: https://androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment/
 MARKDOWN: https://androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment.md
-LAST_UPDATED: 2026-12-07
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-07
+LAST_UPDATED: 2026-12-10
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-10
 DESCRIPTION: Erectile dysfunction treatment explained: causes, tests, penile Doppler, tablets, shockwave and implants, and why erection problems can signal other illness.
 ==============================================================================
 
@@ -19167,7 +19167,7 @@ Erection difficulty is one of the most common reasons men see a doctor, and one 
 
 > **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -19273,7 +19273,7 @@ Treatment follows a ladder, and many men improve without going to the top. Resul
 | Prescription tablets | Many men after a heart and medicine check | Unsafe with some heart medicines, and never from unregulated sources |
 | Treating low testosterone | Men with confirmed low testosterone and fitting symptoms | Can reduce sperm production |
 | Shockwave therapy | Some men with mild blood flow problems | Evidence is still evolving |
-| Other medical options | Men who cannot take tablets or do not respond | A specialist explains suitability |
+| Other medical options, including PRP (P-shot) | Men who cannot take tablets or do not respond | Evidence for PRP is limited, and a specialist explains suitability |
 | Penile implant | Men for whom other treatments have not worked | Surgery with risks, and permanent |
 
 ### Treat the cause and change lifestyle
@@ -19294,15 +19294,15 @@ If a morning blood test confirms low testosterone and symptoms fit, hormone trea
 
 ### Shockwave therapy
 
-Low-intensity shockwave therapy is discussed for some men with mild blood flow problems. The evidence is evolving, outcomes differ and it is not suitable for everyone, so any promise of a cure should be treated with caution.
+Low-intensity shockwave therapy is discussed for some men with mild blood flow problems. The evidence is evolving, outcomes differ and it is not suitable for everyone, so any promise of a cure should be treated with caution. Androcare offers low-intensity shockwave therapy, and the doctor explains whether it suits your situation before anything is started.
 
 ### Other medical options
 
-Other options exist for men who cannot take tablets or who do not respond. A specialist explains what is available and suitable, including mechanical devices.
+Other options exist for men who cannot take tablets or who do not respond. A specialist explains what is available and suitable, including mechanical devices. Platelet-rich plasma (PRP) injections, sometimes called P-shot, are also offered for erectile dysfunction. The evidence for PRP is limited and still developing, and it is not a proven cure, so the benefits, risks and uncertainty are discussed first.
 
 ### Penile implants
 
-A penile implant, also called a penile prosthesis, is a considered option when other treatments have not worked or are unsuitable. It is a surgical procedure with risks, including infection and mechanical failure, and it is a permanent change. Dr. Reddy's clinical interests include penile prosthesis surgery. A discussion covers benefits, risks and alternatives.
+A penile implant, also called a penile prosthesis, is a considered option when other treatments have not worked or are unsuitable. It is a surgical procedure with risks, including infection and mechanical failure, and it is a permanent change. Androcare performs penile implant surgery, including the three-piece inflatable implant with a scrotal pump, and the surgeon explains which type suits you. A discussion covers benefits, risks, alternatives and what recovery involves.
 
 
 ## Is Erectile Dysfunction Permanently Curable?
@@ -19376,7 +19376,7 @@ After starting a treatment, you are usually seen again to check how it is workin
 
 ## What Happens at a First Visit to Androcare?
 
-At Androcare Andrology and Men's Health Institute in Jubilee Hills, Hyderabad, the first visit is a private conversation in a closed room with Dr. G. Rahul Reddy, a Consultant Microsurgical Andrologist, who sees patients himself and explains each option in English or Telugu. Booking is done on WhatsApp, and a reason such as "a private matter" is enough. Reminder messages mention only the date, time and place unless you ask for more. The penile Doppler is available in clinic when a test will change the plan.
+At Androcare Andrology and Men's Health Institute in Jubilee Hills, Hyderabad, the first visit is a private conversation in a closed room with Dr. G. Rahul Reddy, a Consultant Microsurgical Andrologist, who sees patients himself and explains each option in English or Telugu. Booking is done on WhatsApp, and a reason such as "a private matter" is enough. Reminder messages mention only the date, time and place unless you ask for more. The penile Doppler is available in clinic when a test will change the plan. Androcare also runs clinics for male fertility, sexual dysfunction, premature ejaculation, puberty concerns, testicular pain, prostatitis and chronic pelvic pain syndrome (CPPS), so related concerns can be raised at the same visit.
 
 
 ## What Does Treatment Cost?
@@ -19467,8 +19467,8 @@ SLUG: patient-guides/erection-tablets-pde5-inhibitors-safe-use
 TYPE: guide
 URL: https://androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use/
 MARKDOWN: https://androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use.md
-LAST_UPDATED: 2026-12-08
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-08
+LAST_UPDATED: 2026-12-11
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-11
 DESCRIPTION: ED tablets side effects and safe use: how PDE5 inhibitors work, who must avoid them, the nitrate warning and why a doctor must check your heart first.
 ==============================================================================
 
@@ -19478,7 +19478,7 @@ Home / Patient guides / Erection tablets
 
 Prescription tablets that improve blood flow to the penis are the most commonly used medical treatment for erection difficulty. They help many men, but they are not harmless for everyone. This article explains how they work in general terms, the ED tablets side effects to know about, who should avoid them and why the first step is always a doctor's check. It does not give doses, schedules or product names.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -19577,8 +19577,8 @@ SLUG: patient-guides/erectile-dysfunction-and-diabetes
 TYPE: guide
 URL: https://androcare.in/patient-guides/erectile-dysfunction-and-diabetes/
 MARKDOWN: https://androcare.in/patient-guides/erectile-dysfunction-and-diabetes.md
-LAST_UPDATED: 2026-12-09
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-09
+LAST_UPDATED: 2026-12-13
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-13
 DESCRIPTION: How diabetes affects erections: why high blood sugar damages vessels and nerves, why ED can be the first sign of diabetes and what helps protect erections.
 ==============================================================================
 
@@ -19588,7 +19588,7 @@ Home / Patient guides / Diabetes and erections
 
 Diabetes and erectile dysfunction often travel together. Many men are surprised to learn that a change in erections can come before a diabetes diagnosis. This article explains how high blood sugar affects the vessels and nerves involved in erections, and what a man can do about it.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -19693,8 +19693,8 @@ SLUG: patient-guides/erectile-dysfunction-heart-disease-warning
 TYPE: guide
 URL: https://androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning/
 MARKDOWN: https://androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning.md
-LAST_UPDATED: 2026-12-10
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-10
+LAST_UPDATED: 2026-12-14
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-14
 DESCRIPTION: Erectile dysfunction can be an early sign of heart disease. Learn why penile arteries show strain first, what checks help and when to seek urgent care.
 ==============================================================================
 
@@ -19704,7 +19704,7 @@ Home / Patient guides / ED and heart disease
 
 A man who notices erection difficulty may not think of his heart. Yet doctors know that erectile dysfunction and heart disease are linked, because both depend on healthy arteries. This article explains the connection and what sensible checks look like. It does not diagnose and it is not a reason for panic.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -19796,8 +19796,8 @@ SLUG: patient-guides/performance-anxiety-psychological-erectile-dysfunction
 TYPE: guide
 URL: https://androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction/
 MARKDOWN: https://androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction.md
-LAST_UPDATED: 2026-12-11
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-11
+LAST_UPDATED: 2026-12-16
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-16
 DESCRIPTION: Performance anxiety or a physical cause? How doctors read morning erections and other clues, why both are checked and how counselling and treatment help.
 ==============================================================================
 
@@ -19807,7 +19807,7 @@ Home / Patient guides / Performance anxiety
 
 When erections falter, many men look for a single explanation. They wonder whether the cause is physical, or whether psychological erectile dysfunction is the answer. The truth is usually a mix. This article explains how doctors tell the difference, what performance anxiety does and what helps, without blame.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
@@ -19904,8 +19904,8 @@ SLUG: patient-guides/buying-ed-medicines-online-risks
 TYPE: guide
 URL: https://androcare.in/patient-guides/buying-ed-medicines-online-risks/
 MARKDOWN: https://androcare.in/patient-guides/buying-ed-medicines-online-risks.md
-LAST_UPDATED: 2026-12-12
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-12
+LAST_UPDATED: 2026-12-17
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-17
 DESCRIPTION: Risks of buying ED pills online in India: counterfeit and hidden drugs, dangerous heart-medicine interactions, unlicensed clinics and a safer private route.
 ==============================================================================
 
@@ -19915,7 +19915,7 @@ Home / Patient guides / Buying ED pills online
 
 Embarrassment drives many men to search for how to buy ED pills online in India instead of visiting a doctor. Advertisements promise fast, private results. Unfortunately, products sold this way can be unsafe. This article explains the risks and a safer, still private, route.
 
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
