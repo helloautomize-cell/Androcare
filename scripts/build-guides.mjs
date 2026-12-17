@@ -1,6 +1,6 @@
 // scripts/build-guides.mjs
 // Builds the /patient-guides/ section from the approved long-form content document.
-// Usage: node scripts/build-guides.mjs <path-to-source-md>
+// Usage: node scripts/build-guides.mjs <batch-1-md-path> [batch-2-md-path ...]
 // Emits content/pages/patient-guides/*. html/css/js/jsonld, the section index
 // content/pages/patient-guides.*, public/patient-guides/*.md and appends rows to
 // docs/seo-meta.csv. Routes, nav and sitemap are edited by hand.
@@ -9,9 +9,9 @@ import fs from "node:fs";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const SRC = process.argv[2];
-if (!SRC || !fs.existsSync(SRC)) {
-  console.error("usage: node scripts/build-guides.mjs <source-md-path>");
+const SOURCES = process.argv.slice(2);
+if (!SOURCES.length || SOURCES.some((src) => !fs.existsSync(src))) {
+  console.error("usage: node scripts/build-guides.mjs <batch-1-md-path> [batch-2-md-path ...]");
   process.exit(1);
 }
 
@@ -60,13 +60,38 @@ const ARTICLES = {
   A12: { cluster: "Erectile dysfunction", icon: "shield", crumb: "Buying ED pills online" },
 };
 
+const BATCH_ONE_ARTICLES = {
+  A01: { cluster: "Male infertility", icon: "flask", crumb: "Male infertility", pillar: true },
+  A02: { cluster: "Male infertility", icon: "dna", crumb: "Sperm DNA fragmentation" },
+  A03: { cluster: "Male infertility", icon: "sun", crumb: "Heat and sperm" },
+  A04: { cluster: "Male infertility", icon: "shield", crumb: "Smoking, alcohol and vaping" },
+  A05: { cluster: "Male infertility", icon: "act", crumb: "Illness and sperm count" },
+  A06: { cluster: "Male infertility", icon: "drop", crumb: "Weight, diabetes and sperm" },
+  A07: { cluster: "Azoospermia", icon: "sperm-retrieval", crumb: "Azoospermia", pillar: true },
+  A08: { cluster: "Azoospermia", icon: "route", crumb: "Obstructive azoospermia" },
+  A09: { cluster: "Azoospermia", icon: "lab-analysis", crumb: "Non-obstructive azoospermia" },
+  A10: { cluster: "Azoospermia", icon: "dna", crumb: "Genetic tests in infertility" },
+  A11: { cluster: "Azoospermia", icon: "semen-dna", crumb: "Cryptozoospermia" },
+  A12: { cluster: "Azoospermia", icon: "cal", crumb: "Sperm retrieval preparation" },
+};
+
+function articleMeta(batch, id) {
+  if (batch === "1") return BATCH_ONE_ARTICLES[id];
+  if (batch === "2") return ARTICLES[id];
+  return undefined;
+}
+
 // Service guide each cluster points to for the last related card.
 const CLUSTER_HUB = {
+  "Male infertility": ["/male-infertility/", "Male infertility care", "flask"],
+  "Azoospermia": ["/azoospermia-sperm-retrieval/", "Azoospermia and sperm retrieval", "sperm-retrieval"],
   "Trying to conceive": ["/couple-fertility-evaluation/", "Couple fertility evaluation", "couple-eval"],
   "Erectile dysfunction": ["/erectile-dysfunction-penile-doppler/", "Erectile dysfunction", "doppler-scan"],
 };
 
 const CLUSTER_HEADS = {
+  "Male infertility": ["Male infertility", "Causes, tests and treatment options."],
+  "Azoospermia": ["Azoospermia", "Zero sperm count, explained step by step."],
   "Trying to conceive": ["Trying to conceive", "From timing to ICSI, step by step."],
   "Erectile dysfunction": ["Erectile dysfunction", "Causes, checks and every treatment."],
 };
@@ -77,8 +102,8 @@ const KEYPOINT_ICONS = [
   [/test|report|scan|doppler|blood/i, "lab-analysis"],
   [/doctor|andrologist|clinic|visit|see/i, "steth"],
   [/surgery|operation|repair|implant|injection/i, "micro"],
-  [/baby|father|pregnan|conceiv|iui|ivf|icsi|partner|couple/i, "baby"],
-  [/heart|ed|erect/i, "heart"],
+  [/baby|father|pregnan|conceiv|fertile|infertil|iui|ivf|icsi|partner|couple/i, "baby"],
+  [/heart|\bed\b|erect/i, "heart"],
   [/tablet|pill|medicin|supplement/i, "pill"],
   [/pain|swell|lump|urgent|emergency|risk|fake|online/i, "shield"],
 ];
@@ -112,13 +137,12 @@ function monthName(iso) {
   return `${d} ${m[mo - 1]} ${y}`;
 }
 
-// Article-id links (#A01-#A12) resolve to guide URLs once slugs are known.
-const SLUGS = {};
-function clean(text) {
+// Article-id links (#A01-#A12) resolve within their own approval batch once slugs are known.
+function clean(text, slugs) {
   let out = text
     .replace(/\u2014/g, ", ")
     .replace(/\u2013/g, "-")
-    .replace(/\(#A(\d{2})\)/g, (_m, n) => `(/${SECTION}/${SLUGS[`A${n}`] ?? ""}/)`);
+    .replace(/\(#A(\d{2})\)/g, (_m, n) => `(/${SECTION}/${slugs[`A${n}`] ?? ""}/)`);
   return out;
 }
 
@@ -212,31 +236,57 @@ const ic = (n) => `<svg class="ic"><use href="#i-${n}"/></svg>`;
 
 const warnings = [];
 
-// ---------- parse the approval document ----------
-const raw = fs.readFileSync(SRC, "utf8").replace(/\r\n/g, "\n");
-const chunks = [];
-const chunkRe = /^## Article (\d{2}) \|[^\n]*$/gm;
-const heads = [];
-let m;
-while ((m = chunkRe.exec(raw))) heads.push({ n: +m[1], at: m.index });
-for (let i = 0; i < heads.length; i++) {
-  const end = i + 1 < heads.length ? heads[i + 1].at : raw.length;
-  chunks.push({ n: heads[i].n, text: raw.slice(heads[i].at, end) });
-}
-if (chunks.length !== 12) warnings.push(`expected 12 articles, found ${chunks.length}`);
+// ---------- parse the approval documents ----------
+function parseSource(src, sourceIndex) {
+  const raw = fs.readFileSync(src, "utf8").replace(/\r\n/g, "\n");
+  const batch = raw.match(/\bBatch\s*(\d+)\b/i)?.[1] ?? String(sourceIndex + 1);
+  const chunks = [];
+  const chunkRe = /^## Article (\d{2}) \|[^\n]*$/gm;
+  const heads = [];
+  let m;
+  while ((m = chunkRe.exec(raw))) heads.push({ n: +m[1], at: m.index });
+  for (let i = 0; i < heads.length; i++) {
+    const end = i + 1 < heads.length ? heads[i + 1].at : raw.length;
+    chunks.push({ n: heads[i].n, text: raw.slice(heads[i].at, end) });
+  }
+  if (chunks.length !== 12) warnings.push(`${src}: expected 12 articles, found ${chunks.length}`);
 
-// First pass: collect slugs so #AXX links can resolve.
-const seo = {};
-for (const ch of chunks) {
-  const id = `A${String(ch.n).padStart(2, "0")}`;
-  const field = (name) => ch.text.match(new RegExp(`\\| ${name}[^|]*\\| (.*?) \\|\\s*$`, "m"))?.[1]?.trim() ?? "";
-  seo[id] = {
-    titleTag: field("Title tag"),
-    metaDesc: field("Meta description"),
-    slug: (field("URL slug").match(/\/([a-z0-9-]+)\//) ?? [])[1] ?? "",
-  };
-  SLUGS[id] = seo[id].slug;
-  if (!seo[id].slug) warnings.push(`${id}: no URL slug found`);
+  // First pass: collect slugs so #AXX links can resolve within this batch.
+  const seo = {};
+  const localSlugs = {};
+  for (const ch of chunks) {
+    const id = `A${String(ch.n).padStart(2, "0")}`;
+    const field = (name) => {
+      const line = ch.text.match(new RegExp(`^\\| ${name}[^\\n]*$`, "m"))?.[0];
+      if (!line) return "";
+      return line.trim().replace(/^\||\|$/g, "").split("|").map((cell) => cell.trim()).slice(1).join(" | ");
+    };
+    seo[id] = {
+      titleTag: field("Title tag"),
+      metaDesc: field("Meta description"),
+      slug: (field("URL slug").match(/\/([a-z0-9-]+)\//) ?? [])[1] ?? "",
+    };
+    localSlugs[id] = seo[id].slug;
+    ch.id = id;
+    ch.localSlugs = localSlugs;
+    if (!seo[id].slug) warnings.push(`batch ${batch} ${id}: no URL slug found`);
+  }
+  return { src, batch, chunks, seo };
+}
+
+const documents = SOURCES.map(parseSource);
+const articleCount = documents.reduce((sum, doc) => sum + doc.chunks.length, 0);
+const presentationBySlug = {};
+for (const doc of documents) {
+  for (const ch of doc.chunks) {
+    const slug = doc.seo[ch.id]?.slug;
+    const meta = articleMeta(doc.batch, ch.id);
+    if (!meta) warnings.push(`batch ${doc.batch} ${ch.id}: no presentation metadata configured`);
+    if (slug) {
+      if (presentationBySlug[slug]) warnings.push(`${slug}: duplicate guide slug across batches`);
+      presentationBySlug[slug] = meta;
+    }
+  }
 }
 
 const cssShared = fs.readFileSync(path.join(ROOT, "content/pages/faq.css"), "utf8");
@@ -246,10 +296,12 @@ const metaRows = [];
 const indexCards = [];
 const guideSlugs = [];
 
-for (const ch of chunks) {
-  const id = `A${String(ch.n).padStart(2, "0")}`;
-  const meta = ARTICLES[id];
-  const { slug, titleTag, metaDesc } = seo[id];
+for (const doc of documents) {
+for (const ch of doc.chunks) {
+  const id = ch.id;
+  const meta = articleMeta(doc.batch, id);
+  if (!meta) throw new Error(`No presentation metadata configured for batch ${doc.batch} ${id}`);
+  const { slug, titleTag, metaDesc } = doc.seo[id];
   const date = PUBLISH_DATES[id];
   const dateStr = monthName(date);
   guideSlugs.push(slug);
@@ -266,7 +318,7 @@ for (const ch of chunks) {
   if (aboutAt !== -1) bodyMd = bodyMd.slice(0, aboutAt);
   if (/\[ \]/.test(bodyMd)) warnings.push(`${slug}: unchecked verification item leaked into body`);
 
-  const cleaned = clean(bodyMd.trim());
+  const cleaned = clean(bodyMd.trim(), ch.localSlugs);
   const { intro, secs } = splitSections(cleaned);
 
   // Intro: h1, optional emergency box, reviewer line (dropped; the review card covers it).
@@ -336,8 +388,7 @@ for (const ch of chunks) {
   // ---- related cards ----
   const relatedCards = related
     .map((r, i) => {
-      const rid = Object.keys(SLUGS).find((k) => SLUGS[k] === r.slug);
-      const ricon = (rid && ARTICLES[rid]?.icon) || "file";
+      const ricon = presentationBySlug[r.slug]?.icon || "file";
       return `<a class="fh-rc sp-up${i % 4 === 1 ? " d1" : i % 4 === 2 ? " d2" : i % 4 === 3 ? " d3" : ""}" href="/${SECTION}/${r.slug}/">${ic(ricon)}<b>${esc(r.label)}</b><span>Patient guide</span><em>Read the guide ${ic("arrow")}</em></a>`;
     })
     .join("");
@@ -441,6 +492,7 @@ ${cleaned}
   metaRows.push({ slug: `${SECTION}/${slug}`, url: pageUrl, title: titleTag, desc: metaDesc, faq: faqs.length });
   indexCards.push({ slug, n: ch.n, h1, icon: meta.icon, cluster: meta.cluster, date, dateStr, pillar: !!meta.pillar });
 }
+}
 
 // ---------- section index page ----------
 {
@@ -461,7 +513,7 @@ ${cleaned}
     })
     .join("\n");
 
-  const indexHtml = `<main id="top" class="sp"><section class="sp-hero sx-hero"><div class="wrap sp-hero-in"><div class="sp-hero-copy"><nav class="fh-crumb sp-up" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>${SECTION_LABEL}</b></nav><span class="sp-kick sp-up">${ic("file")}Patient guides</span><h1 class="sp-h1"><span class="sp-rv"><span>Fertility and erection problems,</span></span><span class="sp-ac sp-rv"><span>explained step by step.</span></span></h1><p class="sp-dek sp-up">12 in-depth patient guides on trying to conceive and on erectile dysfunction, written in plain language and medically reviewed by Dr. G. Rahul Reddy. Published through December 2026.<br><span class="sx-upd">${ic("clock")}Updated ${monthName(INDEX_DATE)}</span></p><div class="sp-acts sp-up"><a class="btn btn-c" href="#c-${slugify(Object.keys(clusters)[0] ?? "")}">Browse the guides <span class="o">${ic("arrow")}</span></a></div></div><div class="sx-vis sp-up">${art("file")}</div></div></section>
+  const indexHtml = `<main id="top" class="sp"><section class="sp-hero sx-hero"><div class="wrap sp-hero-in"><div class="sp-hero-copy"><nav class="fh-crumb sp-up" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>${SECTION_LABEL}</b></nav><span class="sp-kick sp-up">${ic("file")}Patient guides</span><h1 class="sp-h1"><span class="sp-rv"><span>Men's fertility and sexual health,</span></span><span class="sp-ac sp-rv"><span>explained step by step.</span></span></h1><p class="sp-dek sp-up">${articleCount} in-depth patient guides on male infertility, azoospermia, trying to conceive and erectile dysfunction, written in plain language and medically reviewed by Dr. G. Rahul Reddy. Published through December 2026.<br><span class="sx-upd">${ic("clock")}Updated ${monthName(INDEX_DATE)}</span></p><div class="sp-acts sp-up"><a class="btn btn-c" href="#c-${slugify(Object.keys(clusters)[0] ?? "")}">Browse the guides <span class="o">${ic("arrow")}</span></a></div></div><div class="sx-vis sp-up">${art("file")}</div></div></section>
 ${sections}
 <section class="pad dark fh-cta" id="book"><div class="wrap"><span class="eb"><span class="b"></span>Ready when you are</span><h2 class="fh-h2">Prefer to talk it through? <span class="fh-ac">Book a visit.</span></h2><p class="lede">A consultation with Dr. G. Rahul Reddy is private and unhurried. Your name and a preferred day are enough to book on WhatsApp.</p><div class="fh-acts" style="justify-content:center"><a class="btn btn-c mag" href="${WA_BOOKING}" target="_blank" rel="noopener">Book on WhatsApp <span class="o">${ic("wa")}</span></a><a class="btn btn-g" href="tel:${PHONE_E164}">${ic("phone").replace('class="ic"', 'class="ic" style="font-size:19px"')}${PHONE_DISPLAY}</a></div><p class="fh-emerg">Medical emergency? Call 108 or 112, or go to the nearest emergency department.</p></div></section>
 </main>`;
@@ -479,7 +531,7 @@ ${sections}
       },
       {
         "@type": "CollectionPage", "@id": `${indexUrl}#webpage`, url: indexUrl,
-        name: "Patient Guides by Dr. G. Rahul Reddy", description: "In-depth, plain-language patient guides on trying to conceive and erectile dysfunction, reviewed by Dr. G. Rahul Reddy.",
+        name: "Patient Guides by Dr. G. Rahul Reddy", description: "In-depth, plain-language patient guides on male infertility, azoospermia, trying to conceive and erectile dysfunction, reviewed by Dr. G. Rahul Reddy.",
         inLanguage: "en-IN", isPartOf: { "@id": `${BASE}/#website` }, publisher: { "@id": `${BASE}/#organization` },
         datePublished: "2026-12-01", dateModified: INDEX_DATE, lastReviewed: INDEX_DATE,
         about: [{ "@id": `${BASE}/#clinic` }], reviewedBy: { "@id": `${BASE}/#dr-g-rahul-reddy` },
@@ -530,9 +582,9 @@ medical_review_date: ${INDEX_DATE}
 
 Home / ${SECTION_LABEL}
 
-# Fertility and erection problems, explained step by step.
+# Men's fertility and sexual health, explained step by step.
 
-12 in-depth patient guides on trying to conceive and on erectile dysfunction, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
+${articleCount} in-depth patient guides on male infertility, azoospermia, trying to conceive and erectile dysfunction, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
 
 ${indexCards.map((c) => `- [${c.h1}](/${SECTION}/${c.slug}/)`).join("\n")}
 `;
@@ -541,7 +593,7 @@ ${indexCards.map((c) => `- [${c.h1}](/${SECTION}/${c.slug}/)`).join("\n")}
   metaRows.unshift({
     slug: SECTION, url: indexUrl,
     title: "Patient Guides by Dr. G. Rahul Reddy | Androcare",
-    desc: "In-depth, plain-language patient guides on trying to conceive and erectile dysfunction, reviewed by Dr. G. Rahul Reddy at Androcare, Jubilee Hills, Hyderabad.",
+    desc: "Plain-language patient guides on male infertility, azoospermia, conception and erectile dysfunction, reviewed by Dr. G. Rahul Reddy in Hyderabad.",
     faq: 0, type: "standard",
   });
 }
@@ -563,5 +615,5 @@ ${indexCards.map((c) => `- [${c.h1}](/${SECTION}/${c.slug}/)`).join("\n")}
   fs.writeFileSync(csvPath, merged.join("\n") + "\n", "utf8");
 }
 
-console.log(`wrote ${chunks.length} guide pages + index`);
+console.log(`wrote ${articleCount} guide pages + index`);
 for (const w of warnings) console.log("WARN:", w);

@@ -56,6 +56,18 @@ const ANSWER_SLUGS = [
 ];
 
 const GUIDE_SLUGS = [
+  "male-infertility-causes-tests-treatment",
+  "sperm-dna-fragmentation-test",
+  "heat-and-sperm-count",
+  "smoking-alcohol-vaping-sperm-quality",
+  "fever-dengue-sperm-count",
+  "obesity-diabetes-sperm-quality",
+  "azoospermia-causes-tests-sperm-retrieval",
+  "obstructive-azoospermia-causes",
+  "non-obstructive-azoospermia-fsh-testis-size",
+  "klinefelter-y-chromosome-microdeletion-tests",
+  "cryptozoospermia-few-sperm",
+  "micro-tese-preparation-recovery",
   "trying-to-conceive-couple-fertility-roadmap",
   "fertile-window-timing-husbands",
   "iui-vs-ivf-vs-icsi-semen-result",

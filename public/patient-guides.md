@@ -9,10 +9,22 @@ medical_review_date: 2026-12-17
 
 Home / Patient guides
 
-# Fertility and erection problems, explained step by step.
+# Men's fertility and sexual health, explained step by step.
 
-12 in-depth patient guides on trying to conceive and on erectile dysfunction, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
+24 in-depth patient guides on male infertility, azoospermia, trying to conceive and erectile dysfunction, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
 
+- [Male Infertility: Causes, Tests and Treatment Options](/patient-guides/male-infertility-causes-tests-treatment/)
+- [Sperm DNA Fragmentation Test: What It Shows and When It Matters](/patient-guides/sperm-dna-fragmentation-test/)
+- [Heat and Sperm: Laptops, Hot Baths, Tight Underwear and Long Sitting Hours](/patient-guides/heat-and-sperm-count/)
+- [Smoking, Alcohol and Vaping: How Each Affects Sperm](/patient-guides/smoking-alcohol-vaping-sperm-quality/)
+- [Fever, Dengue or a Viral Illness: Can It Lower Sperm Count and How Long Does It Last?](/patient-guides/fever-dengue-sperm-count/)
+- [Obesity, Diabetes and Sperm Quality: How Weight and Blood Sugar Affect Fertility](/patient-guides/obesity-diabetes-sperm-quality/)
+- [Azoospermia: Obstructive vs Non-Obstructive, Tests and Ways to Find Sperm](/patient-guides/azoospermia-causes-tests-sperm-retrieval/)
+- [Obstructive Azoospermia: Blocked Tubes, Infection, Past Surgery and Absent Vas Deferens](/patient-guides/obstructive-azoospermia-causes/)
+- [Non-Obstructive Azoospermia: What FSH, Testis Size and Biopsy Findings Tell You](/patient-guides/non-obstructive-azoospermia-fsh-testis-size/)
+- [Klinefelter Syndrome and Y-Chromosome Microdeletions: Genetic Tests in Male Infertility](/patient-guides/klinefelter-y-chromosome-microdeletion-tests/)
+- [Cryptozoospermia: When Only a Few Sperm Are Found](/patient-guides/cryptozoospermia-few-sperm/)
+- [Preparing for Sperm Retrieval Day: Fasting, Medicines, Partner's IVF Timing and Recovery](/patient-guides/micro-tese-preparation-recovery/)
 - [Trying to Conceive: A Couple's Fertility Roadmap From Timed Intercourse to ICSI](/patient-guides/trying-to-conceive-couple-fertility-roadmap/)
 - [Fertile Window for Conception: What Husbands Should Know About Timing](/patient-guides/fertile-window-timing-husbands/)
 - [IUI vs IVF vs ICSI: Which Treatment Matches Which Semen Result](/patient-guides/iui-vs-ivf-vs-icsi-semen-result/)
