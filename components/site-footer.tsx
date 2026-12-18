@@ -5,14 +5,14 @@ const careLinks = [
   { href: "/microsurgery/", label: "Varicocele" },
   { href: "/sexual-health/", label: "Sexual health" },
   { href: "/day-care-surgery/", label: "Circumcision" },
-  { href: "/#svc-men", label: "Men's health" },
+  { href: "/mens-health/", label: "Men's health" },
 ] as const;
 
 const patientLinks = [
   { href: "/#doctor", label: "Dr. G. Rahul Reddy" },
   { href: "/dr-rahul-reddy/#recognition", label: "Recognition" },
   { href: "/clinic-and-visit/", label: "Your visit" },
-  { href: "/#book", label: "Book on WhatsApp" },
+  { href: "https://wa.me/918332850090?text=Hello%20Androcare%2C%20I%20would%20like%20to%20book%20a%20consultation.", label: "Book on WhatsApp" },
 ] as const;
 
 const policyLinks = [
