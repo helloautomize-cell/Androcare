@@ -5,6 +5,8 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { MobileBar } from "@/components/mobile-bar";
 import { DesktopQuickActions } from "@/components/desktop-quick-actions";
+import { CookieNotice } from "@/components/cookie-notice";
+import { GaLoader } from "@/components/ga-loader";
 import { site } from "@/lib/site";
 import "./globals.css";
 import "./shell.css";
@@ -93,6 +95,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteFooter />
         <MobileBar />
         <DesktopQuickActions />
+        <CookieNotice />
+        <GaLoader />
         <div className="cursor" id="cursor" aria-hidden="true" />
       </body>
     </html>

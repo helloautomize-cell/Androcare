@@ -132,10 +132,11 @@ var cur=read();
 pref.checked=cur.preferences!==false;
 ana.checked=cur.analytics===true;
 function say(t){if(msg){msg.textContent=t;setTimeout(function(){msg.textContent=''},3000)}}
-function save(p,a){write({preferences:p,analytics:a,ts:Date.now()});say('Saved on this device.')}
+function dropGa(){try{document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(n.indexOf('_ga')===0){var h=location.hostname.split('.');for(var i=0;i<h.length;i++){var d=h.slice(i).join('.');document.cookie=n+'=;Max-Age=0;path=/;domain=.'+d;}document.cookie=n+'=;Max-Age=0;path=/';}})}catch(e){}}
+function save(p,a){var was=read().analytics===true;write({preferences:p,analytics:a,ts:Date.now()});try{window.dispatchEvent(new Event('ac-consent-change'))}catch(e){}if(!a){dropGa();if(was){say('Saved. Analytics is off from your next page.');return}}say('Saved on this device.')}
 var b;
 if(b=document.getElementById('acSave'))b.addEventListener('click',function(){save(pref.checked,ana.checked)});
 if(b=document.getElementById('acAccept'))b.addEventListener('click',function(){pref.checked=true;ana.checked=true;save(true,true)});
 if(b=document.getElementById('acReject'))b.addEventListener('click',function(){pref.checked=false;ana.checked=false;save(false,false)});
-if(b=document.getElementById('acClear'))b.addEventListener('click',function(){try{var s=ls();if(s){var ks=[];for(var i=0;i<s.length;i++){var k=s.key(i);if(k&&(k.indexOf('ac-')===0||k.indexOf('androcare')===0))ks.push(k)}ks.forEach(function(k){s.removeItem(k)})}}catch(e){}pref.checked=true;ana.checked=false;say('Cleared. Reloading.');setTimeout(function(){location.reload()},800)});
+if(b=document.getElementById('acClear'))b.addEventListener('click',function(){try{var s=ls();if(s){var ks=[];for(var i=0;i<s.length;i++){var k=s.key(i);if(k&&(k.indexOf('ac-')===0||k.indexOf('androcare')===0))ks.push(k)}ks.forEach(function(k){s.removeItem(k)})}}catch(e){}dropGa();pref.checked=true;ana.checked=false;say('Cleared. Reloading.');setTimeout(function(){location.reload()},800)});
 })();

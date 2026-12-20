@@ -11,7 +11,7 @@ Home / Privacy policy Privacy
 
 # Your privacy, in plain words.
 
-How Androcare collects, uses, shares and protects your personal and health information, in line with the Digital Personal Data Protection Act, 2023. Last updated 1 December 2026
+How Androcare collects, uses, shares and protects your personal and health information, in line with the Digital Personal Data Protection Act, 2023. Last updated 20 December 2026
 
 Read the full privacy policy
 
@@ -123,7 +123,7 @@ The website collects very little.
 
 This website does not ask you to create an account. Booking buttons open WhatsApp or your phone; nothing you choose on the booking helper is stored by us. Your browser may keep small preferences on your own device, such as ticks on the "what to bring" list, and you can clear them at any time.
 
-If we add analytics to understand which pages are useful, we will use privacy-friendly settings, show a cookie notice, and update this policy first.
+We use Google Analytics 4 to understand which pages are useful and where the site is hard to use. It only runs if you choose Allow analytics on the cookie notice, or switch Analytics on in Cookie settings. It counts visits in summary form, with advertising features switched off, and it never receives your name, phone number, symptoms or results. Google Analytics is provided by Google LLC, which may process this data outside India. It sets cookies named _ga and _ga_RNX6BHX231 that last up to 2 years, and you can switch it off at any time in Cookie settings.
 
 ## 09Who we share it with
 

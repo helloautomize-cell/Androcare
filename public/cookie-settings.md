@@ -41,6 +41,8 @@ Show as a table:
 | `ac-consent` | Local storage | Essential | Remembers your choices on this page | Until you clear it |
 | `ac-textsize` | Local storage | Preferences | Remembers if you chose larger text | Until you clear it |
 | `ac-visit-checklist` | Local storage | Preferences | Remembers ticks on the "what to bring" list | Until you clear it |
+| `_ga` | Cookie | Analytics (Google) | Tells one visit from another, with no name or contact details | Up to 2 years |
+| `_ga_RNX6BHX231` | Cookie | Analytics (Google) | Keeps the pages of one visit together | Up to 2 years |
 
 ## Things we do not store
 **In plain words:** Your health information stays out of your browser.
@@ -52,7 +54,7 @@ Show as a table:
 ## Optional analytics
 **In plain words:** Only if you agree, and only in summary form.
 
-If we add analytics, it will be used to understand which pages help patients and where the site is hard to use. We will set it up to collect the least data possible: no advertising features, IP addresses shortened where the tool allows, and no linking with any other data about you. It will only run after you switch Analytics on. The provider will be named in the table above before it is turned on.
+We use Google Analytics 4 to understand which pages help patients and where the site is hard to use. We have set it up to collect the least data possible: no advertising features and no linking with any other data about you. It only runs after you choose Allow analytics on the cookie notice or switch Analytics on here, and it stops on your next page if you switch it off. Google Analytics is provided by Google LLC, which may process this data outside India. Its cookies are listed in the table above.
 
 ## Third-party content
 **In plain words:** Some features come from other companies.
