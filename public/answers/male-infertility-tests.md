@@ -1,6 +1,6 @@
 ---
 title: Male Infertility Tests: What a Man Should Get Checked
-url: https://androcare.in/answers/male-infertility-tests/
+url: https://www.androcare.in/answers/male-infertility-tests/
 last_updated: 2026-11-07
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

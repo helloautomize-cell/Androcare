@@ -44,9 +44,9 @@ export const robotsTxt = [
   "Disallow: /api/",
   "",
   ...crawlerRules,
-  "Sitemap: https://androcare.in/sitemap.xml",
-  "# LLM guide: https://androcare.in/llms.txt",
-  "# Full content: https://androcare.in/llms-full.txt",
+  "Sitemap: https://www.androcare.in/sitemap.xml",
+  "# LLM guide: https://www.androcare.in/llms.txt",
+  "# Full content: https://www.androcare.in/llms-full.txt",
   "",
 ].join("\n");
 

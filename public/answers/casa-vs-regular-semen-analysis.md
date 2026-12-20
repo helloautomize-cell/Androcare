@@ -1,6 +1,6 @@
 ---
 title: CASA vs Regular Semen Analysis: Which Is More Accurate?
-url: https://androcare.in/answers/casa-vs-regular-semen-analysis/
+url: https://www.androcare.in/answers/casa-vs-regular-semen-analysis/
 last_updated: 2026-11-09
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

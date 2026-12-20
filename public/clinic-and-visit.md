@@ -1,6 +1,6 @@
 ---
 title: The Clinic and Your First Visit | Androcare
-url: https://androcare.in/clinic-and-visit/
+url: https://www.androcare.in/clinic-and-visit/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

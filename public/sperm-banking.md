@@ -1,6 +1,6 @@
 ---
 title: Sperm Banking and Sperm Freezing | Androcare
-url: https://androcare.in/sperm-banking/
+url: https://www.androcare.in/sperm-banking/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

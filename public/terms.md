@@ -1,6 +1,6 @@
 ---
 title: Terms of Use and Medical Disclaimer | Androcare
-url: https://androcare.in/terms/
+url: https://www.androcare.in/terms/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

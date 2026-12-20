@@ -1,6 +1,6 @@
 ---
 title: Trying to Conceive: A Couple's Fertility Roadmap | Androcare
-url: https://androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap/
+url: https://www.androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

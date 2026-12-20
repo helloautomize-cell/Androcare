@@ -1,6 +1,6 @@
 ---
 title: Does Varicocele Always Need Surgery? Treatment Options
-url: https://androcare.in/answers/varicocele-surgery-or-not/
+url: https://www.androcare.in/answers/varicocele-surgery-or-not/
 last_updated: 2026-11-12
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

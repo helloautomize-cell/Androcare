@@ -1,6 +1,6 @@
 ---
 title: Unexplained Infertility: Male Factor Checks Explained
-url: https://androcare.in/patient-guides/unexplained-infertility-male-factor/
+url: https://www.androcare.in/patient-guides/unexplained-infertility-male-factor/
 last_updated: 2026-12-05
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

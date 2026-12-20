@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy | Androcare
-url: https://androcare.in/privacy-policy/
+url: https://www.androcare.in/privacy-policy/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

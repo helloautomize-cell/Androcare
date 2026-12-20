@@ -1,6 +1,6 @@
 ---
 title: PRP and P-Shot for ED, Hyderabad | Androcare
-url: https://androcare.in/prp-p-shot/
+url: https://www.androcare.in/prp-p-shot/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

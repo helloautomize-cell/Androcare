@@ -1,6 +1,6 @@
 ---
 title: Azoospermia and Sperm Retrieval in Hyderabad | Androcare
-url: https://androcare.in/azoospermia-sperm-retrieval/
+url: https://www.androcare.in/azoospermia-sperm-retrieval/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

@@ -1,6 +1,6 @@
 ---
 title: Penile Implant Surgery, Hyderabad | Androcare
-url: https://androcare.in/penile-implants/
+url: https://www.androcare.in/penile-implants/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

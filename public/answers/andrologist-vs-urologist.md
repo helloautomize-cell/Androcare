@@ -1,6 +1,6 @@
 ---
 title: Andrologist vs Urologist: Which Doctor Should I See?
-url: https://androcare.in/answers/andrologist-vs-urologist/
+url: https://www.androcare.in/answers/andrologist-vs-urologist/
 last_updated: 2026-11-11
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

@@ -1,6 +1,6 @@
 ---
 title: Waking 4 to 5 Times at Night to Urinate: Enlarged Prostate?
-url: https://androcare.in/answers/night-urination-enlarged-prostate/
+url: https://www.androcare.in/answers/night-urination-enlarged-prostate/
 last_updated: 2026-11-29
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

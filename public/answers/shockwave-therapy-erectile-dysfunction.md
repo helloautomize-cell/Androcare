@@ -1,6 +1,6 @@
 ---
 title: Shockwave Therapy for Erectile Dysfunction: Does It Work?
-url: https://androcare.in/answers/shockwave-therapy-erectile-dysfunction/
+url: https://www.androcare.in/answers/shockwave-therapy-erectile-dysfunction/
 last_updated: 2026-11-19
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

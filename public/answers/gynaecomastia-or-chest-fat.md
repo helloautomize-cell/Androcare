@@ -1,6 +1,6 @@
 ---
 title: Is My Enlarged Chest Fat or Gynaecomastia? How to Tell
-url: https://androcare.in/answers/gynaecomastia-or-chest-fat/
+url: https://www.androcare.in/answers/gynaecomastia-or-chest-fat/
 last_updated: 2026-11-26
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

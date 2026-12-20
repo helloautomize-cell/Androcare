@@ -1,6 +1,6 @@
 ---
 title: Pelvic Floor Therapy and Tesla Chair | Androcare
-url: https://androcare.in/pelvic-floor-therapy/
+url: https://www.androcare.in/pelvic-floor-therapy/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

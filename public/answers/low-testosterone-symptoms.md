@@ -1,6 +1,6 @@
 ---
 title: Tired With Low Interest in Sex: Is It Low Testosterone?
-url: https://androcare.in/answers/low-testosterone-symptoms/
+url: https://www.androcare.in/answers/low-testosterone-symptoms/
 last_updated: 2026-11-23
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

@@ -1,6 +1,6 @@
 ---
 title: Premature and Delayed Ejaculation | Androcare
-url: https://androcare.in/premature-delayed-ejaculation/
+url: https://www.androcare.in/premature-delayed-ejaculation/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

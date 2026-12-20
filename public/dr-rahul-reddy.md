@@ -1,6 +1,6 @@
 ---
 title: Dr. G. Rahul Reddy, Andrologist in Hyderabad | Androcare
-url: https://androcare.in/dr-rahul-reddy/
+url: https://www.androcare.in/dr-rahul-reddy/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

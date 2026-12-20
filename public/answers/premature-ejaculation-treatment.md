@@ -1,6 +1,6 @@
 ---
 title: Premature Ejaculation in 1 to 2 Minutes: Is There Treatment?
-url: https://androcare.in/answers/premature-ejaculation-treatment/
+url: https://www.androcare.in/answers/premature-ejaculation-treatment/
 last_updated: 2026-11-22
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

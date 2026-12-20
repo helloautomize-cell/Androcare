@@ -1,6 +1,6 @@
 ---
 title: Penile Doppler Test: What It Is and Why It Is Done
-url: https://androcare.in/answers/penile-doppler-test/
+url: https://www.androcare.in/answers/penile-doppler-test/
 last_updated: 2026-11-21
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

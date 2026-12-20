@@ -14,7 +14,7 @@ if (!SRC || !fs.existsSync(SRC)) {
   process.exit(1);
 }
 
-const BASE = "https://androcare.in";
+const BASE = "https://www.androcare.in";
 const PHONE_E164 = "+918332850090";
 const PHONE_DISPLAY = "+91 83328 50090";
 const QUALIFICATIONS = "MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health";

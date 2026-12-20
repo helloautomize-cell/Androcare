@@ -1,6 +1,6 @@
 ---
 title: IUI vs IVF vs ICSI: Which Fits the Semen Result?
-url: https://androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result/
+url: https://www.androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result/
 last_updated: 2026-12-04
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

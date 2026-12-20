@@ -1,6 +1,6 @@
 ---
 title: ED Tablets Side Effects, Safe Use and Who Must Avoid
-url: https://androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use/
+url: https://www.androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use/
 last_updated: 2026-12-11
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

@@ -1,6 +1,6 @@
 ---
 title: Testicular Pain Clinic, Hyderabad | Androcare
-url: https://androcare.in/testicular-pain-clinic/
+url: https://www.androcare.in/testicular-pain-clinic/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

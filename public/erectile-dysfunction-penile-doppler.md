@@ -1,6 +1,6 @@
 ---
 title: Erectile Dysfunction and Penile Doppler | Androcare
-url: https://androcare.in/erectile-dysfunction-penile-doppler/
+url: https://www.androcare.in/erectile-dysfunction-penile-doppler/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

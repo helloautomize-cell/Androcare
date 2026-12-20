@@ -1,6 +1,6 @@
 ---
 title: Obstructive Azoospermia: Causes and Treatment
-url: https://androcare.in/patient-guides/obstructive-azoospermia-causes/
+url: https://www.androcare.in/patient-guides/obstructive-azoospermia-causes/
 last_updated: 2026-12-11
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

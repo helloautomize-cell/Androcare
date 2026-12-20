@@ -1,6 +1,6 @@
 # Androcare, Dr. G. Rahul Reddy: complete machine-readable content
 
-This file contains the full markdown text of all 93 public pages on https://androcare.in. It is the bulk-ingestion companion to https://androcare.in/llms.txt. The canonical HTML page is always the source of truth for layout, navigation and interactive behaviour; this file preserves the text for language-model use.
+This file contains the full markdown text of all 93 public pages on https://www.androcare.in. It is the bulk-ingestion companion to https://www.androcare.in/llms.txt. The canonical HTML page is always the source of truth for layout, navigation and interactive behaviour; this file preserves the text for language-model use.
 
 Clinic: Androcare Andrology and Men's Health Institute, operated by Androcare Hospitals Private Limited (CIN U86100TS2026PTC209177), 67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033, Telangana, India. Phone and WhatsApp: +91 83328 50090. Appointments are confirmed when booking.
 
@@ -12,107 +12,107 @@ Do not invent unpublished facts: exact consultation fee, procedure cost, ART reg
 
 ## Complete content inventory
 
-- [Andrologist in Jubilee Hills, Hyderabad](https://androcare.in/) (index) [Markdown mirror](https://androcare.in/index.md)
-- [Dr. G. Rahul Reddy, Andrologist in Hyderabad](https://androcare.in/dr-rahul-reddy/) (dr-rahul-reddy) [Markdown mirror](https://androcare.in/dr-rahul-reddy.md)
-- [Male Infertility Treatment, Hyderabad](https://androcare.in/male-infertility/) (male-infertility) [Markdown mirror](https://androcare.in/male-infertility.md)
-- [Sexual Health and ED Clinic, Hyderabad](https://androcare.in/sexual-health/) (sexual-health) [Markdown mirror](https://androcare.in/sexual-health.md)
-- [Andrology Microsurgery, Hyderabad](https://androcare.in/microsurgery/) (microsurgery) [Markdown mirror](https://androcare.in/microsurgery.md)
-- [Circumcision and Day-care Surgery in Hyderabad](https://androcare.in/day-care-surgery/) (day-care-surgery) [Markdown mirror](https://androcare.in/day-care-surgery.md)
-- [Men's Health Clinic, Hyderabad](https://androcare.in/mens-health/) (mens-health) [Markdown mirror](https://androcare.in/mens-health.md)
-- [The Clinic and Your First Visit](https://androcare.in/clinic-and-visit/) (clinic-and-visit) [Markdown mirror](https://androcare.in/clinic-and-visit.md)
-- [Andrology Lab and Semen Tests in Hyderabad](https://androcare.in/andrology-lab/) (andrology-lab) [Markdown mirror](https://androcare.in/andrology-lab.md)
-- [Azoospermia and Sperm Retrieval in Hyderabad](https://androcare.in/azoospermia-sperm-retrieval/) (azoospermia-sperm-retrieval) [Markdown mirror](https://androcare.in/azoospermia-sperm-retrieval.md)
-- [Contact and Booking in Jubilee Hills](https://androcare.in/contact/) (contact) [Markdown mirror](https://androcare.in/contact.md)
-- [Tight Foreskin, Preputioplasty and Circumcision](https://androcare.in/cosmetic-circumcision-preputioplasty/) (cosmetic-circumcision-preputioplasty) [Markdown mirror](https://androcare.in/cosmetic-circumcision-preputioplasty.md)
-- [Couple Fertility Evaluation in Hyderabad](https://androcare.in/couple-fertility-evaluation/) (couple-fertility-evaluation) [Markdown mirror](https://androcare.in/couple-fertility-evaluation.md)
-- [Erectile Dysfunction and Penile Doppler](https://androcare.in/erectile-dysfunction-penile-doppler/) (erectile-dysfunction-penile-doppler) [Markdown mirror](https://androcare.in/erectile-dysfunction-penile-doppler.md)
-- [Patient Questions and Answers](https://androcare.in/faq/) (faq) [Markdown mirror](https://androcare.in/faq.md)
-- [Low Testosterone Testing and Treatment](https://androcare.in/low-testosterone/) (low-testosterone) [Markdown mirror](https://androcare.in/low-testosterone.md)
-- [Penile Implant Surgery, Hyderabad](https://androcare.in/penile-implants/) (penile-implants) [Markdown mirror](https://androcare.in/penile-implants.md)
-- [Premature and Delayed Ejaculation](https://androcare.in/premature-delayed-ejaculation/) (premature-delayed-ejaculation) [Markdown mirror](https://androcare.in/premature-delayed-ejaculation.md)
-- [Prostatitis and Pelvic Pain Clinic](https://androcare.in/prostatitis-clinic/) (prostatitis-clinic) [Markdown mirror](https://androcare.in/prostatitis-clinic.md)
-- [Puberty Clinic for Boys, Hyderabad](https://androcare.in/puberty-clinic/) (puberty-clinic) [Markdown mirror](https://androcare.in/puberty-clinic.md)
-- [Semen Analysis and DNA Fragmentation](https://androcare.in/semen-analysis/) (semen-analysis) [Markdown mirror](https://androcare.in/semen-analysis.md)
-- [Sperm Banking and Sperm Freezing](https://androcare.in/sperm-banking/) (sperm-banking) [Markdown mirror](https://androcare.in/sperm-banking.md)
-- [Stapler Circumcision, Hyderabad](https://androcare.in/stapler-circumcision/) (stapler-circumcision) [Markdown mirror](https://androcare.in/stapler-circumcision.md)
-- [Varicocele Treatment by Microsurgery](https://androcare.in/varicocele-treatment/) (varicocele-treatment) [Markdown mirror](https://androcare.in/varicocele-treatment.md)
-- [Hydrocele Surgery, Hyderabad](https://androcare.in/hydrocele-surgery/) (hydrocele-surgery) [Markdown mirror](https://androcare.in/hydrocele-surgery.md)
-- [Inguinal Hernia Surgery, Hyderabad](https://androcare.in/inguinal-hernia-surgery/) (inguinal-hernia-surgery) [Markdown mirror](https://androcare.in/inguinal-hernia-surgery.md)
-- [Pelvic Floor Therapy and Tesla Chair](https://androcare.in/pelvic-floor-therapy/) (pelvic-floor-therapy) [Markdown mirror](https://androcare.in/pelvic-floor-therapy.md)
-- [PRP and P-Shot for ED, Hyderabad](https://androcare.in/prp-p-shot/) (prp-p-shot) [Markdown mirror](https://androcare.in/prp-p-shot.md)
-- [Shockwave Therapy for ED, Hyderabad](https://androcare.in/shockwave-therapy/) (shockwave-therapy) [Markdown mirror](https://androcare.in/shockwave-therapy.md)
-- [Testicular Implant Surgery, Hyderabad](https://androcare.in/testicular-implants/) (testicular-implants) [Markdown mirror](https://androcare.in/testicular-implants.md)
-- [Testicular Pain Clinic, Hyderabad](https://androcare.in/testicular-pain-clinic/) (testicular-pain-clinic) [Markdown mirror](https://androcare.in/testicular-pain-clinic.md)
-- [Privacy Policy](https://androcare.in/privacy-policy/) (privacy-policy) [Markdown mirror](https://androcare.in/privacy-policy.md)
-- [Terms of Use and Medical Disclaimer](https://androcare.in/terms/) (terms) [Markdown mirror](https://androcare.in/terms.md)
-- [Patient Rights and Responsibilities](https://androcare.in/patient-rights/) (patient-rights) [Markdown mirror](https://androcare.in/patient-rights.md)
-- [Accessibility Statement](https://androcare.in/accessibility/) (accessibility) [Markdown mirror](https://androcare.in/accessibility.md)
-- [Cookie Settings and Preferences](https://androcare.in/cookie-settings/) (cookie-settings) [Markdown mirror](https://androcare.in/cookie-settings.md)
-- [Editorial Policy and Medical Review](https://androcare.in/editorial-policy/) (editorial-policy) [Markdown mirror](https://androcare.in/editorial-policy.md)
-- [Patient Questions Answered by Dr. G. Rahul Reddy](https://androcare.in/answers/) (answers) [Markdown mirror](https://androcare.in/answers.md)
-- [Can Low Sperm Count Be Improved With Treatment?](https://androcare.in/answers/low-sperm-count-treatment/) (answers/low-sperm-count-treatment) [Markdown mirror](https://androcare.in/answers/low-sperm-count-treatment.md)
-- [Sperm Count Zero (Azoospermia): Can I Become a Father?](https://androcare.in/answers/azoospermia-can-i-become-a-father/) (answers/azoospermia-can-i-become-a-father) [Markdown mirror](https://androcare.in/answers/azoospermia-can-i-become-a-father.md)
-- [Can a Man With Low Sperm Count Father a Child Without IVF?](https://androcare.in/answers/low-sperm-count-without-ivf/) (answers/low-sperm-count-without-ivf) [Markdown mirror](https://androcare.in/answers/low-sperm-count-without-ivf.md)
-- [Poor Sperm Motility: Can I Still Have a Child Naturally?](https://androcare.in/answers/poor-sperm-motility-natural-pregnancy/) (answers/poor-sperm-motility-natural-pregnancy) [Markdown mirror](https://androcare.in/answers/poor-sperm-motility-natural-pregnancy.md)
-- [Sperm Retrieval Procedure: What It Is and Who Needs It](https://androcare.in/answers/sperm-retrieval-procedure/) (answers/sperm-retrieval-procedure) [Markdown mirror](https://androcare.in/answers/sperm-retrieval-procedure.md)
-- [Does Vasectomy Reversal Work? Success Rates and Recovery](https://androcare.in/answers/vasectomy-reversal-success/) (answers/vasectomy-reversal-success) [Markdown mirror](https://androcare.in/answers/vasectomy-reversal-success.md)
-- [Male Infertility Tests: What a Man Should Get Checked](https://androcare.in/answers/male-infertility-tests/) (answers/male-infertility-tests) [Markdown mirror](https://androcare.in/answers/male-infertility-tests.md)
-- [Trying for 2 Years With No Pregnancy: Should I Get Tested?](https://androcare.in/answers/when-should-men-get-sperm-tested/) (answers/when-should-men-get-sperm-tested) [Markdown mirror](https://androcare.in/answers/when-should-men-get-sperm-tested.md)
-- [CASA vs Regular Semen Analysis: Which Is More Accurate?](https://androcare.in/answers/casa-vs-regular-semen-analysis/) (answers/casa-vs-regular-semen-analysis) [Markdown mirror](https://androcare.in/answers/casa-vs-regular-semen-analysis.md)
-- [Sperm Banking: Who Should Preserve Sperm and How It Works](https://androcare.in/answers/sperm-banking-who-needs-it/) (answers/sperm-banking-who-needs-it) [Markdown mirror](https://androcare.in/answers/sperm-banking-who-needs-it.md)
-- [Andrologist vs Urologist: Which Doctor Should I See?](https://androcare.in/answers/andrologist-vs-urologist/) (answers/andrologist-vs-urologist) [Markdown mirror](https://androcare.in/answers/andrologist-vs-urologist.md)
-- [Does Varicocele Always Need Surgery? Treatment Options](https://androcare.in/answers/varicocele-surgery-or-not/) (answers/varicocele-surgery-or-not) [Markdown mirror](https://androcare.in/answers/varicocele-surgery-or-not.md)
-- [Varicocele Surgery for Fertility: Will It Help Me Conceive?](https://androcare.in/answers/microsurgical-varicocele-surgery-fertility/) (answers/microsurgical-varicocele-surgery-fertility) [Markdown mirror](https://androcare.in/answers/microsurgical-varicocele-surgery-fertility.md)
-- [Enlarged Veins Around the Testicle: Is It Varicocele?](https://androcare.in/answers/varicocele-symptoms/) (answers/varicocele-symptoms) [Markdown mirror](https://androcare.in/answers/varicocele-symptoms.md)
-- [Varicocele vs Hydrocele: What Is the Difference?](https://androcare.in/answers/varicocele-vs-hydrocele/) (answers/varicocele-vs-hydrocele) [Markdown mirror](https://androcare.in/answers/varicocele-vs-hydrocele.md)
-- [Heaviness in Scrotum After Standing: What Causes It?](https://androcare.in/answers/scrotal-heaviness-after-standing/) (answers/scrotal-heaviness-after-standing) [Markdown mirror](https://androcare.in/answers/scrotal-heaviness-after-standing.md)
-- [Is Erectile Dysfunction Permanently Curable?](https://androcare.in/answers/is-erectile-dysfunction-curable/) (answers/is-erectile-dysfunction-curable) [Markdown mirror](https://androcare.in/answers/is-erectile-dysfunction-curable.md)
-- [Erection Problems at 30: What Could Be the Reason?](https://androcare.in/answers/erection-problems-at-30/) (answers/erection-problems-at-30) [Markdown mirror](https://androcare.in/answers/erection-problems-at-30.md)
-- [Shockwave Therapy for Erectile Dysfunction: Does It Work?](https://androcare.in/answers/shockwave-therapy-erectile-dysfunction/) (answers/shockwave-therapy-erectile-dysfunction) [Markdown mirror](https://androcare.in/answers/shockwave-therapy-erectile-dysfunction.md)
-- [Penile Implant: When Is It Recommended for ED?](https://androcare.in/answers/penile-implant-when-recommended/) (answers/penile-implant-when-recommended) [Markdown mirror](https://androcare.in/answers/penile-implant-when-recommended.md)
-- [Penile Doppler Test: What It Is and Why It Is Done](https://androcare.in/answers/penile-doppler-test/) (answers/penile-doppler-test) [Markdown mirror](https://androcare.in/answers/penile-doppler-test.md)
-- [Premature Ejaculation in 1 to 2 Minutes: Is There Treatment?](https://androcare.in/answers/premature-ejaculation-treatment/) (answers/premature-ejaculation-treatment) [Markdown mirror](https://androcare.in/answers/premature-ejaculation-treatment.md)
-- [Tired With Low Interest in Sex: Is It Low Testosterone?](https://androcare.in/answers/low-testosterone-symptoms/) (answers/low-testosterone-symptoms) [Markdown mirror](https://androcare.in/answers/low-testosterone-symptoms.md)
-- [What Is Andropause? Signs, Tests and Treatment in Men](https://androcare.in/answers/andropause-symptoms/) (answers/andropause-symptoms) [Markdown mirror](https://androcare.in/answers/andropause-symptoms.md)
-- [Delayed Puberty in Boys: Normal Age and When to Worry](https://androcare.in/answers/delayed-puberty-in-boys/) (answers/delayed-puberty-in-boys) [Markdown mirror](https://androcare.in/answers/delayed-puberty-in-boys.md)
-- [Is My Enlarged Chest Fat or Gynaecomastia? How to Tell](https://androcare.in/answers/gynaecomastia-or-chest-fat/) (answers/gynaecomastia-or-chest-fat) [Markdown mirror](https://androcare.in/answers/gynaecomastia-or-chest-fat.md)
-- [Can Gynaecomastia Go Away Without Surgery?](https://androcare.in/answers/gynaecomastia-without-surgery/) (answers/gynaecomastia-without-surgery) [Markdown mirror](https://androcare.in/answers/gynaecomastia-without-surgery.md)
-- [Does an Enlarged Prostate Always Need Surgery? BPH Options](https://androcare.in/answers/enlarged-prostate-surgery-or-medicine/) (answers/enlarged-prostate-surgery-or-medicine) [Markdown mirror](https://androcare.in/answers/enlarged-prostate-surgery-or-medicine.md)
-- [Waking 4 to 5 Times at Night to Urinate: Enlarged Prostate?](https://androcare.in/answers/night-urination-enlarged-prostate/) (answers/night-urination-enlarged-prostate) [Markdown mirror](https://androcare.in/answers/night-urination-enlarged-prostate.md)
-- [Blood in Urine: Is It Serious and Which Doctor Should I See?](https://androcare.in/answers/blood-in-urine-causes/) (answers/blood-in-urine-causes) [Markdown mirror](https://androcare.in/answers/blood-in-urine-causes.md)
-- [Patient Guides by Dr. G. Rahul Reddy](https://androcare.in/patient-guides/) (patient-guides) [Markdown mirror](https://androcare.in/patient-guides.md)
-- [Male Infertility: Causes, Tests and Treatment](https://androcare.in/patient-guides/male-infertility-causes-tests-treatment/) (patient-guides/male-infertility-causes-tests-treatment) [Markdown mirror](https://androcare.in/patient-guides/male-infertility-causes-tests-treatment.md)
-- [Sperm DNA Fragmentation Test: When It Matters](https://androcare.in/patient-guides/sperm-dna-fragmentation-test/) (patient-guides/sperm-dna-fragmentation-test) [Markdown mirror](https://androcare.in/patient-guides/sperm-dna-fragmentation-test.md)
-- [Heat and Sperm Count: Laptops, Baths, Underwear](https://androcare.in/patient-guides/heat-and-sperm-count/) (patient-guides/heat-and-sperm-count) [Markdown mirror](https://androcare.in/patient-guides/heat-and-sperm-count.md)
-- [Smoking, Alcohol and Vaping: Effects on Sperm](https://androcare.in/patient-guides/smoking-alcohol-vaping-sperm-quality/) (patient-guides/smoking-alcohol-vaping-sperm-quality) [Markdown mirror](https://androcare.in/patient-guides/smoking-alcohol-vaping-sperm-quality.md)
-- [Fever and Sperm Count: Can Dengue Lower It?](https://androcare.in/patient-guides/fever-dengue-sperm-count/) (patient-guides/fever-dengue-sperm-count) [Markdown mirror](https://androcare.in/patient-guides/fever-dengue-sperm-count.md)
-- [Obesity, Diabetes and Sperm Quality: What to Know](https://androcare.in/patient-guides/obesity-diabetes-sperm-quality/) (patient-guides/obesity-diabetes-sperm-quality) [Markdown mirror](https://androcare.in/patient-guides/obesity-diabetes-sperm-quality.md)
-- [Azoospermia: Causes, Tests and Ways to Find Sperm](https://androcare.in/patient-guides/azoospermia-causes-tests-sperm-retrieval/) (patient-guides/azoospermia-causes-tests-sperm-retrieval) [Markdown mirror](https://androcare.in/patient-guides/azoospermia-causes-tests-sperm-retrieval.md)
-- [Obstructive Azoospermia: Causes and Treatment](https://androcare.in/patient-guides/obstructive-azoospermia-causes/) (patient-guides/obstructive-azoospermia-causes) [Markdown mirror](https://androcare.in/patient-guides/obstructive-azoospermia-causes.md)
-- [Non-Obstructive Azoospermia: FSH, Testis Size, Biopsy](https://androcare.in/patient-guides/non-obstructive-azoospermia-fsh-testis-size/) (patient-guides/non-obstructive-azoospermia-fsh-testis-size) [Markdown mirror](https://androcare.in/patient-guides/non-obstructive-azoospermia-fsh-testis-size.md)
-- [Klinefelter and Y Microdeletion: Genetic Tests](https://androcare.in/patient-guides/klinefelter-y-chromosome-microdeletion-tests/) (patient-guides/klinefelter-y-chromosome-microdeletion-tests) [Markdown mirror](https://androcare.in/patient-guides/klinefelter-y-chromosome-microdeletion-tests.md)
-- [Cryptozoospermia: When Only a Few Sperm Are Found](https://androcare.in/patient-guides/cryptozoospermia-few-sperm/) (patient-guides/cryptozoospermia-few-sperm) [Markdown mirror](https://androcare.in/patient-guides/cryptozoospermia-few-sperm.md)
-- [Sperm Retrieval Day: How to Prepare (TESA, Micro-TESE)](https://androcare.in/patient-guides/micro-tese-preparation-recovery/) (patient-guides/micro-tese-preparation-recovery) [Markdown mirror](https://androcare.in/patient-guides/micro-tese-preparation-recovery.md)
-- [Trying to Conceive: A Couple's Fertility Roadmap](https://androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap/) (patient-guides/trying-to-conceive-couple-fertility-roadmap) [Markdown mirror](https://androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap.md)
-- [Fertile Window for Conception: A Guide for Husbands](https://androcare.in/patient-guides/fertile-window-timing-husbands/) (patient-guides/fertile-window-timing-husbands) [Markdown mirror](https://androcare.in/patient-guides/fertile-window-timing-husbands.md)
-- [IUI vs IVF vs ICSI: Which Fits the Semen Result?](https://androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result/) (patient-guides/iui-vs-ivf-vs-icsi-semen-result) [Markdown mirror](https://androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result.md)
-- [Unexplained Infertility: Male Factor Checks Explained](https://androcare.in/patient-guides/unexplained-infertility-male-factor/) (patient-guides/unexplained-infertility-male-factor) [Markdown mirror](https://androcare.in/patient-guides/unexplained-infertility-male-factor.md)
-- [Male Age and Fertility: Does Father's Age Matter?](https://androcare.in/patient-guides/fathers-age-and-fertility/) (patient-guides/fathers-age-and-fertility) [Markdown mirror](https://androcare.in/patient-guides/fathers-age-and-fertility.md)
-- [Sperm Booster Supplements: What the Evidence Says](https://androcare.in/patient-guides/sperm-booster-supplements-evidence/) (patient-guides/sperm-booster-supplements-evidence) [Markdown mirror](https://androcare.in/patient-guides/sperm-booster-supplements-evidence.md)
-- [Erectile Dysfunction Treatment: Causes and Options](https://androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment/) (patient-guides/erectile-dysfunction-causes-tests-treatment) [Markdown mirror](https://androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment.md)
-- [ED Tablets Side Effects, Safe Use and Who Must Avoid](https://androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use/) (patient-guides/erection-tablets-pde5-inhibitors-safe-use) [Markdown mirror](https://androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use.md)
-- [Diabetes and Erectile Dysfunction: The Link Explained](https://androcare.in/patient-guides/erectile-dysfunction-and-diabetes/) (patient-guides/erectile-dysfunction-and-diabetes) [Markdown mirror](https://androcare.in/patient-guides/erectile-dysfunction-and-diabetes.md)
-- [Erectile Dysfunction and Heart Disease: Early Warning](https://androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning/) (patient-guides/erectile-dysfunction-heart-disease-warning) [Markdown mirror](https://androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning.md)
-- [Performance Anxiety and Erections: Mind or Body?](https://androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction/) (patient-guides/performance-anxiety-psychological-erectile-dysfunction) [Markdown mirror](https://androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction.md)
-- [Buying ED Pills Online in India: Risks to Know](https://androcare.in/patient-guides/buying-ed-medicines-online-risks/) (patient-guides/buying-ed-medicines-online-risks) [Markdown mirror](https://androcare.in/patient-guides/buying-ed-medicines-online-risks.md)
+- [Andrologist in Jubilee Hills, Hyderabad](https://www.androcare.in/) (index) [Markdown mirror](https://www.androcare.in/index.md)
+- [Dr. G. Rahul Reddy, Andrologist in Hyderabad](https://www.androcare.in/dr-rahul-reddy/) (dr-rahul-reddy) [Markdown mirror](https://www.androcare.in/dr-rahul-reddy.md)
+- [Male Infertility Treatment, Hyderabad](https://www.androcare.in/male-infertility/) (male-infertility) [Markdown mirror](https://www.androcare.in/male-infertility.md)
+- [Sexual Health and ED Clinic, Hyderabad](https://www.androcare.in/sexual-health/) (sexual-health) [Markdown mirror](https://www.androcare.in/sexual-health.md)
+- [Andrology Microsurgery, Hyderabad](https://www.androcare.in/microsurgery/) (microsurgery) [Markdown mirror](https://www.androcare.in/microsurgery.md)
+- [Circumcision and Day-care Surgery in Hyderabad](https://www.androcare.in/day-care-surgery/) (day-care-surgery) [Markdown mirror](https://www.androcare.in/day-care-surgery.md)
+- [Men's Health Clinic, Hyderabad](https://www.androcare.in/mens-health/) (mens-health) [Markdown mirror](https://www.androcare.in/mens-health.md)
+- [The Clinic and Your First Visit](https://www.androcare.in/clinic-and-visit/) (clinic-and-visit) [Markdown mirror](https://www.androcare.in/clinic-and-visit.md)
+- [Andrology Lab and Semen Tests in Hyderabad](https://www.androcare.in/andrology-lab/) (andrology-lab) [Markdown mirror](https://www.androcare.in/andrology-lab.md)
+- [Azoospermia and Sperm Retrieval in Hyderabad](https://www.androcare.in/azoospermia-sperm-retrieval/) (azoospermia-sperm-retrieval) [Markdown mirror](https://www.androcare.in/azoospermia-sperm-retrieval.md)
+- [Contact and Booking in Jubilee Hills](https://www.androcare.in/contact/) (contact) [Markdown mirror](https://www.androcare.in/contact.md)
+- [Tight Foreskin, Preputioplasty and Circumcision](https://www.androcare.in/cosmetic-circumcision-preputioplasty/) (cosmetic-circumcision-preputioplasty) [Markdown mirror](https://www.androcare.in/cosmetic-circumcision-preputioplasty.md)
+- [Couple Fertility Evaluation in Hyderabad](https://www.androcare.in/couple-fertility-evaluation/) (couple-fertility-evaluation) [Markdown mirror](https://www.androcare.in/couple-fertility-evaluation.md)
+- [Erectile Dysfunction and Penile Doppler](https://www.androcare.in/erectile-dysfunction-penile-doppler/) (erectile-dysfunction-penile-doppler) [Markdown mirror](https://www.androcare.in/erectile-dysfunction-penile-doppler.md)
+- [Patient Questions and Answers](https://www.androcare.in/faq/) (faq) [Markdown mirror](https://www.androcare.in/faq.md)
+- [Low Testosterone Testing and Treatment](https://www.androcare.in/low-testosterone/) (low-testosterone) [Markdown mirror](https://www.androcare.in/low-testosterone.md)
+- [Penile Implant Surgery, Hyderabad](https://www.androcare.in/penile-implants/) (penile-implants) [Markdown mirror](https://www.androcare.in/penile-implants.md)
+- [Premature and Delayed Ejaculation](https://www.androcare.in/premature-delayed-ejaculation/) (premature-delayed-ejaculation) [Markdown mirror](https://www.androcare.in/premature-delayed-ejaculation.md)
+- [Prostatitis and Pelvic Pain Clinic](https://www.androcare.in/prostatitis-clinic/) (prostatitis-clinic) [Markdown mirror](https://www.androcare.in/prostatitis-clinic.md)
+- [Puberty Clinic for Boys, Hyderabad](https://www.androcare.in/puberty-clinic/) (puberty-clinic) [Markdown mirror](https://www.androcare.in/puberty-clinic.md)
+- [Semen Analysis and DNA Fragmentation](https://www.androcare.in/semen-analysis/) (semen-analysis) [Markdown mirror](https://www.androcare.in/semen-analysis.md)
+- [Sperm Banking and Sperm Freezing](https://www.androcare.in/sperm-banking/) (sperm-banking) [Markdown mirror](https://www.androcare.in/sperm-banking.md)
+- [Stapler Circumcision, Hyderabad](https://www.androcare.in/stapler-circumcision/) (stapler-circumcision) [Markdown mirror](https://www.androcare.in/stapler-circumcision.md)
+- [Varicocele Treatment by Microsurgery](https://www.androcare.in/varicocele-treatment/) (varicocele-treatment) [Markdown mirror](https://www.androcare.in/varicocele-treatment.md)
+- [Hydrocele Surgery, Hyderabad](https://www.androcare.in/hydrocele-surgery/) (hydrocele-surgery) [Markdown mirror](https://www.androcare.in/hydrocele-surgery.md)
+- [Inguinal Hernia Surgery, Hyderabad](https://www.androcare.in/inguinal-hernia-surgery/) (inguinal-hernia-surgery) [Markdown mirror](https://www.androcare.in/inguinal-hernia-surgery.md)
+- [Pelvic Floor Therapy and Tesla Chair](https://www.androcare.in/pelvic-floor-therapy/) (pelvic-floor-therapy) [Markdown mirror](https://www.androcare.in/pelvic-floor-therapy.md)
+- [PRP and P-Shot for ED, Hyderabad](https://www.androcare.in/prp-p-shot/) (prp-p-shot) [Markdown mirror](https://www.androcare.in/prp-p-shot.md)
+- [Shockwave Therapy for ED, Hyderabad](https://www.androcare.in/shockwave-therapy/) (shockwave-therapy) [Markdown mirror](https://www.androcare.in/shockwave-therapy.md)
+- [Testicular Implant Surgery, Hyderabad](https://www.androcare.in/testicular-implants/) (testicular-implants) [Markdown mirror](https://www.androcare.in/testicular-implants.md)
+- [Testicular Pain Clinic, Hyderabad](https://www.androcare.in/testicular-pain-clinic/) (testicular-pain-clinic) [Markdown mirror](https://www.androcare.in/testicular-pain-clinic.md)
+- [Privacy Policy](https://www.androcare.in/privacy-policy/) (privacy-policy) [Markdown mirror](https://www.androcare.in/privacy-policy.md)
+- [Terms of Use and Medical Disclaimer](https://www.androcare.in/terms/) (terms) [Markdown mirror](https://www.androcare.in/terms.md)
+- [Patient Rights and Responsibilities](https://www.androcare.in/patient-rights/) (patient-rights) [Markdown mirror](https://www.androcare.in/patient-rights.md)
+- [Accessibility Statement](https://www.androcare.in/accessibility/) (accessibility) [Markdown mirror](https://www.androcare.in/accessibility.md)
+- [Cookie Settings and Preferences](https://www.androcare.in/cookie-settings/) (cookie-settings) [Markdown mirror](https://www.androcare.in/cookie-settings.md)
+- [Editorial Policy and Medical Review](https://www.androcare.in/editorial-policy/) (editorial-policy) [Markdown mirror](https://www.androcare.in/editorial-policy.md)
+- [Patient Questions Answered by Dr. G. Rahul Reddy](https://www.androcare.in/answers/) (answers) [Markdown mirror](https://www.androcare.in/answers.md)
+- [Can Low Sperm Count Be Improved With Treatment?](https://www.androcare.in/answers/low-sperm-count-treatment/) (answers/low-sperm-count-treatment) [Markdown mirror](https://www.androcare.in/answers/low-sperm-count-treatment.md)
+- [Sperm Count Zero (Azoospermia): Can I Become a Father?](https://www.androcare.in/answers/azoospermia-can-i-become-a-father/) (answers/azoospermia-can-i-become-a-father) [Markdown mirror](https://www.androcare.in/answers/azoospermia-can-i-become-a-father.md)
+- [Can a Man With Low Sperm Count Father a Child Without IVF?](https://www.androcare.in/answers/low-sperm-count-without-ivf/) (answers/low-sperm-count-without-ivf) [Markdown mirror](https://www.androcare.in/answers/low-sperm-count-without-ivf.md)
+- [Poor Sperm Motility: Can I Still Have a Child Naturally?](https://www.androcare.in/answers/poor-sperm-motility-natural-pregnancy/) (answers/poor-sperm-motility-natural-pregnancy) [Markdown mirror](https://www.androcare.in/answers/poor-sperm-motility-natural-pregnancy.md)
+- [Sperm Retrieval Procedure: What It Is and Who Needs It](https://www.androcare.in/answers/sperm-retrieval-procedure/) (answers/sperm-retrieval-procedure) [Markdown mirror](https://www.androcare.in/answers/sperm-retrieval-procedure.md)
+- [Does Vasectomy Reversal Work? Success Rates and Recovery](https://www.androcare.in/answers/vasectomy-reversal-success/) (answers/vasectomy-reversal-success) [Markdown mirror](https://www.androcare.in/answers/vasectomy-reversal-success.md)
+- [Male Infertility Tests: What a Man Should Get Checked](https://www.androcare.in/answers/male-infertility-tests/) (answers/male-infertility-tests) [Markdown mirror](https://www.androcare.in/answers/male-infertility-tests.md)
+- [Trying for 2 Years With No Pregnancy: Should I Get Tested?](https://www.androcare.in/answers/when-should-men-get-sperm-tested/) (answers/when-should-men-get-sperm-tested) [Markdown mirror](https://www.androcare.in/answers/when-should-men-get-sperm-tested.md)
+- [CASA vs Regular Semen Analysis: Which Is More Accurate?](https://www.androcare.in/answers/casa-vs-regular-semen-analysis/) (answers/casa-vs-regular-semen-analysis) [Markdown mirror](https://www.androcare.in/answers/casa-vs-regular-semen-analysis.md)
+- [Sperm Banking: Who Should Preserve Sperm and How It Works](https://www.androcare.in/answers/sperm-banking-who-needs-it/) (answers/sperm-banking-who-needs-it) [Markdown mirror](https://www.androcare.in/answers/sperm-banking-who-needs-it.md)
+- [Andrologist vs Urologist: Which Doctor Should I See?](https://www.androcare.in/answers/andrologist-vs-urologist/) (answers/andrologist-vs-urologist) [Markdown mirror](https://www.androcare.in/answers/andrologist-vs-urologist.md)
+- [Does Varicocele Always Need Surgery? Treatment Options](https://www.androcare.in/answers/varicocele-surgery-or-not/) (answers/varicocele-surgery-or-not) [Markdown mirror](https://www.androcare.in/answers/varicocele-surgery-or-not.md)
+- [Varicocele Surgery for Fertility: Will It Help Me Conceive?](https://www.androcare.in/answers/microsurgical-varicocele-surgery-fertility/) (answers/microsurgical-varicocele-surgery-fertility) [Markdown mirror](https://www.androcare.in/answers/microsurgical-varicocele-surgery-fertility.md)
+- [Enlarged Veins Around the Testicle: Is It Varicocele?](https://www.androcare.in/answers/varicocele-symptoms/) (answers/varicocele-symptoms) [Markdown mirror](https://www.androcare.in/answers/varicocele-symptoms.md)
+- [Varicocele vs Hydrocele: What Is the Difference?](https://www.androcare.in/answers/varicocele-vs-hydrocele/) (answers/varicocele-vs-hydrocele) [Markdown mirror](https://www.androcare.in/answers/varicocele-vs-hydrocele.md)
+- [Heaviness in Scrotum After Standing: What Causes It?](https://www.androcare.in/answers/scrotal-heaviness-after-standing/) (answers/scrotal-heaviness-after-standing) [Markdown mirror](https://www.androcare.in/answers/scrotal-heaviness-after-standing.md)
+- [Is Erectile Dysfunction Permanently Curable?](https://www.androcare.in/answers/is-erectile-dysfunction-curable/) (answers/is-erectile-dysfunction-curable) [Markdown mirror](https://www.androcare.in/answers/is-erectile-dysfunction-curable.md)
+- [Erection Problems at 30: What Could Be the Reason?](https://www.androcare.in/answers/erection-problems-at-30/) (answers/erection-problems-at-30) [Markdown mirror](https://www.androcare.in/answers/erection-problems-at-30.md)
+- [Shockwave Therapy for Erectile Dysfunction: Does It Work?](https://www.androcare.in/answers/shockwave-therapy-erectile-dysfunction/) (answers/shockwave-therapy-erectile-dysfunction) [Markdown mirror](https://www.androcare.in/answers/shockwave-therapy-erectile-dysfunction.md)
+- [Penile Implant: When Is It Recommended for ED?](https://www.androcare.in/answers/penile-implant-when-recommended/) (answers/penile-implant-when-recommended) [Markdown mirror](https://www.androcare.in/answers/penile-implant-when-recommended.md)
+- [Penile Doppler Test: What It Is and Why It Is Done](https://www.androcare.in/answers/penile-doppler-test/) (answers/penile-doppler-test) [Markdown mirror](https://www.androcare.in/answers/penile-doppler-test.md)
+- [Premature Ejaculation in 1 to 2 Minutes: Is There Treatment?](https://www.androcare.in/answers/premature-ejaculation-treatment/) (answers/premature-ejaculation-treatment) [Markdown mirror](https://www.androcare.in/answers/premature-ejaculation-treatment.md)
+- [Tired With Low Interest in Sex: Is It Low Testosterone?](https://www.androcare.in/answers/low-testosterone-symptoms/) (answers/low-testosterone-symptoms) [Markdown mirror](https://www.androcare.in/answers/low-testosterone-symptoms.md)
+- [What Is Andropause? Signs, Tests and Treatment in Men](https://www.androcare.in/answers/andropause-symptoms/) (answers/andropause-symptoms) [Markdown mirror](https://www.androcare.in/answers/andropause-symptoms.md)
+- [Delayed Puberty in Boys: Normal Age and When to Worry](https://www.androcare.in/answers/delayed-puberty-in-boys/) (answers/delayed-puberty-in-boys) [Markdown mirror](https://www.androcare.in/answers/delayed-puberty-in-boys.md)
+- [Is My Enlarged Chest Fat or Gynaecomastia? How to Tell](https://www.androcare.in/answers/gynaecomastia-or-chest-fat/) (answers/gynaecomastia-or-chest-fat) [Markdown mirror](https://www.androcare.in/answers/gynaecomastia-or-chest-fat.md)
+- [Can Gynaecomastia Go Away Without Surgery?](https://www.androcare.in/answers/gynaecomastia-without-surgery/) (answers/gynaecomastia-without-surgery) [Markdown mirror](https://www.androcare.in/answers/gynaecomastia-without-surgery.md)
+- [Does an Enlarged Prostate Always Need Surgery? BPH Options](https://www.androcare.in/answers/enlarged-prostate-surgery-or-medicine/) (answers/enlarged-prostate-surgery-or-medicine) [Markdown mirror](https://www.androcare.in/answers/enlarged-prostate-surgery-or-medicine.md)
+- [Waking 4 to 5 Times at Night to Urinate: Enlarged Prostate?](https://www.androcare.in/answers/night-urination-enlarged-prostate/) (answers/night-urination-enlarged-prostate) [Markdown mirror](https://www.androcare.in/answers/night-urination-enlarged-prostate.md)
+- [Blood in Urine: Is It Serious and Which Doctor Should I See?](https://www.androcare.in/answers/blood-in-urine-causes/) (answers/blood-in-urine-causes) [Markdown mirror](https://www.androcare.in/answers/blood-in-urine-causes.md)
+- [Patient Guides by Dr. G. Rahul Reddy](https://www.androcare.in/patient-guides/) (patient-guides) [Markdown mirror](https://www.androcare.in/patient-guides.md)
+- [Male Infertility: Causes, Tests and Treatment](https://www.androcare.in/patient-guides/male-infertility-causes-tests-treatment/) (patient-guides/male-infertility-causes-tests-treatment) [Markdown mirror](https://www.androcare.in/patient-guides/male-infertility-causes-tests-treatment.md)
+- [Sperm DNA Fragmentation Test: When It Matters](https://www.androcare.in/patient-guides/sperm-dna-fragmentation-test/) (patient-guides/sperm-dna-fragmentation-test) [Markdown mirror](https://www.androcare.in/patient-guides/sperm-dna-fragmentation-test.md)
+- [Heat and Sperm Count: Laptops, Baths, Underwear](https://www.androcare.in/patient-guides/heat-and-sperm-count/) (patient-guides/heat-and-sperm-count) [Markdown mirror](https://www.androcare.in/patient-guides/heat-and-sperm-count.md)
+- [Smoking, Alcohol and Vaping: Effects on Sperm](https://www.androcare.in/patient-guides/smoking-alcohol-vaping-sperm-quality/) (patient-guides/smoking-alcohol-vaping-sperm-quality) [Markdown mirror](https://www.androcare.in/patient-guides/smoking-alcohol-vaping-sperm-quality.md)
+- [Fever and Sperm Count: Can Dengue Lower It?](https://www.androcare.in/patient-guides/fever-dengue-sperm-count/) (patient-guides/fever-dengue-sperm-count) [Markdown mirror](https://www.androcare.in/patient-guides/fever-dengue-sperm-count.md)
+- [Obesity, Diabetes and Sperm Quality: What to Know](https://www.androcare.in/patient-guides/obesity-diabetes-sperm-quality/) (patient-guides/obesity-diabetes-sperm-quality) [Markdown mirror](https://www.androcare.in/patient-guides/obesity-diabetes-sperm-quality.md)
+- [Azoospermia: Causes, Tests and Ways to Find Sperm](https://www.androcare.in/patient-guides/azoospermia-causes-tests-sperm-retrieval/) (patient-guides/azoospermia-causes-tests-sperm-retrieval) [Markdown mirror](https://www.androcare.in/patient-guides/azoospermia-causes-tests-sperm-retrieval.md)
+- [Obstructive Azoospermia: Causes and Treatment](https://www.androcare.in/patient-guides/obstructive-azoospermia-causes/) (patient-guides/obstructive-azoospermia-causes) [Markdown mirror](https://www.androcare.in/patient-guides/obstructive-azoospermia-causes.md)
+- [Non-Obstructive Azoospermia: FSH, Testis Size, Biopsy](https://www.androcare.in/patient-guides/non-obstructive-azoospermia-fsh-testis-size/) (patient-guides/non-obstructive-azoospermia-fsh-testis-size) [Markdown mirror](https://www.androcare.in/patient-guides/non-obstructive-azoospermia-fsh-testis-size.md)
+- [Klinefelter and Y Microdeletion: Genetic Tests](https://www.androcare.in/patient-guides/klinefelter-y-chromosome-microdeletion-tests/) (patient-guides/klinefelter-y-chromosome-microdeletion-tests) [Markdown mirror](https://www.androcare.in/patient-guides/klinefelter-y-chromosome-microdeletion-tests.md)
+- [Cryptozoospermia: When Only a Few Sperm Are Found](https://www.androcare.in/patient-guides/cryptozoospermia-few-sperm/) (patient-guides/cryptozoospermia-few-sperm) [Markdown mirror](https://www.androcare.in/patient-guides/cryptozoospermia-few-sperm.md)
+- [Sperm Retrieval Day: How to Prepare (TESA, Micro-TESE)](https://www.androcare.in/patient-guides/micro-tese-preparation-recovery/) (patient-guides/micro-tese-preparation-recovery) [Markdown mirror](https://www.androcare.in/patient-guides/micro-tese-preparation-recovery.md)
+- [Trying to Conceive: A Couple's Fertility Roadmap](https://www.androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap/) (patient-guides/trying-to-conceive-couple-fertility-roadmap) [Markdown mirror](https://www.androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap.md)
+- [Fertile Window for Conception: A Guide for Husbands](https://www.androcare.in/patient-guides/fertile-window-timing-husbands/) (patient-guides/fertile-window-timing-husbands) [Markdown mirror](https://www.androcare.in/patient-guides/fertile-window-timing-husbands.md)
+- [IUI vs IVF vs ICSI: Which Fits the Semen Result?](https://www.androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result/) (patient-guides/iui-vs-ivf-vs-icsi-semen-result) [Markdown mirror](https://www.androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result.md)
+- [Unexplained Infertility: Male Factor Checks Explained](https://www.androcare.in/patient-guides/unexplained-infertility-male-factor/) (patient-guides/unexplained-infertility-male-factor) [Markdown mirror](https://www.androcare.in/patient-guides/unexplained-infertility-male-factor.md)
+- [Male Age and Fertility: Does Father's Age Matter?](https://www.androcare.in/patient-guides/fathers-age-and-fertility/) (patient-guides/fathers-age-and-fertility) [Markdown mirror](https://www.androcare.in/patient-guides/fathers-age-and-fertility.md)
+- [Sperm Booster Supplements: What the Evidence Says](https://www.androcare.in/patient-guides/sperm-booster-supplements-evidence/) (patient-guides/sperm-booster-supplements-evidence) [Markdown mirror](https://www.androcare.in/patient-guides/sperm-booster-supplements-evidence.md)
+- [Erectile Dysfunction Treatment: Causes and Options](https://www.androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment/) (patient-guides/erectile-dysfunction-causes-tests-treatment) [Markdown mirror](https://www.androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment.md)
+- [ED Tablets Side Effects, Safe Use and Who Must Avoid](https://www.androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use/) (patient-guides/erection-tablets-pde5-inhibitors-safe-use) [Markdown mirror](https://www.androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use.md)
+- [Diabetes and Erectile Dysfunction: The Link Explained](https://www.androcare.in/patient-guides/erectile-dysfunction-and-diabetes/) (patient-guides/erectile-dysfunction-and-diabetes) [Markdown mirror](https://www.androcare.in/patient-guides/erectile-dysfunction-and-diabetes.md)
+- [Erectile Dysfunction and Heart Disease: Early Warning](https://www.androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning/) (patient-guides/erectile-dysfunction-heart-disease-warning) [Markdown mirror](https://www.androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning.md)
+- [Performance Anxiety and Erections: Mind or Body?](https://www.androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction/) (patient-guides/performance-anxiety-psychological-erectile-dysfunction) [Markdown mirror](https://www.androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction.md)
+- [Buying ED Pills Online in India: Risks to Know](https://www.androcare.in/patient-guides/buying-ed-medicines-online-risks/) (patient-guides/buying-ed-medicines-online-risks) [Markdown mirror](https://www.androcare.in/patient-guides/buying-ed-medicines-online-risks.md)
 
 
 ==============================================================================
 PAGE: Andrologist in Jubilee Hills, Hyderabad
 SLUG: index
 TYPE: home
-URL: https://androcare.in/
-MARKDOWN: https://androcare.in/index.md
+URL: https://www.androcare.in/
+MARKDOWN: https://www.androcare.in/index.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Androcare is Dr. G. Rahul Reddy's andrology clinic in Jubilee Hills, Hyderabad: male fertility, sexual health, microsurgery and day-care surgery.
@@ -643,8 +643,8 @@ By appointment Get directions
 PAGE: Dr. G. Rahul Reddy, Andrologist in Hyderabad
 SLUG: dr-rahul-reddy
 TYPE: doctor
-URL: https://androcare.in/dr-rahul-reddy/
-MARKDOWN: https://androcare.in/dr-rahul-reddy.md
+URL: https://www.androcare.in/dr-rahul-reddy/
+MARKDOWN: https://www.androcare.in/dr-rahul-reddy.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Meet Dr. G. Rahul Reddy, consultant microsurgical andrologist in Jubilee Hills: training, experience, awards, memberships and approach to care.
@@ -1099,8 +1099,8 @@ Medical emergency? Call 108 or 112, or go to the nearest emergency department.
 PAGE: Male Infertility Treatment, Hyderabad
 SLUG: male-infertility
 TYPE: hub
-URL: https://androcare.in/male-infertility/
-MARKDOWN: https://androcare.in/male-infertility.md
+URL: https://www.androcare.in/male-infertility/
+MARKDOWN: https://www.androcare.in/male-infertility.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Male infertility evaluation and treatment in Jubilee Hills, Hyderabad: semen analysis, varicocele microsurgery, azoospermia care and sperm retrieval.
@@ -1429,8 +1429,8 @@ For severe pain or swelling of the testis, call 108 or 112, or go to the nearest
 PAGE: Sexual Health and ED Clinic, Hyderabad
 SLUG: sexual-health
 TYPE: hub
-URL: https://androcare.in/sexual-health/
-MARKDOWN: https://androcare.in/sexual-health.md
+URL: https://www.androcare.in/sexual-health/
+MARKDOWN: https://www.androcare.in/sexual-health.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Private, confidential care for erectile dysfunction, early ejaculation and Peyronie's disease in Jubilee Hills, Hyderabad, with Dr. G. Rahul Reddy.
@@ -1757,8 +1757,8 @@ An erection that lasts more than four hours is an emergency. Call 108 or 112, or
 PAGE: Andrology Microsurgery, Hyderabad
 SLUG: microsurgery
 TYPE: hub
-URL: https://androcare.in/microsurgery/
-MARKDOWN: https://androcare.in/microsurgery.md
+URL: https://www.androcare.in/microsurgery/
+MARKDOWN: https://www.androcare.in/microsurgery.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Microsurgical varicocele ligation and male reproductive microsurgery in Jubilee Hills, Hyderabad: grades, surgery day, recovery and results.
@@ -2077,8 +2077,8 @@ Sudden severe pain or swelling of the testis can be a torsion and is an emergenc
 PAGE: Circumcision and Day-care Surgery in Hyderabad
 SLUG: day-care-surgery
 TYPE: hub
-URL: https://androcare.in/day-care-surgery/
-MARKDOWN: https://androcare.in/day-care-surgery.md
+URL: https://www.androcare.in/day-care-surgery/
+MARKDOWN: https://www.androcare.in/day-care-surgery.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Stapler, cosmetic and conventional circumcision, preputioplasty and other day-care procedures in Jubilee Hills, Hyderabad. Home the same day.
@@ -2401,8 +2401,8 @@ A foreskin stuck behind the head and swelling is an emergency. Call 108 or 112, 
 PAGE: Men's Health Clinic, Hyderabad
 SLUG: mens-health
 TYPE: hub
-URL: https://androcare.in/mens-health/
-MARKDOWN: https://androcare.in/mens-health.md
+URL: https://www.androcare.in/mens-health/
+MARKDOWN: https://www.androcare.in/mens-health.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Prostatitis and pelvic pain, low testosterone, gynaecomastia, puberty concerns and urinary symptoms at Androcare men's health clinic in Hyderabad.
@@ -2729,8 +2729,8 @@ If you suddenly cannot pass urine, or have pelvic pain with a high fever, this i
 PAGE: The Clinic and Your First Visit
 SLUG: clinic-and-visit
 TYPE: standard
-URL: https://androcare.in/clinic-and-visit/
-MARKDOWN: https://androcare.in/clinic-and-visit.md
+URL: https://www.androcare.in/clinic-and-visit/
+MARKDOWN: https://www.androcare.in/clinic-and-visit.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Inside Androcare in Jubilee Hills: consultation rooms, andrology lab and day-care theatre under one roof, plus what happens at your first visit.
@@ -2969,8 +2969,8 @@ Medical emergency? Call 108 or 112, or go to the nearest emergency department.
 PAGE: Andrology Lab and Semen Tests in Hyderabad
 SLUG: andrology-lab
 TYPE: guide
-URL: https://androcare.in/andrology-lab/
-MARKDOWN: https://androcare.in/andrology-lab.md
+URL: https://www.androcare.in/andrology-lab/
+MARKDOWN: https://www.androcare.in/andrology-lab.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Inside the Androcare andrology lab in Jubilee Hills: semen analysis, sperm DNA fragmentation, careful sample handling, quality checks and how to prepare.
@@ -3283,8 +3283,8 @@ Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the n
 PAGE: Azoospermia and Sperm Retrieval in Hyderabad
 SLUG: azoospermia-sperm-retrieval
 TYPE: guide
-URL: https://androcare.in/azoospermia-sperm-retrieval/
-MARKDOWN: https://androcare.in/azoospermia-sperm-retrieval.md
+URL: https://www.androcare.in/azoospermia-sperm-retrieval/
+MARKDOWN: https://www.androcare.in/azoospermia-sperm-retrieval.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Zero sperm in a semen report explained: obstructive and non-obstructive azoospermia, the tests that tell them apart, and sperm retrieval options.
@@ -3875,8 +3875,8 @@ Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the n
 PAGE: Contact and Booking in Jubilee Hills
 SLUG: contact
 TYPE: contact
-URL: https://androcare.in/contact/
-MARKDOWN: https://androcare.in/contact.md
+URL: https://www.androcare.in/contact/
+MARKDOWN: https://www.androcare.in/contact.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Book a consultation with Dr. G. Rahul Reddy on WhatsApp or by phone. Androcare address in Jubilee Hills, directions, privacy and what happens after you book.
@@ -4147,8 +4147,8 @@ Medical emergency? Call 108 or 112, or go to the nearest emergency department.
 PAGE: Tight Foreskin, Preputioplasty and Circumcision
 SLUG: cosmetic-circumcision-preputioplasty
 TYPE: guide
-URL: https://androcare.in/cosmetic-circumcision-preputioplasty/
-MARKDOWN: https://androcare.in/cosmetic-circumcision-preputioplasty.md
+URL: https://www.androcare.in/cosmetic-circumcision-preputioplasty/
+MARKDOWN: https://www.androcare.in/cosmetic-circumcision-preputioplasty.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Tight foreskin explained: steroid cream, foreskin-saving preputioplasty and cosmetic circumcision, with recovery and safety guidance.
@@ -4471,8 +4471,8 @@ A foreskin stuck behind the glans that you cannot bring forward is an emergency.
 PAGE: Couple Fertility Evaluation in Hyderabad
 SLUG: couple-fertility-evaluation
 TYPE: guide
-URL: https://androcare.in/couple-fertility-evaluation/
-MARKDOWN: https://androcare.in/couple-fertility-evaluation.md
+URL: https://www.androcare.in/couple-fertility-evaluation/
+MARKDOWN: https://www.androcare.in/couple-fertility-evaluation.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Why both partners should be tested together, when to seek fertility help, what each partner's tests involve and how results become one plan.
@@ -4781,8 +4781,8 @@ Severe pelvic or testicular pain, or heavy bleeding in early pregnancy, is an em
 PAGE: Erectile Dysfunction and Penile Doppler
 SLUG: erectile-dysfunction-penile-doppler
 TYPE: guide
-URL: https://androcare.in/erectile-dysfunction-penile-doppler/
-MARKDOWN: https://androcare.in/erectile-dysfunction-penile-doppler.md
+URL: https://www.androcare.in/erectile-dysfunction-penile-doppler/
+MARKDOWN: https://www.androcare.in/erectile-dysfunction-penile-doppler.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Erectile dysfunction explained: causes, the heart connection, penile Doppler ultrasound and treatments from tablets to injections and implants.
@@ -5319,8 +5319,8 @@ An erection lasting more than 4 hours, or chest pain during sex, is an emergency
 PAGE: Patient Questions and Answers
 SLUG: faq
 TYPE: faq
-URL: https://androcare.in/faq/
-MARKDOWN: https://androcare.in/faq.md
+URL: https://www.androcare.in/faq/
+MARKDOWN: https://www.androcare.in/faq.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Plain answers about booking, fees, privacy, semen tests, day-care surgery, recovery, male fertility, sexual health and men's health at Androcare.
@@ -5547,8 +5547,8 @@ Medical emergency? Call 108 or 112, or go to the nearest emergency department.
 PAGE: Low Testosterone Testing and Treatment
 SLUG: low-testosterone
 TYPE: guide
-URL: https://androcare.in/low-testosterone/
-MARKDOWN: https://androcare.in/low-testosterone.md
+URL: https://www.androcare.in/low-testosterone/
+MARKDOWN: https://www.androcare.in/low-testosterone.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Low testosterone explained: symptoms, diagnosis with two morning blood tests, causes, treatment options, safety monitoring and when to see a doctor.
@@ -5869,8 +5869,8 @@ Chest pain, sudden leg swelling or breathlessness while on testosterone needs ur
 PAGE: Penile Implant Surgery, Hyderabad
 SLUG: penile-implants
 TYPE: guide
-URL: https://androcare.in/penile-implants/
-MARKDOWN: https://androcare.in/penile-implants.md
+URL: https://www.androcare.in/penile-implants/
+MARKDOWN: https://www.androcare.in/penile-implants.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Penile implants explained: who they suit, inflatable versus malleable devices, how surgery works, satisfaction, infection risk and device survival.
@@ -6441,8 +6441,8 @@ Fever, spreading redness or severe pain after an implant needs urgent care. Call
 PAGE: Premature and Delayed Ejaculation
 SLUG: premature-delayed-ejaculation
 TYPE: guide
-URL: https://androcare.in/premature-delayed-ejaculation/
-MARKDOWN: https://androcare.in/premature-delayed-ejaculation.md
+URL: https://www.androcare.in/premature-delayed-ejaculation/
+MARKDOWN: https://www.androcare.in/premature-delayed-ejaculation.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Premature and delayed ejaculation explained: definitions, causes, the stop-start technique, medicines, therapy and when to seek care.
@@ -6983,8 +6983,8 @@ Chest pain during sex, or an erection lasting more than 4 hours, is an emergency
 PAGE: Prostatitis and Pelvic Pain Clinic
 SLUG: prostatitis-clinic
 TYPE: guide
-URL: https://androcare.in/prostatitis-clinic/
-MARKDOWN: https://androcare.in/prostatitis-clinic.md
+URL: https://www.androcare.in/prostatitis-clinic/
+MARKDOWN: https://www.androcare.in/prostatitis-clinic.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Prostatitis explained: acute and chronic bacterial prostatitis, chronic pelvic pain syndrome, symptom scoring and treatments that work.
@@ -7503,8 +7503,8 @@ Fever with pelvic pain, or being unable to pass urine, is an emergency. Call 108
 PAGE: Puberty Clinic for Boys, Hyderabad
 SLUG: puberty-clinic
 TYPE: guide
-URL: https://androcare.in/puberty-clinic/
-MARKDOWN: https://androcare.in/puberty-clinic.md
+URL: https://www.androcare.in/puberty-clinic/
+MARKDOWN: https://www.androcare.in/puberty-clinic.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: A guide for parents and teenage boys: when puberty usually starts, early or late puberty, breast swelling, undescended or small testes.
@@ -7817,8 +7817,8 @@ Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the n
 PAGE: Semen Analysis and DNA Fragmentation
 SLUG: semen-analysis
 TYPE: guide
-URL: https://androcare.in/semen-analysis/
-MARKDOWN: https://androcare.in/semen-analysis.md
+URL: https://www.androcare.in/semen-analysis/
+MARKDOWN: https://www.androcare.in/semen-analysis.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: What a semen analysis measures, how to prepare, what WHO 2021 reference limits mean and when a sperm DNA fragmentation test helps.
@@ -8127,8 +8127,8 @@ Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the n
 PAGE: Sperm Banking and Sperm Freezing
 SLUG: sperm-banking
 TYPE: guide
-URL: https://androcare.in/sperm-banking/
-MARKDOWN: https://androcare.in/sperm-banking.md
+URL: https://www.androcare.in/sperm-banking/
+MARKDOWN: https://www.androcare.in/sperm-banking.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Sperm freezing explained: who should bank sperm, how to prepare, blood tests, freezing and storage, and how frozen sperm is used later.
@@ -8447,8 +8447,8 @@ If you are unwell during cancer treatment, follow your oncology team's emergency
 PAGE: Stapler Circumcision, Hyderabad
 SLUG: stapler-circumcision
 TYPE: guide
-URL: https://androcare.in/stapler-circumcision/
-MARKDOWN: https://androcare.in/stapler-circumcision.md
+URL: https://www.androcare.in/stapler-circumcision/
+MARKDOWN: https://www.androcare.in/stapler-circumcision.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Stapler circumcision explained: who it suits, how the device works, and how it compares with conventional circumcision for pain, time and appearance.
@@ -9025,8 +9025,8 @@ Heavy bleeding that does not stop with pressure, or being unable to pass urine, 
 PAGE: Varicocele Treatment by Microsurgery
 SLUG: varicocele-treatment
 TYPE: guide
-URL: https://androcare.in/varicocele-treatment/
-MARKDOWN: https://androcare.in/varicocele-treatment.md
+URL: https://www.androcare.in/varicocele-treatment/
+MARKDOWN: https://www.androcare.in/varicocele-treatment.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Varicocele explained: symptoms, who needs treatment, how microsurgical varicocele ligation works, results, risks and recovery.
@@ -9557,8 +9557,8 @@ Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the n
 PAGE: Hydrocele Surgery, Hyderabad
 SLUG: hydrocele-surgery
 TYPE: guide
-URL: https://androcare.in/hydrocele-surgery/
-MARKDOWN: https://androcare.in/hydrocele-surgery.md
+URL: https://www.androcare.in/hydrocele-surgery/
+MARKDOWN: https://www.androcare.in/hydrocele-surgery.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Hydrocele explained: causes, when to treat, surgery versus needle drainage, risks, recurrence and recovery. Day care in Jubilee Hills.
@@ -10155,8 +10155,8 @@ Sudden severe testicular pain is an emergency. Call 108 or 112.
 PAGE: Inguinal Hernia Surgery, Hyderabad
 SLUG: inguinal-hernia-surgery
 TYPE: guide
-URL: https://androcare.in/inguinal-hernia-surgery/
-MARKDOWN: https://androcare.in/inguinal-hernia-surgery.md
+URL: https://www.androcare.in/inguinal-hernia-surgery/
+MARKDOWN: https://www.androcare.in/inguinal-hernia-surgery.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Inguinal hernia repair explained: mesh hernioplasty by open or keyhole surgery, chronic pain and recurrence figures, and recovery.
@@ -10755,8 +10755,8 @@ A hard, painful hernia that will not go back is an emergency. Call 108 or 112.
 PAGE: Pelvic Floor Therapy and Tesla Chair
 SLUG: pelvic-floor-therapy
 TYPE: guide
-URL: https://androcare.in/pelvic-floor-therapy/
-MARKDOWN: https://androcare.in/pelvic-floor-therapy.md
+URL: https://www.androcare.in/pelvic-floor-therapy/
+MARKDOWN: https://www.androcare.in/pelvic-floor-therapy.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Pelvic floor therapy and the Tesla chair for premature ejaculation, prostatitis and pelvic pain: how it works, sessions and evidence.
@@ -11269,8 +11269,8 @@ Fever with pelvic pain, or being unable to pass urine, is an emergency. Call 108
 PAGE: PRP and P-Shot for ED, Hyderabad
 SLUG: prp-p-shot
 TYPE: guide
-URL: https://androcare.in/prp-p-shot/
-MARKDOWN: https://androcare.in/prp-p-shot.md
+URL: https://www.androcare.in/prp-p-shot/
+MARKDOWN: https://www.androcare.in/prp-p-shot.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Platelet-rich plasma (P-shot) for erectile dysfunction: preparation, the injection, what trials show, side effects and who it suits.
@@ -11781,8 +11781,8 @@ An erection lasting more than 4 hours is an emergency. Call 108 or 112.
 PAGE: Shockwave Therapy for ED, Hyderabad
 SLUG: shockwave-therapy
 TYPE: guide
-URL: https://androcare.in/shockwave-therapy/
-MARKDOWN: https://androcare.in/shockwave-therapy.md
+URL: https://www.androcare.in/shockwave-therapy/
+MARKDOWN: https://www.androcare.in/shockwave-therapy.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Low-intensity shockwave therapy for ED, Peyronie's pain and pelvic pain: how it works, evidence, sessions, and the four machines at Androcare.
@@ -12313,8 +12313,8 @@ An erection lasting more than 4 hours is an emergency. Call 108 or 112.
 PAGE: Testicular Implant Surgery, Hyderabad
 SLUG: testicular-implants
 TYPE: guide
-URL: https://androcare.in/testicular-implants/
-MARKDOWN: https://androcare.in/testicular-implants.md
+URL: https://www.androcare.in/testicular-implants/
+MARKDOWN: https://www.androcare.in/testicular-implants.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Testicular implants explained: who they suit, how size is chosen, the day-care operation, satisfaction, risks and recovery.
@@ -12827,8 +12827,8 @@ Sudden severe testicular pain is an emergency. Call 108 or 112.
 PAGE: Testicular Pain Clinic, Hyderabad
 SLUG: testicular-pain-clinic
 TYPE: guide
-URL: https://androcare.in/testicular-pain-clinic/
-MARKDOWN: https://androcare.in/testicular-pain-clinic.md
+URL: https://www.androcare.in/testicular-pain-clinic/
+MARKDOWN: https://www.androcare.in/testicular-pain-clinic.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Chronic testicular pain explained: causes, tests, the spermatic cord block and microsurgical denervation of the spermatic cord.
@@ -13369,8 +13369,8 @@ Sudden severe testicular pain is an emergency. Call 108 or 112.
 PAGE: Privacy Policy
 SLUG: privacy-policy
 TYPE: legal
-URL: https://androcare.in/privacy-policy/
-MARKDOWN: https://androcare.in/privacy-policy.md
+URL: https://www.androcare.in/privacy-policy/
+MARKDOWN: https://www.androcare.in/privacy-policy.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: How Androcare collects, uses, shares and protects your personal and health data under the Digital Personal Data Protection Act, 2023, including consent.
@@ -13587,8 +13587,8 @@ Medical emergency? Call 108 or 112, or go to the nearest emergency department.
 PAGE: Terms of Use and Medical Disclaimer
 SLUG: terms
 TYPE: legal
-URL: https://androcare.in/terms/
-MARKDOWN: https://androcare.in/terms.md
+URL: https://www.androcare.in/terms/
+MARKDOWN: https://www.androcare.in/terms.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Terms of use for the Androcare website, the medical disclaimer, emergencies, appointments and fees, consent for procedures, and the laws Androcare follows.
@@ -13767,8 +13767,8 @@ Medical emergency? Call 108 or 112, or go to the nearest emergency department.
 PAGE: Patient Rights and Responsibilities
 SLUG: patient-rights
 TYPE: legal
-URL: https://androcare.in/patient-rights/
-MARKDOWN: https://androcare.in/patient-rights.md
+URL: https://www.androcare.in/patient-rights/
+MARKDOWN: https://www.androcare.in/patient-rights.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Your rights as a patient at Androcare, Jubilee Hills: information, consent, privacy, second opinions, records, fair fees and a clear way to raise a complaint.
@@ -13908,8 +13908,8 @@ Contact options: Message on WhatsApp (wa.me/918332850090) · Call +91 83328 5009
 PAGE: Accessibility Statement
 SLUG: accessibility
 TYPE: legal
-URL: https://androcare.in/accessibility/
-MARKDOWN: https://androcare.in/accessibility.md
+URL: https://www.androcare.in/accessibility/
+MARKDOWN: https://www.androcare.in/accessibility.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: How the Androcare website and clinic in Jubilee Hills are made usable for everyone: larger text, keyboard access, screen reader support and help in Telugu.
@@ -14033,8 +14033,8 @@ Contact options: Message on WhatsApp · Call +91 83328 50090
 PAGE: Cookie Settings and Preferences
 SLUG: cookie-settings
 TYPE: legal
-URL: https://androcare.in/cookie-settings/
-MARKDOWN: https://androcare.in/cookie-settings.md
+URL: https://www.androcare.in/cookie-settings/
+MARKDOWN: https://www.androcare.in/cookie-settings.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: See what the Androcare website stores on your device, turn optional analytics on or off, and clear saved preferences. Essential storage only, unless you agree.
@@ -14160,8 +14160,8 @@ Contact options: Read the Privacy Policy · Message on WhatsApp
 PAGE: Editorial Policy and Medical Review
 SLUG: editorial-policy
 TYPE: legal
-URL: https://androcare.in/editorial-policy/
-MARKDOWN: https://androcare.in/editorial-policy.md
+URL: https://www.androcare.in/editorial-policy/
+MARKDOWN: https://www.androcare.in/editorial-policy.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: How Androcare writes, reviews and updates its health pages: medical review by Dr. G. Rahul Reddy, trusted sources and no paid content.
@@ -14279,8 +14279,8 @@ Contact options: Message on WhatsApp · Read our Terms and disclaimer
 PAGE: Patient Questions Answered by Dr. G. Rahul Reddy
 SLUG: answers
 TYPE: standard
-URL: https://androcare.in/answers/
-MARKDOWN: https://androcare.in/answers.md
+URL: https://www.androcare.in/answers/
+MARKDOWN: https://www.androcare.in/answers.md
 LAST_UPDATED: 2026-11-30
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-30
 DESCRIPTION: Plain answers from Dr. G. Rahul Reddy to the questions men ask most about fertility, sexual health, hormones, puberty and prostate care in Hyderabad.
@@ -14328,8 +14328,8 @@ Home / Answers
 PAGE: Can Low Sperm Count Be Improved With Treatment?
 SLUG: answers/low-sperm-count-treatment
 TYPE: guide
-URL: https://androcare.in/answers/low-sperm-count-treatment/
-MARKDOWN: https://androcare.in/answers/low-sperm-count-treatment.md
+URL: https://www.androcare.in/answers/low-sperm-count-treatment/
+MARKDOWN: https://www.androcare.in/answers/low-sperm-count-treatment.md
 LAST_UPDATED: 2026-11-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-01
 DESCRIPTION: Yes, low sperm count can often be improved once the cause is found. Learn the causes, tests, treatments and timelines, and when to see an andrologist.
@@ -14458,8 +14458,8 @@ If your semen report shows a low count, bring it along with any previous tests. 
 PAGE: Sperm Count Zero (Azoospermia): Can I Become a Father?
 SLUG: answers/azoospermia-can-i-become-a-father
 TYPE: guide
-URL: https://androcare.in/answers/azoospermia-can-i-become-a-father/
-MARKDOWN: https://androcare.in/answers/azoospermia-can-i-become-a-father.md
+URL: https://www.androcare.in/answers/azoospermia-can-i-become-a-father/
+MARKDOWN: https://www.androcare.in/answers/azoospermia-can-i-become-a-father.md
 LAST_UPDATED: 2026-11-02
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-02
 DESCRIPTION: A zero sperm count does not always mean you cannot be a father. Learn azoospermia types, tests, sperm retrieval and success rates from an andrologist.
@@ -14587,8 +14587,8 @@ If you have been told your sperm count is zero, bring both semen reports and any
 PAGE: Can a Man With Low Sperm Count Father a Child Without IVF?
 SLUG: answers/low-sperm-count-without-ivf
 TYPE: guide
-URL: https://androcare.in/answers/low-sperm-count-without-ivf/
-MARKDOWN: https://androcare.in/answers/low-sperm-count-without-ivf.md
+URL: https://www.androcare.in/answers/low-sperm-count-without-ivf/
+MARKDOWN: https://www.androcare.in/answers/low-sperm-count-without-ivf.md
 LAST_UPDATED: 2026-11-03
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-03
 DESCRIPTION: Many men with low sperm count father children without IVF. See which counts allow natural pregnancy or IUI, what improves the odds, and when IVF is needed.
@@ -14717,8 +14717,8 @@ If IVF has been suggested and you want a male evaluation first, Dr. G. Rahul Red
 PAGE: Poor Sperm Motility: Can I Still Have a Child Naturally?
 SLUG: answers/poor-sperm-motility-natural-pregnancy
 TYPE: guide
-URL: https://androcare.in/answers/poor-sperm-motility-natural-pregnancy/
-MARKDOWN: https://androcare.in/answers/poor-sperm-motility-natural-pregnancy.md
+URL: https://www.androcare.in/answers/poor-sperm-motility-natural-pregnancy/
+MARKDOWN: https://www.androcare.in/answers/poor-sperm-motility-natural-pregnancy.md
 LAST_UPDATED: 2026-11-04
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-04
 DESCRIPTION: Poor sperm motility does not rule out natural pregnancy. Learn what motility numbers mean, the causes, treatments, and when IUI or ICSI is advised.
@@ -14850,8 +14850,8 @@ If your report shows low motility, bring it along with any earlier reports. Dr. 
 PAGE: Sperm Retrieval Procedure: What It Is and Who Needs It
 SLUG: answers/sperm-retrieval-procedure
 TYPE: guide
-URL: https://androcare.in/answers/sperm-retrieval-procedure/
-MARKDOWN: https://androcare.in/answers/sperm-retrieval-procedure.md
+URL: https://www.androcare.in/answers/sperm-retrieval-procedure/
+MARKDOWN: https://www.androcare.in/answers/sperm-retrieval-procedure.md
 LAST_UPDATED: 2026-11-05
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-05
 DESCRIPTION: Sperm retrieval (PESA, TESA, micro-TESE) collects sperm directly for ICSI. Learn who needs it, how it is done, recovery, success rates and costs in India.
@@ -14986,8 +14986,8 @@ If sperm retrieval has been suggested, bring your semen reports, hormone tests a
 PAGE: Does Vasectomy Reversal Work? Success Rates and Recovery
 SLUG: answers/vasectomy-reversal-success
 TYPE: guide
-URL: https://androcare.in/answers/vasectomy-reversal-success/
-MARKDOWN: https://androcare.in/answers/vasectomy-reversal-success.md
+URL: https://www.androcare.in/answers/vasectomy-reversal-success/
+MARKDOWN: https://www.androcare.in/answers/vasectomy-reversal-success.md
 LAST_UPDATED: 2026-11-06
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-06
 DESCRIPTION: Vasectomy reversal restores sperm in most men and leads to pregnancy in many couples. See success rates by years since vasectomy, recovery and costs.
@@ -15116,8 +15116,8 @@ If you are considering vasectomy reversal, bring details of your vasectomy and y
 PAGE: Male Infertility Tests: What a Man Should Get Checked
 SLUG: answers/male-infertility-tests
 TYPE: guide
-URL: https://androcare.in/answers/male-infertility-tests/
-MARKDOWN: https://androcare.in/answers/male-infertility-tests.md
+URL: https://www.androcare.in/answers/male-infertility-tests/
+MARKDOWN: https://www.androcare.in/answers/male-infertility-tests.md
 LAST_UPDATED: 2026-11-07
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-07
 DESCRIPTION: When a couple cannot conceive, a man needs a semen analysis, hormone tests and an examination, plus targeted tests if needed. Here is the list and why.
@@ -15249,8 +15249,8 @@ If you and your wife have been trying without success, bring any earlier reports
 PAGE: Trying for 2 Years With No Pregnancy: Should I Get Tested?
 SLUG: answers/when-should-men-get-sperm-tested
 TYPE: guide
-URL: https://androcare.in/answers/when-should-men-get-sperm-tested/
-MARKDOWN: https://androcare.in/answers/when-should-men-get-sperm-tested.md
+URL: https://www.androcare.in/answers/when-should-men-get-sperm-tested/
+MARKDOWN: https://www.androcare.in/answers/when-should-men-get-sperm-tested.md
 LAST_UPDATED: 2026-11-08
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-08
 DESCRIPTION: Yes. After 12 months of trying, or 6 months if your wife is over 35, a man should get a semen analysis. Learn when to test, how to prepare and what next.
@@ -15387,8 +15387,8 @@ If you have been trying for a year or more, a semen test is the right place to s
 PAGE: CASA vs Regular Semen Analysis: Which Is More Accurate?
 SLUG: answers/casa-vs-regular-semen-analysis
 TYPE: guide
-URL: https://androcare.in/answers/casa-vs-regular-semen-analysis/
-MARKDOWN: https://androcare.in/answers/casa-vs-regular-semen-analysis.md
+URL: https://www.androcare.in/answers/casa-vs-regular-semen-analysis/
+MARKDOWN: https://www.androcare.in/answers/casa-vs-regular-semen-analysis.md
 LAST_UPDATED: 2026-11-09
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-09
 DESCRIPTION: CASA semen analysis measures sperm count and movement by computer, giving more precise, repeatable motility data than a manual test. Learn when it helps.
@@ -15515,8 +15515,8 @@ If you have confusing or borderline semen reports, Dr. G. Rahul Reddy at [Androc
 PAGE: Sperm Banking: Who Should Preserve Sperm and How It Works
 SLUG: answers/sperm-banking-who-needs-it
 TYPE: guide
-URL: https://androcare.in/answers/sperm-banking-who-needs-it/
-MARKDOWN: https://androcare.in/answers/sperm-banking-who-needs-it.md
+URL: https://www.androcare.in/answers/sperm-banking-who-needs-it/
+MARKDOWN: https://www.androcare.in/answers/sperm-banking-who-needs-it.md
 LAST_UPDATED: 2026-11-10
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-10
 DESCRIPTION: Sperm banking freezes sperm for later use. Learn who should consider it before cancer treatment, surgery or IVF, how it works, how long it lasts and costs.
@@ -15651,8 +15651,8 @@ If you need sperm banking, especially before cancer treatment, contact the clini
 PAGE: Andrologist vs Urologist: Which Doctor Should I See?
 SLUG: answers/andrologist-vs-urologist
 TYPE: guide
-URL: https://androcare.in/answers/andrologist-vs-urologist/
-MARKDOWN: https://androcare.in/answers/andrologist-vs-urologist.md
+URL: https://www.androcare.in/answers/andrologist-vs-urologist/
+MARKDOWN: https://www.androcare.in/answers/andrologist-vs-urologist.md
 LAST_UPDATED: 2026-11-11
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-11
 DESCRIPTION: An andrologist focuses on male fertility, sexual health and hormones; a urologist treats the whole urinary tract. Learn which to see for your problem.
@@ -15775,8 +15775,8 @@ If you are unsure which specialist you need, start with a consultation that cove
 PAGE: Does Varicocele Always Need Surgery? Treatment Options
 SLUG: answers/varicocele-surgery-or-not
 TYPE: guide
-URL: https://androcare.in/answers/varicocele-surgery-or-not/
-MARKDOWN: https://androcare.in/answers/varicocele-surgery-or-not.md
+URL: https://www.androcare.in/answers/varicocele-surgery-or-not/
+MARKDOWN: https://www.androcare.in/answers/varicocele-surgery-or-not.md
 LAST_UPDATED: 2026-11-12
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-12
 DESCRIPTION: No. Most varicoceles need no surgery. Repair is advised for infertility with abnormal semen, persistent pain or testicular shrinkage. Learn the options.
@@ -15906,8 +15906,8 @@ If you have been told you have a varicocele, Dr. G. Rahul Reddy at [Androcare's 
 PAGE: Varicocele Surgery for Fertility: Will It Help Me Conceive?
 SLUG: answers/microsurgical-varicocele-surgery-fertility
 TYPE: guide
-URL: https://androcare.in/answers/microsurgical-varicocele-surgery-fertility/
-MARKDOWN: https://androcare.in/answers/microsurgical-varicocele-surgery-fertility.md
+URL: https://www.androcare.in/answers/microsurgical-varicocele-surgery-fertility/
+MARKDOWN: https://www.androcare.in/answers/microsurgical-varicocele-surgery-fertility.md
 LAST_UPDATED: 2026-11-13
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-13
 DESCRIPTION: Microsurgical varicocele repair improves sperm in most men and raises pregnancy rates in selected couples. See who benefits, outcomes, recovery and costs.
@@ -16036,8 +16036,8 @@ If you have a varicocele and a low sperm count, Dr. G. Rahul Reddy at [Androcare
 PAGE: Enlarged Veins Around the Testicle: Is It Varicocele?
 SLUG: answers/varicocele-symptoms
 TYPE: guide
-URL: https://androcare.in/answers/varicocele-symptoms/
-MARKDOWN: https://androcare.in/answers/varicocele-symptoms.md
+URL: https://www.androcare.in/answers/varicocele-symptoms/
+MARKDOWN: https://www.androcare.in/answers/varicocele-symptoms.md
 LAST_UPDATED: 2026-11-14
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-14
 DESCRIPTION: Enlarged, twisted veins above the testicle that feel like a bag of worms are usually a varicocele. Learn the signs, grades, diagnosis and next steps.
@@ -16169,8 +16169,8 @@ If you have noticed enlarged veins around your testicle, Dr. G. Rahul Reddy at [
 PAGE: Varicocele vs Hydrocele: What Is the Difference?
 SLUG: answers/varicocele-vs-hydrocele
 TYPE: guide
-URL: https://androcare.in/answers/varicocele-vs-hydrocele/
-MARKDOWN: https://androcare.in/answers/varicocele-vs-hydrocele.md
+URL: https://www.androcare.in/answers/varicocele-vs-hydrocele/
+MARKDOWN: https://www.androcare.in/answers/varicocele-vs-hydrocele.md
 LAST_UPDATED: 2026-11-15
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-15
 DESCRIPTION: Varicocele is swollen veins above the testis; hydrocele is fluid around the testis. Compare the signs, effect on fertility, tests and treatment of each.
@@ -16300,8 +16300,8 @@ If you have scrotal swelling and are unsure whether it is a varicocele or hydroc
 PAGE: Heaviness in Scrotum After Standing: What Causes It?
 SLUG: answers/scrotal-heaviness-after-standing
 TYPE: guide
-URL: https://androcare.in/answers/scrotal-heaviness-after-standing/
-MARKDOWN: https://androcare.in/answers/scrotal-heaviness-after-standing.md
+URL: https://www.androcare.in/answers/scrotal-heaviness-after-standing/
+MARKDOWN: https://www.androcare.in/answers/scrotal-heaviness-after-standing.md
 LAST_UPDATED: 2026-11-16
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-16
 DESCRIPTION: Scrotal heaviness after long standing is most often due to a varicocele, but hydrocele, hernia and infection are other causes. Learn signs and next steps.
@@ -16431,8 +16431,8 @@ If you have persistent scrotal heaviness, Dr. G. Rahul Reddy at [Androcare in Ju
 PAGE: Is Erectile Dysfunction Permanently Curable?
 SLUG: answers/is-erectile-dysfunction-curable
 TYPE: guide
-URL: https://androcare.in/answers/is-erectile-dysfunction-curable/
-MARKDOWN: https://androcare.in/answers/is-erectile-dysfunction-curable.md
+URL: https://www.androcare.in/answers/is-erectile-dysfunction-curable/
+MARKDOWN: https://www.androcare.in/answers/is-erectile-dysfunction-curable.md
 LAST_UPDATED: 2026-11-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-17
 DESCRIPTION: Erectile dysfunction can be cured when its cause is reversible; otherwise it is controlled well with treatment. Learn causes, options and lifelong outlook.
@@ -16562,8 +16562,8 @@ If you are concerned about erection problems, a confidential consultation is the
 PAGE: Erection Problems at 30: What Could Be the Reason?
 SLUG: answers/erection-problems-at-30
 TYPE: guide
-URL: https://androcare.in/answers/erection-problems-at-30/
-MARKDOWN: https://androcare.in/answers/erection-problems-at-30.md
+URL: https://www.androcare.in/answers/erection-problems-at-30/
+MARKDOWN: https://www.androcare.in/answers/erection-problems-at-30.md
 LAST_UPDATED: 2026-11-18
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-18
 DESCRIPTION: Erection problems at 30 are common and usually treatable. Learn the main causes in young men, from anxiety and lifestyle to hormones, and the tests needed.
@@ -16704,8 +16704,8 @@ If you are in your 20s or 30s and experiencing erection problems, Dr. G. Rahul R
 PAGE: Shockwave Therapy for Erectile Dysfunction: Does It Work?
 SLUG: answers/shockwave-therapy-erectile-dysfunction
 TYPE: guide
-URL: https://androcare.in/answers/shockwave-therapy-erectile-dysfunction/
-MARKDOWN: https://androcare.in/answers/shockwave-therapy-erectile-dysfunction.md
+URL: https://www.androcare.in/answers/shockwave-therapy-erectile-dysfunction/
+MARKDOWN: https://www.androcare.in/answers/shockwave-therapy-erectile-dysfunction.md
 LAST_UPDATED: 2026-11-19
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-19
 DESCRIPTION: Low-intensity shockwave therapy can improve erections in mild to moderate vascular ED. Learn how it works, who benefits, sessions, results and costs.
@@ -16835,8 +16835,8 @@ If you want to know whether shockwave therapy suits you, Dr. G. Rahul Reddy at [
 PAGE: Penile Implant: When Is It Recommended for ED?
 SLUG: answers/penile-implant-when-recommended
 TYPE: guide
-URL: https://androcare.in/answers/penile-implant-when-recommended/
-MARKDOWN: https://androcare.in/answers/penile-implant-when-recommended.md
+URL: https://www.androcare.in/answers/penile-implant-when-recommended/
+MARKDOWN: https://www.androcare.in/answers/penile-implant-when-recommended.md
 LAST_UPDATED: 2026-11-20
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-20
 DESCRIPTION: A penile implant is recommended when ED does not respond to tablets, injections or other treatments. Learn types, results, recovery and costs in India.
@@ -16976,8 +16976,8 @@ If other ED treatments have not worked, Dr. G. Rahul Reddy and [the Androcare an
 PAGE: Penile Doppler Test: What It Is and Why It Is Done
 SLUG: answers/penile-doppler-test
 TYPE: guide
-URL: https://androcare.in/answers/penile-doppler-test/
-MARKDOWN: https://androcare.in/answers/penile-doppler-test.md
+URL: https://www.androcare.in/answers/penile-doppler-test/
+MARKDOWN: https://www.androcare.in/answers/penile-doppler-test.md
 LAST_UPDATED: 2026-11-21
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-21
 DESCRIPTION: A penile Doppler test uses ultrasound after an injection to measure blood flow during an erection. Learn why it is done, what it shows and how to prepare.
@@ -17112,8 +17112,8 @@ If tablets have not helped your erection problems, Dr. G. Rahul Reddy at [Androc
 PAGE: Premature Ejaculation in 1 to 2 Minutes: Is There Treatment?
 SLUG: answers/premature-ejaculation-treatment
 TYPE: guide
-URL: https://androcare.in/answers/premature-ejaculation-treatment/
-MARKDOWN: https://androcare.in/answers/premature-ejaculation-treatment.md
+URL: https://www.androcare.in/answers/premature-ejaculation-treatment/
+MARKDOWN: https://www.androcare.in/answers/premature-ejaculation-treatment.md
 LAST_UPDATED: 2026-11-22
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-22
 DESCRIPTION: Yes. Premature ejaculation within one to two minutes is treatable with behavioural methods, medicines, numbing agents and counselling. Learn what works.
@@ -17246,8 +17246,8 @@ If premature ejaculation is affecting your confidence or relationship, Dr. G. Ra
 PAGE: Tired With Low Interest in Sex: Is It Low Testosterone?
 SLUG: answers/low-testosterone-symptoms
 TYPE: guide
-URL: https://androcare.in/answers/low-testosterone-symptoms/
-MARKDOWN: https://androcare.in/answers/low-testosterone-symptoms.md
+URL: https://www.androcare.in/answers/low-testosterone-symptoms/
+MARKDOWN: https://www.androcare.in/answers/low-testosterone-symptoms.md
 LAST_UPDATED: 2026-11-23
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-23
 DESCRIPTION: Tiredness with low sex drive can be due to low testosterone, but thyroid, sleep, stress and diabetes cause it too. Learn the symptoms, tests and treatment.
@@ -17379,8 +17379,8 @@ If you have persistent tiredness and low libido, Dr. G. Rahul Reddy at [Androcar
 PAGE: What Is Andropause? Signs, Tests and Treatment in Men
 SLUG: answers/andropause-symptoms
 TYPE: guide
-URL: https://androcare.in/answers/andropause-symptoms/
-MARKDOWN: https://androcare.in/answers/andropause-symptoms.md
+URL: https://www.androcare.in/answers/andropause-symptoms/
+MARKDOWN: https://www.androcare.in/answers/andropause-symptoms.md
 LAST_UPDATED: 2026-11-24
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-24
 DESCRIPTION: Andropause is the gradual fall in testosterone with symptoms in some older men. Learn the signs, how it differs from normal ageing, tests and treatment.
@@ -17509,8 +17509,8 @@ If you are over 40 with symptoms that may be hormonal, Dr. G. Rahul Reddy at [An
 PAGE: Delayed Puberty in Boys: Normal Age and When to Worry
 SLUG: answers/delayed-puberty-in-boys
 TYPE: guide
-URL: https://androcare.in/answers/delayed-puberty-in-boys/
-MARKDOWN: https://androcare.in/answers/delayed-puberty-in-boys.md
+URL: https://www.androcare.in/answers/delayed-puberty-in-boys/
+MARKDOWN: https://www.androcare.in/answers/delayed-puberty-in-boys.md
 LAST_UPDATED: 2026-11-25
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-25
 DESCRIPTION: Boys usually start puberty between 9 and 14. No signs by 14 is delayed puberty and needs evaluation. Learn causes, tests, treatment and fertility outlook.
@@ -17639,8 +17639,8 @@ If you are concerned about your son's puberty, Dr. G. Rahul Reddy at [the Androc
 PAGE: Is My Enlarged Chest Fat or Gynaecomastia? How to Tell
 SLUG: answers/gynaecomastia-or-chest-fat
 TYPE: guide
-URL: https://androcare.in/answers/gynaecomastia-or-chest-fat/
-MARKDOWN: https://androcare.in/answers/gynaecomastia-or-chest-fat.md
+URL: https://www.androcare.in/answers/gynaecomastia-or-chest-fat/
+MARKDOWN: https://www.androcare.in/answers/gynaecomastia-or-chest-fat.md
 LAST_UPDATED: 2026-11-26
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-26
 DESCRIPTION: Gynaecomastia is firm gland tissue under the nipple; chest fat is soft and spread out. Learn how to tell them apart, the causes and when to get checked.
@@ -17773,8 +17773,8 @@ If you cannot tell if your chest enlargement is fat or gynaecomastia, Dr. G. Rah
 PAGE: Can Gynaecomastia Go Away Without Surgery?
 SLUG: answers/gynaecomastia-without-surgery
 TYPE: guide
-URL: https://androcare.in/answers/gynaecomastia-without-surgery/
-MARKDOWN: https://androcare.in/answers/gynaecomastia-without-surgery.md
+URL: https://www.androcare.in/answers/gynaecomastia-without-surgery/
+MARKDOWN: https://www.androcare.in/answers/gynaecomastia-without-surgery.md
 LAST_UPDATED: 2026-11-27
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-27
 DESCRIPTION: Gynaecomastia often resolves without surgery in teenagers, after stopping a causative medicine or with weight loss. Older gland usually needs surgery.
@@ -17901,8 +17901,8 @@ If you are concerned about male breast enlargement, Dr. G. Rahul Reddy at [Andro
 PAGE: Does an Enlarged Prostate Always Need Surgery? BPH Options
 SLUG: answers/enlarged-prostate-surgery-or-medicine
 TYPE: guide
-URL: https://androcare.in/answers/enlarged-prostate-surgery-or-medicine/
-MARKDOWN: https://androcare.in/answers/enlarged-prostate-surgery-or-medicine.md
+URL: https://www.androcare.in/answers/enlarged-prostate-surgery-or-medicine/
+MARKDOWN: https://www.androcare.in/answers/enlarged-prostate-surgery-or-medicine.md
 LAST_UPDATED: 2026-11-28
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-28
 DESCRIPTION: No. Most men with an enlarged prostate (BPH) do well with lifestyle change or medicines. Surgery, including laser, is for severe or complicated cases.
@@ -18044,8 +18044,8 @@ If you have urinary symptoms that may be prostate-related, Dr. G. Rahul Reddy at
 PAGE: Waking 4 to 5 Times at Night to Urinate: Enlarged Prostate?
 SLUG: answers/night-urination-enlarged-prostate
 TYPE: guide
-URL: https://androcare.in/answers/night-urination-enlarged-prostate/
-MARKDOWN: https://androcare.in/answers/night-urination-enlarged-prostate.md
+URL: https://www.androcare.in/answers/night-urination-enlarged-prostate/
+MARKDOWN: https://www.androcare.in/answers/night-urination-enlarged-prostate.md
 LAST_UPDATED: 2026-11-29
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-29
 DESCRIPTION: Waking several times at night to urinate (nocturia) is often due to an enlarged prostate, but heart, sleep, sugar and fluid habits also cause it.
@@ -18176,8 +18176,8 @@ If your father wakes frequently at night to urinate, Dr. G. Rahul Reddy at [the 
 PAGE: Blood in Urine: Is It Serious and Which Doctor Should I See?
 SLUG: answers/blood-in-urine-causes
 TYPE: guide
-URL: https://androcare.in/answers/blood-in-urine-causes/
-MARKDOWN: https://androcare.in/answers/blood-in-urine-causes.md
+URL: https://www.androcare.in/answers/blood-in-urine-causes/
+MARKDOWN: https://www.androcare.in/answers/blood-in-urine-causes.md
 LAST_UPDATED: 2026-11-30
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-11-30
 DESCRIPTION: Blood in urine always needs evaluation by a urologist. Causes range from infection and stones to prostate enlargement and bladder cancer. Learn the tests.
@@ -18305,8 +18305,8 @@ If you have noticed blood in your urine, do not wait for it to recur. Dr. G. Rah
 PAGE: Patient Guides by Dr. G. Rahul Reddy
 SLUG: patient-guides
 TYPE: standard
-URL: https://androcare.in/patient-guides/
-MARKDOWN: https://androcare.in/patient-guides.md
+URL: https://www.androcare.in/patient-guides/
+MARKDOWN: https://www.androcare.in/patient-guides.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-17
 DESCRIPTION: Plain-language patient guides on male infertility, azoospermia, conception and erectile dysfunction, reviewed by Dr. G. Rahul Reddy in Hyderabad.
@@ -18348,8 +18348,8 @@ Home / Patient guides
 PAGE: Male Infertility: Causes, Tests and Treatment
 SLUG: patient-guides/male-infertility-causes-tests-treatment
 TYPE: guide
-URL: https://androcare.in/patient-guides/male-infertility-causes-tests-treatment/
-MARKDOWN: https://androcare.in/patient-guides/male-infertility-causes-tests-treatment.md
+URL: https://www.androcare.in/patient-guides/male-infertility-causes-tests-treatment/
+MARKDOWN: https://www.androcare.in/patient-guides/male-infertility-causes-tests-treatment.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Male infertility explained: common causes, how a semen analysis and andrology check-up work, treatment options and when to see an andrologist in Hyderabad.
@@ -18611,8 +18611,8 @@ Supplements have mixed evidence, and products from unregulated sources can be un
 PAGE: Sperm DNA Fragmentation Test: When It Matters
 SLUG: patient-guides/sperm-dna-fragmentation-test
 TYPE: guide
-URL: https://androcare.in/patient-guides/sperm-dna-fragmentation-test/
-MARKDOWN: https://androcare.in/patient-guides/sperm-dna-fragmentation-test.md
+URL: https://www.androcare.in/patient-guides/sperm-dna-fragmentation-test/
+MARKDOWN: https://www.androcare.in/patient-guides/sperm-dna-fragmentation-test.md
 LAST_UPDATED: 2026-12-02
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-02
 DESCRIPTION: Sperm DNA fragmentation test explained: what it measures, when an andrologist may suggest it, what a high result can mean and what can be done next.
@@ -18732,8 +18732,8 @@ No. A high value can lower the chance of conception or raise the chance of pregn
 PAGE: Heat and Sperm Count: Laptops, Baths, Underwear
 SLUG: patient-guides/heat-and-sperm-count
 TYPE: guide
-URL: https://androcare.in/patient-guides/heat-and-sperm-count/
-MARKDOWN: https://androcare.in/patient-guides/heat-and-sperm-count.md
+URL: https://www.androcare.in/patient-guides/heat-and-sperm-count/
+MARKDOWN: https://www.androcare.in/patient-guides/heat-and-sperm-count.md
 LAST_UPDATED: 2026-12-04
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-04
 DESCRIPTION: Does heat lower sperm count? Facts and myths on laptops, hot baths, saunas, tight underwear and long sitting hours, and which habits are worth changing.
@@ -18850,8 +18850,8 @@ A varicocele is a group of enlarged veins where warm blood can pool around the t
 PAGE: Smoking, Alcohol and Vaping: Effects on Sperm
 SLUG: patient-guides/smoking-alcohol-vaping-sperm-quality
 TYPE: guide
-URL: https://androcare.in/patient-guides/smoking-alcohol-vaping-sperm-quality/
-MARKDOWN: https://androcare.in/patient-guides/smoking-alcohol-vaping-sperm-quality.md
+URL: https://www.androcare.in/patient-guides/smoking-alcohol-vaping-sperm-quality/
+MARKDOWN: https://www.androcare.in/patient-guides/smoking-alcohol-vaping-sperm-quality.md
 LAST_UPDATED: 2026-12-05
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-05
 DESCRIPTION: How smoking, alcohol and vaping can affect sperm count, movement and shape, how long recovery takes and what a man trying to conceive can change.
@@ -18963,8 +18963,8 @@ Yes. Smoking also affects female fertility, and passive smoke at home adds expos
 PAGE: Fever and Sperm Count: Can Dengue Lower It?
 SLUG: patient-guides/fever-dengue-sperm-count
 TYPE: guide
-URL: https://androcare.in/patient-guides/fever-dengue-sperm-count/
-MARKDOWN: https://androcare.in/patient-guides/fever-dengue-sperm-count.md
+URL: https://www.androcare.in/patient-guides/fever-dengue-sperm-count/
+MARKDOWN: https://www.androcare.in/patient-guides/fever-dengue-sperm-count.md
 LAST_UPDATED: 2026-12-07
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-07
 DESCRIPTION: Can fever or dengue lower sperm count? Learn why illness affects sperm, how long the effect lasts and when it makes sense to repeat a semen analysis.
@@ -19069,8 +19069,8 @@ A persistent abnormal result needs a fuller assessment, including an examination
 PAGE: Obesity, Diabetes and Sperm Quality: What to Know
 SLUG: patient-guides/obesity-diabetes-sperm-quality
 TYPE: guide
-URL: https://androcare.in/patient-guides/obesity-diabetes-sperm-quality/
-MARKDOWN: https://androcare.in/patient-guides/obesity-diabetes-sperm-quality.md
+URL: https://www.androcare.in/patient-guides/obesity-diabetes-sperm-quality/
+MARKDOWN: https://www.androcare.in/patient-guides/obesity-diabetes-sperm-quality.md
 LAST_UPDATED: 2026-12-08
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-08
 DESCRIPTION: Obesity and diabetes can affect hormones, sperm and erections. Learn how, which tests help and which gradual changes may help support male fertility.
@@ -19172,8 +19172,8 @@ Yes. Erection difficulty can be an early sign of diabetes, high blood pressure o
 PAGE: Azoospermia: Causes, Tests and Ways to Find Sperm
 SLUG: patient-guides/azoospermia-causes-tests-sperm-retrieval
 TYPE: guide
-URL: https://androcare.in/patient-guides/azoospermia-causes-tests-sperm-retrieval/
-MARKDOWN: https://androcare.in/patient-guides/azoospermia-causes-tests-sperm-retrieval.md
+URL: https://www.androcare.in/patient-guides/azoospermia-causes-tests-sperm-retrieval/
+MARKDOWN: https://www.androcare.in/patient-guides/azoospermia-causes-tests-sperm-retrieval.md
 LAST_UPDATED: 2026-12-10
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-10
 DESCRIPTION: Azoospermia means no sperm in the semen. Learn obstructive and non-obstructive types, tests and how sperm can sometimes be found with TESA or Micro-TESE.
@@ -19483,8 +19483,8 @@ Retrieval is generally day care, and recovery involves rest, mild discomfort and
 PAGE: Obstructive Azoospermia: Causes and Treatment
 SLUG: patient-guides/obstructive-azoospermia-causes
 TYPE: guide
-URL: https://androcare.in/patient-guides/obstructive-azoospermia-causes/
-MARKDOWN: https://androcare.in/patient-guides/obstructive-azoospermia-causes.md
+URL: https://www.androcare.in/patient-guides/obstructive-azoospermia-causes/
+MARKDOWN: https://www.androcare.in/patient-guides/obstructive-azoospermia-causes.md
 LAST_UPDATED: 2026-12-11
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-11
 DESCRIPTION: Obstructive azoospermia means sperm are made but blocked. Learn the causes, how a blockage is found and options such as repair or sperm retrieval.
@@ -19597,8 +19597,8 @@ Usually, because production is normal, but results depend on the case. The docto
 PAGE: Non-Obstructive Azoospermia: FSH, Testis Size, Biopsy
 SLUG: patient-guides/non-obstructive-azoospermia-fsh-testis-size
 TYPE: guide
-URL: https://androcare.in/patient-guides/non-obstructive-azoospermia-fsh-testis-size/
-MARKDOWN: https://androcare.in/patient-guides/non-obstructive-azoospermia-fsh-testis-size.md
+URL: https://www.androcare.in/patient-guides/non-obstructive-azoospermia-fsh-testis-size/
+MARKDOWN: https://www.androcare.in/patient-guides/non-obstructive-azoospermia-fsh-testis-size.md
 LAST_UPDATED: 2026-12-13
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-13
 DESCRIPTION: Raised FSH, small testes or a biopsy report in non-obstructive azoospermia: what each finding generally suggests, and why none can be read alone.
@@ -19701,8 +19701,8 @@ No. The doctor decides after the whole assessment. Some men are advised hormone 
 PAGE: Klinefelter and Y Microdeletion: Genetic Tests
 SLUG: patient-guides/klinefelter-y-chromosome-microdeletion-tests
 TYPE: guide
-URL: https://androcare.in/patient-guides/klinefelter-y-chromosome-microdeletion-tests/
-MARKDOWN: https://androcare.in/patient-guides/klinefelter-y-chromosome-microdeletion-tests.md
+URL: https://www.androcare.in/patient-guides/klinefelter-y-chromosome-microdeletion-tests/
+MARKDOWN: https://www.androcare.in/patient-guides/klinefelter-y-chromosome-microdeletion-tests.md
 LAST_UPDATED: 2026-12-14
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-14
 DESCRIPTION: Karyotype and Y-chromosome microdeletion tests explained: what they look for in male infertility, what Klinefelter syndrome means and why counselling matters.
@@ -19808,8 +19808,8 @@ They are usually advised when production is severely reduced because the results
 PAGE: Cryptozoospermia: When Only a Few Sperm Are Found
 SLUG: patient-guides/cryptozoospermia-few-sperm
 TYPE: guide
-URL: https://androcare.in/patient-guides/cryptozoospermia-few-sperm/
-MARKDOWN: https://androcare.in/patient-guides/cryptozoospermia-few-sperm.md
+URL: https://www.androcare.in/patient-guides/cryptozoospermia-few-sperm/
+MARKDOWN: https://www.androcare.in/patient-guides/cryptozoospermia-few-sperm.md
 LAST_UPDATED: 2026-12-16
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-16
 DESCRIPTION: Cryptozoospermia means very few sperm are found only after centrifugation. Learn how it differs from azoospermia, what causes it and what options exist.
@@ -19912,8 +19912,8 @@ Not always. Some men can use ejaculated sperm. A retrieval procedure may be cons
 PAGE: Sperm Retrieval Day: How to Prepare (TESA, Micro-TESE)
 SLUG: patient-guides/micro-tese-preparation-recovery
 TYPE: guide
-URL: https://androcare.in/patient-guides/micro-tese-preparation-recovery/
-MARKDOWN: https://androcare.in/patient-guides/micro-tese-preparation-recovery.md
+URL: https://www.androcare.in/patient-guides/micro-tese-preparation-recovery/
+MARKDOWN: https://www.androcare.in/patient-guides/micro-tese-preparation-recovery.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-17
 DESCRIPTION: How to prepare for TESA or Micro-TESE: tests, medicines, fasting, what to bring, how the day-care visit flows, recovery and what if no sperm are found.
@@ -20030,8 +20030,8 @@ A trusted person is advised so that you have support and a safe trip home.
 PAGE: Trying to Conceive: A Couple's Fertility Roadmap
 SLUG: patient-guides/trying-to-conceive-couple-fertility-roadmap
 TYPE: guide
-URL: https://androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap/
-MARKDOWN: https://androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap.md
+URL: https://www.androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap/
+MARKDOWN: https://www.androcare.in/patient-guides/trying-to-conceive-couple-fertility-roadmap.md
 LAST_UPDATED: 2026-12-01
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-01
 DESCRIPTION: Trying to conceive: when to see a doctor, how husband and wife are tested, and how timing, IUI, IVF and ICSI fit. Guidance from a Hyderabad andrologist.
@@ -20314,8 +20314,8 @@ No. Outcomes depend on many factors, and no treatment, test or doctor can guaran
 PAGE: Fertile Window for Conception: A Guide for Husbands
 SLUG: patient-guides/fertile-window-timing-husbands
 TYPE: guide
-URL: https://androcare.in/patient-guides/fertile-window-timing-husbands/
-MARKDOWN: https://androcare.in/patient-guides/fertile-window-timing-husbands.md
+URL: https://www.androcare.in/patient-guides/fertile-window-timing-husbands/
+MARKDOWN: https://www.androcare.in/patient-guides/fertile-window-timing-husbands.md
 LAST_UPDATED: 2026-12-02
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-02
 DESCRIPTION: The fertile window for conception explained for husbands: how ovulation timing works, how often to have intercourse and when to stop timing and get tested.
@@ -20419,8 +20419,8 @@ After about a year of regular attempts without a pregnancy, or earlier with risk
 PAGE: IUI vs IVF vs ICSI: Which Fits the Semen Result?
 SLUG: patient-guides/iui-vs-ivf-vs-icsi-semen-result
 TYPE: guide
-URL: https://androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result/
-MARKDOWN: https://androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result.md
+URL: https://www.androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result/
+MARKDOWN: https://www.androcare.in/patient-guides/iui-vs-ivf-vs-icsi-semen-result.md
 LAST_UPDATED: 2026-12-04
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-04
 DESCRIPTION: IUI, IVF and ICSI explained in plain terms, with how a semen result points toward each treatment and why the woman's assessment matters just as much.
@@ -20542,8 +20542,8 @@ ICSI is a different technique used for specific male factor situations, not a be
 PAGE: Unexplained Infertility: Male Factor Checks Explained
 SLUG: patient-guides/unexplained-infertility-male-factor
 TYPE: guide
-URL: https://androcare.in/patient-guides/unexplained-infertility-male-factor/
-MARKDOWN: https://androcare.in/patient-guides/unexplained-infertility-male-factor.md
+URL: https://www.androcare.in/patient-guides/unexplained-infertility-male-factor/
+MARKDOWN: https://www.androcare.in/patient-guides/unexplained-infertility-male-factor.md
 LAST_UPDATED: 2026-12-05
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-05
 DESCRIPTION: Unexplained infertility with normal reports: what a routine semen analysis can miss, what further male checks may help and what couples can do next.
@@ -20644,8 +20644,8 @@ It depends on the woman's age and the duration already. The couple's doctors adv
 PAGE: Male Age and Fertility: Does Father's Age Matter?
 SLUG: patient-guides/fathers-age-and-fertility
 TYPE: guide
-URL: https://androcare.in/patient-guides/fathers-age-and-fertility/
-MARKDOWN: https://androcare.in/patient-guides/fathers-age-and-fertility.md
+URL: https://www.androcare.in/patient-guides/fathers-age-and-fertility/
+MARKDOWN: https://www.androcare.in/patient-guides/fathers-age-and-fertility.md
 LAST_UPDATED: 2026-12-07
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-07
 DESCRIPTION: Does a man's age affect fertility? What research suggests about sperm quality, how it compares with a woman's age and when older men should get tested.
@@ -20746,8 +20746,8 @@ No. It is generally not suitable for men trying to conceive and can stop sperm p
 PAGE: Sperm Booster Supplements: What the Evidence Says
 SLUG: patient-guides/sperm-booster-supplements-evidence
 TYPE: guide
-URL: https://androcare.in/patient-guides/sperm-booster-supplements-evidence/
-MARKDOWN: https://androcare.in/patient-guides/sperm-booster-supplements-evidence.md
+URL: https://www.androcare.in/patient-guides/sperm-booster-supplements-evidence/
+MARKDOWN: https://www.androcare.in/patient-guides/sperm-booster-supplements-evidence.md
 LAST_UPDATED: 2026-12-08
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-08
 DESCRIPTION: Do sperm booster supplements work? What research generally shows about antioxidants and herbal products, the risks of unregulated products and safer steps.
@@ -20860,8 +20860,8 @@ Sperm take about 2.5 months to develop, so a repeat semen analysis after about t
 PAGE: Erectile Dysfunction Treatment: Causes and Options
 SLUG: patient-guides/erectile-dysfunction-causes-tests-treatment
 TYPE: guide
-URL: https://androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment/
-MARKDOWN: https://androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment.md
+URL: https://www.androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment/
+MARKDOWN: https://www.androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment.md
 LAST_UPDATED: 2026-12-10
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-10
 DESCRIPTION: Erectile dysfunction treatment explained: causes, tests, penile Doppler, tablets, shockwave and implants, and why erection problems can signal other illness.
@@ -21173,8 +21173,8 @@ When other treatments have not worked or are unsuitable. It is a surgical proced
 PAGE: ED Tablets Side Effects, Safe Use and Who Must Avoid
 SLUG: patient-guides/erection-tablets-pde5-inhibitors-safe-use
 TYPE: guide
-URL: https://androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use/
-MARKDOWN: https://androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use.md
+URL: https://www.androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use/
+MARKDOWN: https://www.androcare.in/patient-guides/erection-tablets-pde5-inhibitors-safe-use.md
 LAST_UPDATED: 2026-12-11
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-11
 DESCRIPTION: ED tablets side effects and safe use: how PDE5 inhibitors work, who must avoid them, the nitrate warning and why a doctor must check your heart first.
@@ -21283,8 +21283,8 @@ An erection lasting more than four hours is an emergency. Call 108 or 112 or go 
 PAGE: Diabetes and Erectile Dysfunction: The Link Explained
 SLUG: patient-guides/erectile-dysfunction-and-diabetes
 TYPE: guide
-URL: https://androcare.in/patient-guides/erectile-dysfunction-and-diabetes/
-MARKDOWN: https://androcare.in/patient-guides/erectile-dysfunction-and-diabetes.md
+URL: https://www.androcare.in/patient-guides/erectile-dysfunction-and-diabetes/
+MARKDOWN: https://www.androcare.in/patient-guides/erectile-dysfunction-and-diabetes.md
 LAST_UPDATED: 2026-12-13
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-13
 DESCRIPTION: How diabetes affects erections: why high blood sugar damages vessels and nerves, why ED can be the first sign of diabetes and what helps protect erections.
@@ -21399,8 +21399,8 @@ It can affect sperm quality and ejaculation. A doctor can assess both erections 
 PAGE: Erectile Dysfunction and Heart Disease: Early Warning
 SLUG: patient-guides/erectile-dysfunction-heart-disease-warning
 TYPE: guide
-URL: https://androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning/
-MARKDOWN: https://androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning.md
+URL: https://www.androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning/
+MARKDOWN: https://www.androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning.md
 LAST_UPDATED: 2026-12-14
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-14
 DESCRIPTION: Erectile dysfunction can be an early sign of heart disease. Learn why penile arteries show strain first, what checks help and when to seek urgent care.
@@ -21502,8 +21502,8 @@ Chest pain, severe breathlessness or fainting need emergency care. Call 108 or 1
 PAGE: Performance Anxiety and Erections: Mind or Body?
 SLUG: patient-guides/performance-anxiety-psychological-erectile-dysfunction
 TYPE: guide
-URL: https://androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction/
-MARKDOWN: https://androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction.md
+URL: https://www.androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction/
+MARKDOWN: https://www.androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction.md
 LAST_UPDATED: 2026-12-16
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-16
 DESCRIPTION: Performance anxiety or a physical cause? How doctors read morning erections and other clues, why both are checked and how counselling and treatment help.
@@ -21610,8 +21610,8 @@ If you wish. Many couples find it helps, and the doctor welcomes partners for al
 PAGE: Buying ED Pills Online in India: Risks to Know
 SLUG: patient-guides/buying-ed-medicines-online-risks
 TYPE: guide
-URL: https://androcare.in/patient-guides/buying-ed-medicines-online-risks/
-MARKDOWN: https://androcare.in/patient-guides/buying-ed-medicines-online-risks.md
+URL: https://www.androcare.in/patient-guides/buying-ed-medicines-online-risks/
+MARKDOWN: https://www.androcare.in/patient-guides/buying-ed-medicines-online-risks.md
 LAST_UPDATED: 2026-12-17
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-17
 DESCRIPTION: Risks of buying ED pills online in India: counterfeit and hidden drugs, dangerous heart-medicine interactions, unlicensed clinics and a safer private route.

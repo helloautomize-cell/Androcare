@@ -1,6 +1,6 @@
 ---
 title: What Is Andropause? Signs, Tests and Treatment in Men
-url: https://androcare.in/answers/andropause-symptoms/
+url: https://www.androcare.in/answers/andropause-symptoms/
 last_updated: 2026-11-24
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

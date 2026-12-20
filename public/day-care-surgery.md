@@ -1,6 +1,6 @@
 ---
 title: Circumcision and Day-care Surgery in Hyderabad | Androcare
-url: https://androcare.in/day-care-surgery/
+url: https://www.androcare.in/day-care-surgery/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

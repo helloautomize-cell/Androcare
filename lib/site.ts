@@ -3,7 +3,7 @@
 // Unknown values are left empty or undefined on purpose: never fill them with a guess.
 
 export const site = {
-  url: "https://androcare.in", // confirm the final host (www or not) before launch
+  url: "https://www.androcare.in", // canonical host; apex redirects to www
   brand: "Androcare",
   legalName: "Androcare Hospitals Private Limited",
   tradeName: "Androcare Andrology and Men's Health Institute",

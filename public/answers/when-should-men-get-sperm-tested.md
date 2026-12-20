@@ -1,6 +1,6 @@
 ---
 title: Trying for 2 Years With No Pregnancy: Should I Get Tested?
-url: https://androcare.in/answers/when-should-men-get-sperm-tested/
+url: https://www.androcare.in/answers/when-should-men-get-sperm-tested/
 last_updated: 2026-11-08
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

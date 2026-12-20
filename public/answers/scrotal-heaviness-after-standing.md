@@ -1,6 +1,6 @@
 ---
 title: Heaviness in Scrotum After Standing: What Causes It?
-url: https://androcare.in/answers/scrotal-heaviness-after-standing/
+url: https://www.androcare.in/answers/scrotal-heaviness-after-standing/
 last_updated: 2026-11-16
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

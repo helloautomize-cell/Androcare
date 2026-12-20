@@ -1,6 +1,6 @@
 ---
 title: Fertile Window for Conception: A Guide for Husbands
-url: https://androcare.in/patient-guides/fertile-window-timing-husbands/
+url: https://www.androcare.in/patient-guides/fertile-window-timing-husbands/
 last_updated: 2026-12-02
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

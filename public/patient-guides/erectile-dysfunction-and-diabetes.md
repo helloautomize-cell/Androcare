@@ -1,6 +1,6 @@
 ---
 title: Diabetes and Erectile Dysfunction: The Link Explained
-url: https://androcare.in/patient-guides/erectile-dysfunction-and-diabetes/
+url: https://www.androcare.in/patient-guides/erectile-dysfunction-and-diabetes/
 last_updated: 2026-12-13
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

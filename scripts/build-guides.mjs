@@ -17,7 +17,7 @@ if (!SOURCES.length || SOURCES.some((src) => !fs.existsSync(src))) {
 
 const SECTION = "patient-guides";
 const SECTION_LABEL = "Patient guides";
-const BASE = "https://androcare.in";
+const BASE = "https://www.androcare.in";
 const PHONE_E164 = "+918332850090";
 const PHONE_DISPLAY = "+91 83328 50090";
 const QUALIFICATIONS = "MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health";

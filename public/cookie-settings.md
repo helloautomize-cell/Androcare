@@ -1,6 +1,6 @@
 ---
 title: Cookie Settings and Preferences | Androcare
-url: https://androcare.in/cookie-settings/
+url: https://www.androcare.in/cookie-settings/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

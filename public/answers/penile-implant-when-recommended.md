@@ -1,6 +1,6 @@
 ---
 title: Penile Implant: When Is It Recommended for ED?
-url: https://androcare.in/answers/penile-implant-when-recommended/
+url: https://www.androcare.in/answers/penile-implant-when-recommended/
 last_updated: 2026-11-20
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

@@ -1,6 +1,6 @@
 ---
 title: Delayed Puberty in Boys: Normal Age and When to Worry
-url: https://androcare.in/answers/delayed-puberty-in-boys/
+url: https://www.androcare.in/answers/delayed-puberty-in-boys/
 last_updated: 2026-11-25
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

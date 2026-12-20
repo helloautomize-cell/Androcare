@@ -1,6 +1,6 @@
 ---
 title: Sperm Banking: Who Should Preserve Sperm and How It Works
-url: https://androcare.in/answers/sperm-banking-who-needs-it/
+url: https://www.androcare.in/answers/sperm-banking-who-needs-it/
 last_updated: 2026-11-10
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

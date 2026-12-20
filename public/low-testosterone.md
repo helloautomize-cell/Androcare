@@ -1,6 +1,6 @@
 ---
 title: Low Testosterone Testing and Treatment | Androcare
-url: https://androcare.in/low-testosterone/
+url: https://www.androcare.in/low-testosterone/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

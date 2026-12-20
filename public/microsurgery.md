@@ -1,6 +1,6 @@
 ---
 title: Andrology Microsurgery, Hyderabad | Androcare
-url: https://androcare.in/microsurgery/
+url: https://www.androcare.in/microsurgery/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

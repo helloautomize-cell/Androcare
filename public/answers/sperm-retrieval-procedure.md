@@ -1,6 +1,6 @@
 ---
 title: Sperm Retrieval Procedure: What It Is and Who Needs It
-url: https://androcare.in/answers/sperm-retrieval-procedure/
+url: https://www.androcare.in/answers/sperm-retrieval-procedure/
 last_updated: 2026-11-05
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

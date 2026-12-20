@@ -1,6 +1,6 @@
 ---
 title: Performance Anxiety and Erections: Mind or Body?
-url: https://androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction/
+url: https://www.androcare.in/patient-guides/performance-anxiety-psychological-erectile-dysfunction/
 last_updated: 2026-12-16
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

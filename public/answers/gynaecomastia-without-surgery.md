@@ -1,6 +1,6 @@
 ---
 title: Can Gynaecomastia Go Away Without Surgery?
-url: https://androcare.in/answers/gynaecomastia-without-surgery/
+url: https://www.androcare.in/answers/gynaecomastia-without-surgery/
 last_updated: 2026-11-27
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

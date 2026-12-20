@@ -1,6 +1,6 @@
 ---
 title: Does an Enlarged Prostate Always Need Surgery? BPH Options
-url: https://androcare.in/answers/enlarged-prostate-surgery-or-medicine/
+url: https://www.androcare.in/answers/enlarged-prostate-surgery-or-medicine/
 last_updated: 2026-11-28
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

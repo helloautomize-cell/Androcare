@@ -1,6 +1,6 @@
 ---
 title: Is Erectile Dysfunction Permanently Curable? | Androcare
-url: https://androcare.in/answers/is-erectile-dysfunction-curable/
+url: https://www.androcare.in/answers/is-erectile-dysfunction-curable/
 last_updated: 2026-11-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

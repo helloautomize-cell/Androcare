@@ -6,7 +6,7 @@ import csv, json, re, sys, html as htmlmod, urllib.request
 from pathlib import Path
 
 BASE = "http://localhost:3000"
-SITE = "https://androcare.in"
+SITE = "https://www.androcare.in"
 errors, warnings = [], []
 all_schema_ids, all_schema_refs = set(), []
 entity_variants = {}
@@ -299,7 +299,7 @@ try:
     for bot in ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "Applebot-Extended", "DuckAssistBot", "Meta-ExternalFetcher"]:
         if f"User-agent: {bot}" not in robots:
             errors.append(f"robots: missing {bot}")
-    for line in ["Sitemap: https://androcare.in/sitemap.xml", "# LLM guide: https://androcare.in/llms.txt", "# Full content: https://androcare.in/llms-full.txt"]:
+    for line in ["Sitemap: https://www.androcare.in/sitemap.xml", "# LLM guide: https://www.androcare.in/llms.txt", "# Full content: https://www.androcare.in/llms-full.txt"]:
         if line not in robots:
             errors.append(f"robots: missing {line}")
 except Exception:

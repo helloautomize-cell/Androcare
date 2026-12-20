@@ -1,6 +1,6 @@
 ---
 title: Erectile Dysfunction Treatment: Causes and Options
-url: https://androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment/
+url: https://www.androcare.in/patient-guides/erectile-dysfunction-causes-tests-treatment/
 last_updated: 2026-12-10
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

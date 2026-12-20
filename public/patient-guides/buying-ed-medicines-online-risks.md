@@ -1,6 +1,6 @@
 ---
 title: Buying ED Pills Online in India: Risks to Know
-url: https://androcare.in/patient-guides/buying-ed-medicines-online-risks/
+url: https://www.androcare.in/patient-guides/buying-ed-medicines-online-risks/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

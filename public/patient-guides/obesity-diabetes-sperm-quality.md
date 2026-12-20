@@ -1,6 +1,6 @@
 ---
 title: Obesity, Diabetes and Sperm Quality: What to Know
-url: https://androcare.in/patient-guides/obesity-diabetes-sperm-quality/
+url: https://www.androcare.in/patient-guides/obesity-diabetes-sperm-quality/
 last_updated: 2026-12-08
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

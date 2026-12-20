@@ -1,6 +1,6 @@
 ---
 title: Varicocele Treatment by Microsurgery | Androcare
-url: https://androcare.in/varicocele-treatment/
+url: https://www.androcare.in/varicocele-treatment/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

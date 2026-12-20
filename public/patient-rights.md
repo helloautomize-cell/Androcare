@@ -1,6 +1,6 @@
 ---
 title: Patient Rights and Responsibilities | Androcare
-url: https://androcare.in/patient-rights/
+url: https://www.androcare.in/patient-rights/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

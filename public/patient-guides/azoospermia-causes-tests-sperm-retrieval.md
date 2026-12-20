@@ -1,6 +1,6 @@
 ---
 title: Azoospermia: Causes, Tests and Ways to Find Sperm
-url: https://androcare.in/patient-guides/azoospermia-causes-tests-sperm-retrieval/
+url: https://www.androcare.in/patient-guides/azoospermia-causes-tests-sperm-retrieval/
 last_updated: 2026-12-10
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

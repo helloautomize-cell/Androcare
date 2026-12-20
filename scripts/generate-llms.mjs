@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const BASE = "https://androcare.in";
+const BASE = "https://www.androcare.in";
 const MEDICAL_REVIEWER = "Dr. G. Rahul Reddy";
 const MEDICAL_REVIEW_DATE = "2026-12-01";
 const rows = parseCsv(fs.readFileSync(path.join(ROOT, "docs", "seo-meta.csv"), "utf8"));
@@ -414,12 +414,12 @@ Full text of every public page in one ingestible file: [llms-full.txt](${BASE}/l
 
 ## Canonical knowledge-graph identifiers
 
-- Website: https://androcare.in/#website
-- Organization: https://androcare.in/#organization
-- Clinic / local business: https://androcare.in/#clinic
-- Physician: https://androcare.in/#dr-g-rahul-reddy
-- Andrology laboratory: https://androcare.in/#andrology-lab
-- Medical entities use stable canonical identifiers in the forms https://androcare.in/#condition-slug, https://androcare.in/#procedure-slug and https://androcare.in/#test-slug; page-level copies link back to the canonical guide for that entity.
+- Website: https://www.androcare.in/#website
+- Organization: https://www.androcare.in/#organization
+- Clinic / local business: https://www.androcare.in/#clinic
+- Physician: https://www.androcare.in/#dr-g-rahul-reddy
+- Andrology laboratory: https://www.androcare.in/#andrology-lab
+- Medical entities use stable canonical identifiers in the forms https://www.androcare.in/#condition-slug, https://www.androcare.in/#procedure-slug and https://www.androcare.in/#test-slug; page-level copies link back to the canonical guide for that entity.
 
 ## Entity boundaries and disambiguation
 

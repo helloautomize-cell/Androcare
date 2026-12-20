@@ -1,6 +1,6 @@
 ---
 title: Puberty Clinic for Boys, Hyderabad | Androcare
-url: https://androcare.in/puberty-clinic/
+url: https://www.androcare.in/puberty-clinic/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

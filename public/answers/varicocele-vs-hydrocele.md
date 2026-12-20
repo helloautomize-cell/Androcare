@@ -1,6 +1,6 @@
 ---
 title: Varicocele vs Hydrocele: What Is the Difference?
-url: https://androcare.in/answers/varicocele-vs-hydrocele/
+url: https://www.androcare.in/answers/varicocele-vs-hydrocele/
 last_updated: 2026-11-15
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

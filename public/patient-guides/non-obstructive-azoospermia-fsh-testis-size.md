@@ -1,6 +1,6 @@
 ---
 title: Non-Obstructive Azoospermia: FSH, Testis Size, Biopsy
-url: https://androcare.in/patient-guides/non-obstructive-azoospermia-fsh-testis-size/
+url: https://www.androcare.in/patient-guides/non-obstructive-azoospermia-fsh-testis-size/
 last_updated: 2026-12-13
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

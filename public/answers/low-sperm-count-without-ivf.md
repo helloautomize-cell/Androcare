@@ -1,6 +1,6 @@
 ---
 title: Can a Man With Low Sperm Count Father a Child Without IVF?
-url: https://androcare.in/answers/low-sperm-count-without-ivf/
+url: https://www.androcare.in/answers/low-sperm-count-without-ivf/
 last_updated: 2026-11-03
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

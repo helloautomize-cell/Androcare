@@ -1,6 +1,6 @@
 ---
 title: Sperm Retrieval Day: How to Prepare (TESA, Micro-TESE)
-url: https://androcare.in/patient-guides/micro-tese-preparation-recovery/
+url: https://www.androcare.in/patient-guides/micro-tese-preparation-recovery/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

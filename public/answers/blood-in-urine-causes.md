@@ -1,6 +1,6 @@
 ---
 title: Blood in Urine: Is It Serious and Which Doctor Should I See?
-url: https://androcare.in/answers/blood-in-urine-causes/
+url: https://www.androcare.in/answers/blood-in-urine-causes/
 last_updated: 2026-11-30
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

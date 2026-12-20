@@ -1,6 +1,6 @@
 ---
 title: Poor Sperm Motility: Can I Still Have a Child Naturally?
-url: https://androcare.in/answers/poor-sperm-motility-natural-pregnancy/
+url: https://www.androcare.in/answers/poor-sperm-motility-natural-pregnancy/
 last_updated: 2026-11-04
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

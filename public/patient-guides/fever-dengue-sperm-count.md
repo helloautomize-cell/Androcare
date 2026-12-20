@@ -1,6 +1,6 @@
 ---
 title: Fever and Sperm Count: Can Dengue Lower It?
-url: https://androcare.in/patient-guides/fever-dengue-sperm-count/
+url: https://www.androcare.in/patient-guides/fever-dengue-sperm-count/
 last_updated: 2026-12-07
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

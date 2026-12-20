@@ -1,6 +1,6 @@
 ---
 title: Sexual Health and ED Clinic, Hyderabad | Androcare
-url: https://androcare.in/sexual-health/
+url: https://www.androcare.in/sexual-health/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

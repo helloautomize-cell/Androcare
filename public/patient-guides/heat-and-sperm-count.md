@@ -1,6 +1,6 @@
 ---
 title: Heat and Sperm Count: Laptops, Baths, Underwear
-url: https://androcare.in/patient-guides/heat-and-sperm-count/
+url: https://www.androcare.in/patient-guides/heat-and-sperm-count/
 last_updated: 2026-12-04
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

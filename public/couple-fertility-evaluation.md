@@ -1,6 +1,6 @@
 ---
 title: Couple Fertility Evaluation in Hyderabad | Androcare
-url: https://androcare.in/couple-fertility-evaluation/
+url: https://www.androcare.in/couple-fertility-evaluation/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

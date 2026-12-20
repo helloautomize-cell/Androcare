@@ -1,6 +1,6 @@
 ---
 title: Prostatitis and Pelvic Pain Clinic | Androcare
-url: https://androcare.in/prostatitis-clinic/
+url: https://www.androcare.in/prostatitis-clinic/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

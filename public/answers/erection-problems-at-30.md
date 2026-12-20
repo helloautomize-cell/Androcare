@@ -1,6 +1,6 @@
 ---
 title: Erection Problems at 30: What Could Be the Reason?
-url: https://androcare.in/answers/erection-problems-at-30/
+url: https://www.androcare.in/answers/erection-problems-at-30/
 last_updated: 2026-11-18
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

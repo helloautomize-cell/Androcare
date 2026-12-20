@@ -1,6 +1,6 @@
 ---
 title: Male Age and Fertility: Does Father's Age Matter?
-url: https://androcare.in/patient-guides/fathers-age-and-fertility/
+url: https://www.androcare.in/patient-guides/fathers-age-and-fertility/
 last_updated: 2026-12-07
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

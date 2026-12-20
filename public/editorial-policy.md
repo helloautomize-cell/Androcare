@@ -1,6 +1,6 @@
 ---
 title: Editorial Policy and Medical Review | Androcare
-url: https://androcare.in/editorial-policy/
+url: https://www.androcare.in/editorial-policy/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

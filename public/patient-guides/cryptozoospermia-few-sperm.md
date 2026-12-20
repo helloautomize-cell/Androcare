@@ -1,6 +1,6 @@
 ---
 title: Cryptozoospermia: When Only a Few Sperm Are Found
-url: https://androcare.in/patient-guides/cryptozoospermia-few-sperm/
+url: https://www.androcare.in/patient-guides/cryptozoospermia-few-sperm/
 last_updated: 2026-12-16
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

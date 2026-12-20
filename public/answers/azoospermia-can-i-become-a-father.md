@@ -1,6 +1,6 @@
 ---
 title: Sperm Count Zero (Azoospermia): Can I Become a Father?
-url: https://androcare.in/answers/azoospermia-can-i-become-a-father/
+url: https://www.androcare.in/answers/azoospermia-can-i-become-a-father/
 last_updated: 2026-11-02
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

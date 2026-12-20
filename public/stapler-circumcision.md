@@ -1,6 +1,6 @@
 ---
 title: Stapler Circumcision, Hyderabad | Androcare
-url: https://androcare.in/stapler-circumcision/
+url: https://www.androcare.in/stapler-circumcision/
 last_updated: 2026-12-17
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

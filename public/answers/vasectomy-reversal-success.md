@@ -1,6 +1,6 @@
 ---
 title: Does Vasectomy Reversal Work? Success Rates and Recovery
-url: https://androcare.in/answers/vasectomy-reversal-success/
+url: https://www.androcare.in/answers/vasectomy-reversal-success/
 last_updated: 2026-11-06
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

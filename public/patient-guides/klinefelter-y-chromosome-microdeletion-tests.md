@@ -1,6 +1,6 @@
 ---
 title: Klinefelter and Y Microdeletion: Genetic Tests
-url: https://androcare.in/patient-guides/klinefelter-y-chromosome-microdeletion-tests/
+url: https://www.androcare.in/patient-guides/klinefelter-y-chromosome-microdeletion-tests/
 last_updated: 2026-12-14
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

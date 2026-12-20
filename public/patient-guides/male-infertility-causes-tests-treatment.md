@@ -1,6 +1,6 @@
 ---
 title: Male Infertility: Causes, Tests and Treatment | Androcare
-url: https://androcare.in/patient-guides/male-infertility-causes-tests-treatment/
+url: https://www.androcare.in/patient-guides/male-infertility-causes-tests-treatment/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

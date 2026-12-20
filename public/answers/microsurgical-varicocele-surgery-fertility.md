@@ -1,6 +1,6 @@
 ---
 title: Varicocele Surgery for Fertility: Will It Help Me Conceive?
-url: https://androcare.in/answers/microsurgical-varicocele-surgery-fertility/
+url: https://www.androcare.in/answers/microsurgical-varicocele-surgery-fertility/
 last_updated: 2026-11-13
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

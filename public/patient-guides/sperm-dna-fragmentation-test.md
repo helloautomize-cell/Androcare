@@ -1,6 +1,6 @@
 ---
 title: Sperm DNA Fragmentation Test: When It Matters | Androcare
-url: https://androcare.in/patient-guides/sperm-dna-fragmentation-test/
+url: https://www.androcare.in/patient-guides/sperm-dna-fragmentation-test/
 last_updated: 2026-12-02
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

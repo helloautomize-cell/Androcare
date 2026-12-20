@@ -1,6 +1,6 @@
 ---
 title: Accessibility Statement | Androcare
-url: https://androcare.in/accessibility/
+url: https://www.androcare.in/accessibility/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

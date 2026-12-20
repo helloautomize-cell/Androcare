@@ -1,6 +1,6 @@
 ---
 title: Enlarged Veins Around the Testicle: Is It Varicocele?
-url: https://androcare.in/answers/varicocele-symptoms/
+url: https://www.androcare.in/answers/varicocele-symptoms/
 last_updated: 2026-11-14
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

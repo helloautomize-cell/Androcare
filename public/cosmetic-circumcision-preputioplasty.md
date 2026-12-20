@@ -1,6 +1,6 @@
 ---
 title: Tight Foreskin, Preputioplasty and Circumcision | Androcare
-url: https://androcare.in/cosmetic-circumcision-preputioplasty/
+url: https://www.androcare.in/cosmetic-circumcision-preputioplasty/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

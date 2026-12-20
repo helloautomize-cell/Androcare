@@ -1,6 +1,6 @@
 ---
 title: Erectile Dysfunction and Heart Disease: Early Warning
-url: https://androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning/
+url: https://www.androcare.in/patient-guides/erectile-dysfunction-heart-disease-warning/
 last_updated: 2026-12-14
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

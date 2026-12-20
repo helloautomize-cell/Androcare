@@ -1,6 +1,6 @@
 ---
 title: Can Low Sperm Count Be Improved With Treatment? | Androcare
-url: https://androcare.in/answers/low-sperm-count-treatment/
+url: https://www.androcare.in/answers/low-sperm-count-treatment/
 last_updated: 2026-11-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

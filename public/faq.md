@@ -1,6 +1,6 @@
 ---
 title: Patient Questions and Answers | Androcare
-url: https://androcare.in/faq/
+url: https://www.androcare.in/faq/
 last_updated: 2026-12-01
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy

@@ -1,6 +1,6 @@
 ---
 title: Sperm Booster Supplements: What the Evidence Says
-url: https://androcare.in/patient-guides/sperm-booster-supplements-evidence/
+url: https://www.androcare.in/patient-guides/sperm-booster-supplements-evidence/
 last_updated: 2026-12-08
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
