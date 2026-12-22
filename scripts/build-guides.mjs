@@ -4,12 +4,17 @@
 // Emits content/pages/patient-guides/*. html/css/js/jsonld, the section index
 // content/pages/patient-guides.*, public/patient-guides/*.md and appends rows to
 // docs/seo-meta.csv. Routes, nav and sitemap are edited by hand.
+//
+// Add one later batch without rewriting published pages:
+//   node scripts/build-guides.mjs --append <batch-3-md-path>
+// This writes only that batch and extends the existing index and seo-meta.csv.
 
 import fs from "node:fs";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const SOURCES = process.argv.slice(2);
+const APPEND = process.argv.includes("--append");
+const SOURCES = process.argv.slice(2).filter((a) => a !== "--append");
 if (!SOURCES.length || SOURCES.some((src) => !fs.existsSync(src))) {
   console.error("usage: node scripts/build-guides.mjs <batch-1-md-path> [batch-2-md-path ...]");
   process.exit(1);
@@ -42,7 +47,23 @@ const PUBLISH_DATES = {
   A11: "2026-12-16",
   A12: "2026-12-17",
 };
-const INDEX_DATE = PUBLISH_DATES.A12;
+const BATCH_THREE_DATES = {
+  A01: "2026-12-01",
+  A02: "2026-12-03",
+  A03: "2026-12-05",
+  A04: "2026-12-07",
+  A05: "2026-12-09",
+  A06: "2026-12-11",
+  A07: "2026-12-12",
+  A08: "2026-12-14",
+  A09: "2026-12-16",
+  A10: "2026-12-18",
+  A11: "2026-12-20",
+  A12: "2026-12-22",
+};
+// Batch 3 was approved on this date, so its review date is not backdated with the publish date.
+const BATCH_THREE_REVIEWED = "2026-12-22";
+const INDEX_DATE = APPEND ? BATCH_THREE_REVIEWED : PUBLISH_DATES.A12;
 
 // Per-article presentation metadata, keyed by article number.
 const ARTICLES = {
@@ -75,7 +96,23 @@ const BATCH_ONE_ARTICLES = {
   A12: { cluster: "Azoospermia", icon: "cal", crumb: "Sperm retrieval preparation" },
 };
 
+const BATCH_THREE_ARTICLES = {
+  A01: { cluster: "Ejaculation and desire", icon: "timer-control", crumb: "Ejaculation problems", pillar: true },
+  A02: { cluster: "Ejaculation and desire", icon: "clock", crumb: "Delayed ejaculation" },
+  A03: { cluster: "Ejaculation and desire", icon: "route", crumb: "Retrograde ejaculation" },
+  A04: { cluster: "Ejaculation and desire", icon: "hormone-low", crumb: "Low sex drive" },
+  A05: { cluster: "Ejaculation and desire", icon: "pelvic-shield", crumb: "Painful ejaculation" },
+  A06: { cluster: "Ejaculation and desire", icon: "drop", crumb: "Blood in semen" },
+  A07: { cluster: "Peyronie's and penile health", icon: "shockwave", crumb: "Peyronie's disease", pillar: true },
+  A08: { cluster: "Peyronie's and penile health", icon: "doppler-scan", crumb: "Curved erection" },
+  A09: { cluster: "Peyronie's and penile health", icon: "zap", crumb: "Penile fracture" },
+  A10: { cluster: "Peyronie's and penile health", icon: "act", crumb: "Priapism" },
+  A11: { cluster: "Peyronie's and penile health", icon: "eye", crumb: "Penile rash and bumps" },
+  A12: { cluster: "Peyronie's and penile health", icon: "chat", crumb: "Penis size worries" },
+};
+
 function articleMeta(batch, id) {
+  if (batch === "3") return BATCH_THREE_ARTICLES[id];
   if (batch === "1") return BATCH_ONE_ARTICLES[id];
   if (batch === "2") return ARTICLES[id];
   return undefined;
@@ -83,6 +120,8 @@ function articleMeta(batch, id) {
 
 // Service guide each cluster points to for the last related card.
 const CLUSTER_HUB = {
+  "Ejaculation and desire": ["/premature-delayed-ejaculation/", "Ejaculation care", "timer-control"],
+  "Peyronie's and penile health": ["/sexual-health/", "Sexual health care", "heart"],
   "Male infertility": ["/male-infertility/", "Male infertility care", "flask"],
   "Azoospermia": ["/azoospermia-sperm-retrieval/", "Azoospermia and sperm retrieval", "sperm-retrieval"],
   "Trying to conceive": ["/couple-fertility-evaluation/", "Couple fertility evaluation", "couple-eval"],
@@ -90,6 +129,8 @@ const CLUSTER_HUB = {
 };
 
 const CLUSTER_HEADS = {
+  "Ejaculation and desire": ["Ejaculation and desire", "Timing, pain, semen changes and low drive."],
+  "Peyronie's and penile health": ["Peyronie's and penile health", "Curves, emergencies, skin changes and size."],
   "Male infertility": ["Male infertility", "Causes, tests and treatment options."],
   "Azoospermia": ["Azoospermia", "Zero sperm count, explained step by step."],
   "Trying to conceive": ["Trying to conceive", "From timing to ICSI, step by step."],
@@ -301,9 +342,12 @@ for (const ch of doc.chunks) {
   const id = ch.id;
   const meta = articleMeta(doc.batch, id);
   if (!meta) throw new Error(`No presentation metadata configured for batch ${doc.batch} ${id}`);
-  const { slug, titleTag, metaDesc } = doc.seo[id];
-  const date = PUBLISH_DATES[id];
+  const { slug, metaDesc } = doc.seo[id];
+  let { titleTag } = doc.seo[id];
+  if (doc.batch === "3" && !titleTag.endsWith("| Androcare")) titleTag += " | Androcare";
+  const date = doc.batch === "3" ? BATCH_THREE_DATES[id] : PUBLISH_DATES[id];
   const dateStr = monthName(date);
+  const reviewed = doc.batch === "3" ? BATCH_THREE_REVIEWED : date;
   guideSlugs.push(slug);
 
   for (const re of BANNED) {
@@ -395,7 +439,7 @@ for (const ch of doc.chunks) {
   const hub = CLUSTER_HUB[meta.cluster] ?? ["/", "Androcare", "building"];
   const hubCard = `<a class="fh-rc sp-up" href="${hub[0]}">${ic(hub[2])}<b>${hub[1]} at Androcare</b><span>Service guide</span><em>Read the guide ${ic("arrow")}</em></a>`;
 
-  const html = `<main id="top" class="sp"><section class="sp-hero sx-hero"><div class="wrap sp-hero-in"><div class="sp-hero-copy"><nav class="fh-crumb sp-up" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/${SECTION}/">${SECTION_LABEL}</a><span>/</span><b>${esc(meta.crumb)}</b></nav><span class="sp-kick sp-up">${ic(meta.icon)}${esc(meta.cluster)} · patient guide</span><h1 class="sp-h1"><span class="sp-rv"><span>${inline(h1)}</span></span></h1><p class="sp-dek sp-up">${inline(quickPara)}<br><span class="sx-upd">${ic("clock")}Published ${dateStr} · Last medically reviewed ${dateStr}</span></p><div class="sp-acts sp-up"><a class="btn btn-c" href="#detail">Read the full guide <span class="o">${ic("arrow")}</span></a></div></div><div class="sx-vis sp-up">${art(meta.icon)}</div></div></section>
+  const html = `<main id="top" class="sp"><section class="sp-hero sx-hero"><div class="wrap sp-hero-in"><div class="sp-hero-copy"><nav class="fh-crumb sp-up" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/${SECTION}/">${SECTION_LABEL}</a><span>/</span><b>${esc(meta.crumb)}</b></nav><span class="sp-kick sp-up">${ic(meta.icon)}${esc(meta.cluster)} · patient guide</span><h1 class="sp-h1"><span class="sp-rv"><span>${inline(h1)}</span></span></h1><p class="sp-dek sp-up">${inline(quickPara)}<br><span class="sx-upd">${ic("clock")}Published ${dateStr} · Last medically reviewed ${monthName(reviewed)}</span></p><div class="sp-acts sp-up"><a class="btn btn-c" href="#detail">Read the full guide <span class="o">${ic("arrow")}</span></a></div></div><div class="sx-vis sp-up">${art(meta.icon)}</div></div></section>
 <section class="pad sp-sec sp-mist" id="summary"><div class="wrap"><div class="sp-head sp-up"><span class="eb"><span class="b"></span>In 60 seconds</span><h2 class="sp-h2">Key points, <span class="sp-ac">at a glance.</span></h2></div><div class="sx-grid" style="--c:${Math.min(4, keyPoints.length)}">${cards}</div></div></section>
 <section class="pad sp-sec" id="detail"><div class="wrap sx-legal"><nav class="sx-toc" aria-label="Contents"><b>Contents</b>${toc.join("")}<a href="#questions"><span>Q</span>Questions</a></nav><div class="sx-art2">${introBlocks}${docSecs.join("")}</div></div></section>
 <section class="pad sp-sec sp-mist" id="questions"><div class="wrap"><div class="sp-head sp-up"><span class="eb"><span class="b"></span>Questions</span><h2 class="sp-h2">What patients <span class="sp-ac">usually ask.</span></h2></div><div class="fh-qs sp-up">${faqHtml}</div><p class="srcnote sp-up">This page is for general information and does not replace a consultation with a qualified doctor.</p><div class="sx-review sp-up"><span class="p5"><picture><source srcset="/images/doctors/dr-g-rahul-reddy-avatar.webp" type="image/webp"><img src="/images/doctors/dr-g-rahul-reddy-avatar.jpg" alt="Dr. G. Rahul Reddy" width="800" height="800" loading="lazy" decoding="async"></picture></span><p>${REVIEWER_LINE}</p></div><div class="sx-note sp-up">${ic("shield")}<p>These guides are general information, not advice for your own case. A diagnosis needs a consultation. Read the <a href="/terms/#disclaimer">medical disclaimer</a>.</p></div></div></section>
@@ -431,7 +475,7 @@ for (const ch of doc.chunks) {
       {
         "@type": "MedicalWebPage", "@id": `${pageUrl}#webpage`, url: pageUrl, name: h1, description: metaDesc, inLanguage: "en-IN",
         isPartOf: { "@id": `${BASE}/#website` }, publisher: { "@id": `${BASE}/#organization` },
-        datePublished: date, dateModified: date, lastReviewed: date,
+        datePublished: date, dateModified: reviewed, lastReviewed: reviewed,
         breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
         about: [{ "@id": `${pageUrl}#entity-1` }], mainEntity: { "@id": `${pageUrl}#entity-1` },
         audience: { "@type": "MedicalAudience", audienceType: "Patient" },
@@ -468,10 +512,10 @@ for (const ch of doc.chunks) {
   const mirrorMd = `---
 title: ${titleTag}
 url: ${pageUrl}
-last_updated: ${date}
+last_updated: ${reviewed}
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: ${date}
+medical_review_date: ${reviewed}
 ---
 
 Home / ${SECTION_LABEL} / ${meta.crumb}
@@ -495,9 +539,9 @@ ${cleaned}
 }
 
 // ---------- section index page ----------
-{
+function renderSections(cardList) {
   const clusters = {};
-  for (const c of indexCards) (clusters[c.cluster] ??= []).push(c);
+  for (const c of cardList) (clusters[c.cluster] ??= []).push(c);
   const sections = Object.entries(clusters)
     .map(([cluster, cards]) => {
       const [eb, h2] = CLUSTER_HEADS[cluster] ?? [cluster, cluster + "."];
@@ -512,6 +556,49 @@ ${cleaned}
       return `<section class="pad sp-sec" id="${id}"><div class="wrap"><div class="sp-head sp-up"><span class="eb"><span class="b"></span>${esc(eb)}</span><h2 class="sp-h2">${esc(h2.replace(/\.$/, ""))}<span class="sp-ac">.</span></h2></div><div class="fh-rel-grid">${grid}</div></div></section>`;
     })
     .join("\n");
+  return { clusters, sections };
+}
+
+// Extends the published index in place with the new batch.
+function appendToIndex() {
+  const htmlPath = path.join(ROOT, `content/pages/${SECTION}.html`);
+  const ldPath = path.join(ROOT, `content/pages/${SECTION}.jsonld`);
+  const mdPath = path.join(ROOT, "public", `${SECTION}.md`);
+  let html = fs.readFileSync(htmlPath, "utf8");
+  if (indexCards.some((c) => html.includes(`/${SECTION}/${c.slug}/`))) return;
+  const { sections } = renderSections(indexCards);
+  const published = new Set([...html.matchAll(new RegExp(`href="/${SECTION}/([a-z0-9-]+)/"`, "g"))].map((m) => m[1])).size;
+  const total = published + indexCards.length;
+  const oldTopics = "male infertility, azoospermia, trying to conceive and erectile dysfunction";
+  const newTopics = "male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation problems and penile health";
+  const retitle = (text) => text
+    .replace(`${published} in-depth patient guides`, `${total} in-depth patient guides`)
+    .replaceAll(oldTopics, newTopics);
+
+  html = retitle(html)
+    .replace(/Updated \d{1,2} [A-Z][a-z]+ \d{4}/, `Updated ${monthName(INDEX_DATE)}`)
+    .replace('<section class="pad dark fh-cta" id="book">', () => `${sections}\n<section class="pad dark fh-cta" id="book">`);
+  fs.writeFileSync(htmlPath, html, "utf8");
+
+  const ld = JSON.parse(fs.readFileSync(ldPath, "utf8"));
+  const page = ld["@graph"].find((n) => n["@type"] === "CollectionPage");
+  page.description = page.description.replace(oldTopics, newTopics);
+  page.dateModified = page.lastReviewed = INDEX_DATE;
+  const items = page.mainEntity.itemListElement;
+  for (const c of indexCards) {
+    items.push({ "@type": "ListItem", position: items.length + 1, name: c.h1, url: `${BASE}/${SECTION}/${c.slug}/` });
+  }
+  fs.writeFileSync(ldPath, JSON.stringify(ld), "utf8");
+
+  const md = retitle(fs.readFileSync(mdPath, "utf8"))
+    .replace(/^(last_updated|medical_review_date): .*$/gm, `$1: ${INDEX_DATE}`)
+    .trimEnd();
+  fs.writeFileSync(mdPath, `${md}\n${indexCards.map((c) => `- [${c.h1}](/${SECTION}/${c.slug}/)`).join("\n")}\n`, "utf8");
+}
+
+if (APPEND) appendToIndex();
+else {
+  const { clusters, sections } = renderSections(indexCards);
 
   const indexHtml = `<main id="top" class="sp"><section class="sp-hero sx-hero"><div class="wrap sp-hero-in"><div class="sp-hero-copy"><nav class="fh-crumb sp-up" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>${SECTION_LABEL}</b></nav><span class="sp-kick sp-up">${ic("file")}Patient guides</span><h1 class="sp-h1"><span class="sp-rv"><span>Men's fertility and sexual health,</span></span><span class="sp-ac sp-rv"><span>explained step by step.</span></span></h1><p class="sp-dek sp-up">${articleCount} in-depth patient guides on male infertility, azoospermia, trying to conceive and erectile dysfunction, written in plain language and medically reviewed by Dr. G. Rahul Reddy. Published through December 2026.<br><span class="sx-upd">${ic("clock")}Updated ${monthName(INDEX_DATE)}</span></p><div class="sp-acts sp-up"><a class="btn btn-c" href="#c-${slugify(Object.keys(clusters)[0] ?? "")}">Browse the guides <span class="o">${ic("arrow")}</span></a></div></div><div class="sx-vis sp-up">${art("file")}</div></div></section>
 ${sections}
@@ -609,11 +696,20 @@ ${indexCards.map((c) => `- [${c.h1}](/${SECTION}/${c.slug}/)`).join("\n")}
     ].join(",");
   });
   const firstGuideAt = lines.findIndex((l, i) => i > 0 && /^patient-guides[,/]/.test(l));
-  const withoutGuides = lines.filter((l, i) => i === 0 || !/^patient-guides[,/]/.test(l));
-  const beforeCount = firstGuideAt === -1 ? withoutGuides.length : firstGuideAt;
+  const added = new Set(metaRows.map((r) => r.slug));
+  const withoutGuides = lines.filter((l, i) => i === 0 || (APPEND ? !added.has(l.split(",")[0]) : !/^patient-guides[,/]/.test(l)));
+  let beforeCount = firstGuideAt === -1 ? withoutGuides.length : firstGuideAt;
+  if (APPEND) beforeCount = withoutGuides.findLastIndex((l) => /^patient-guides[,/]/.test(l)) + 1 || withoutGuides.length;
+  if (APPEND) {
+    const at = withoutGuides.findIndex((l) => l.startsWith(`${SECTION},`));
+    if (at !== -1) {
+      const desc = "Plain-language patient guides on male fertility, erections, ejaculation and penile health, reviewed by Dr. G. Rahul Reddy in Hyderabad.";
+      withoutGuides[at] = withoutGuides[at].replace(/"Plain-language[^"]*",\d+/, `"${desc}",${desc.length}`);
+    }
+  }
   const merged = [...withoutGuides.slice(0, beforeCount), ...rows, ...withoutGuides.slice(beforeCount)];
   fs.writeFileSync(csvPath, merged.join("\n") + "\n", "utf8");
 }
 
-console.log(`wrote ${articleCount} guide pages + index`);
+console.log(`wrote ${articleCount} guide pages ${APPEND ? "and extended the index" : "+ index"}`);
 for (const w of warnings) console.log("WARN:", w);

@@ -1,17 +1,17 @@
 ---
 title: Patient Guides by Dr. G. Rahul Reddy | Androcare
 url: https://www.androcare.in/patient-guides/
-last_updated: 2026-12-17
+last_updated: 2026-12-22
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-17
+medical_review_date: 2026-12-22
 ---
 
 Home / Patient guides
 
 # Men's fertility and sexual health, explained step by step.
 
-24 in-depth patient guides on male infertility, azoospermia, trying to conceive and erectile dysfunction, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
+36 in-depth patient guides on male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation problems and penile health, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
 
 - [Male Infertility: Causes, Tests and Treatment Options](/patient-guides/male-infertility-causes-tests-treatment/)
 - [Sperm DNA Fragmentation Test: What It Shows and When It Matters](/patient-guides/sperm-dna-fragmentation-test/)
@@ -37,3 +37,15 @@ Home / Patient guides
 - [Erection Problems as an Early Warning of Heart Disease](/patient-guides/erectile-dysfunction-heart-disease-warning/)
 - [Performance Anxiety and Morning Erections: Is It in the Mind or the Body?](/patient-guides/performance-anxiety-psychological-erectile-dysfunction/)
 - [Buying ED Medicines Online: Fake Pills, Unlicensed Clinics and the Risks of Self-Treatment](/patient-guides/buying-ed-medicines-online-risks/)
+- [Ejaculation Problems in Men: Early, Delayed, Painful, Absent or Low Sexual Desire](/patient-guides/ejaculation-and-sexual-desire-problems-in-men/)
+- [Delayed Ejaculation: Causes (Medicines, Nerves, Anxiety) and Treatment](/patient-guides/delayed-ejaculation-causes-treatment/)
+- [Retrograde Ejaculation and Dry Orgasm: When Semen Flows Into the Bladder](/patient-guides/retrograde-ejaculation-dry-orgasm/)
+- [Low Sex Drive in Men: Hormones, Mood, Medicines and Relationship Causes](/patient-guides/low-sex-drive-in-men-causes/)
+- [Pain During or After Ejaculation: Causes and When to Check the Prostate](/patient-guides/painful-ejaculation-causes/)
+- [Blood in Semen (Haematospermia): Is It Serious?](/patient-guides/blood-in-semen-haematospermia/)
+- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
+- [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
+- [Penile Fracture: Emergency Signs and Why Same-Day Care Matters](/patient-guides/penile-fracture-emergency-signs/)
+- [Painful or Prolonged Erection (Priapism): Why It Is an Emergency](/patient-guides/priapism-prolonged-erection-emergency/)
+- [Lumps, Spots and Rashes on the Penis: Harmless Variants vs Conditions to Check](/patient-guides/penile-lumps-spots-rashes-causes/)
+- [Worried About Penis Size? What Is Normal and When Counselling Helps](/patient-guides/normal-penis-size-worry-counselling/)

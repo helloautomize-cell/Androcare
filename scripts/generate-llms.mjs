@@ -66,6 +66,18 @@ const GUIDE_SLUGS = [
   "erectile-dysfunction-heart-disease-warning",
   "performance-anxiety-psychological-erectile-dysfunction",
   "buying-ed-medicines-online-risks",
+  "ejaculation-and-sexual-desire-problems-in-men",
+  "delayed-ejaculation-causes-treatment",
+  "retrograde-ejaculation-dry-orgasm",
+  "low-sex-drive-in-men-causes",
+  "painful-ejaculation-causes",
+  "blood-in-semen-haematospermia",
+  "peyronies-disease-penile-curvature-treatment",
+  "curved-erection-normal-or-peyronies",
+  "penile-fracture-emergency-signs",
+  "priapism-prolonged-erection-emergency",
+  "penile-lumps-spots-rashes-causes",
+  "normal-penis-size-worry-counselling",
 ];
 
 const ORDER = [
