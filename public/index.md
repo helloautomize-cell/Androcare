@@ -21,7 +21,7 @@ Book on WhatsApp +91 83328 50090
 
 Since 2014 Jubilee Hills, Hyderabad
 
-Excellence in Andrology ServicesWorldwide Achievers Healthcare Excellence Awards, 2015
+Best Andrologist AwardWorldwide Achievers Healthcare Excellence Awards, 2015
 
 DNB, Fellowship in Andrology & Men's Health TSMC Reg. No. 58330
 
@@ -265,7 +265,7 @@ TSMC Reg. No. 58330 Telangana State Medical Council
 
 Moments of recognition
 
-01 / 04 Excellence in Andrology Services Worldwide Achievers Healthcare Excellence Awards, 2015
+01 / 04 Best Andrologist Award Worldwide Achievers Healthcare Excellence Awards, 2015
 
 All 15 honours
 
