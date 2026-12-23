@@ -504,7 +504,7 @@ for (const pg of pages) {
       {
         "@type": ["Physician", "Person"], "@id": `${BASE}/#dr-g-rahul-reddy`, name: "Dr. G. Rahul Reddy", honorificPrefix: "Dr.", honorificSuffix: QUALIFICATIONS,
         jobTitle: "Consultant Microsurgical Andrologist", url: `${BASE}/dr-rahul-reddy/`, image: `${BASE}/images/doctors/dr-g-rahul-reddy-portrait.jpg`,
-        medicalSpecialty: "Urologic", worksFor: { "@id": `${BASE}/#clinic` },
+        worksFor: { "@id": `${BASE}/#clinic` },
         address: { "@type": "PostalAddress", streetAddress: STREET_ADDRESS, addressLocality: "Hyderabad", addressRegion: "Telangana", postalCode: "500033", addressCountry: "IN" },
         telephone: PHONE_E164,
       },
@@ -607,7 +607,7 @@ ${sections}
       {
         "@type": ["Physician", "Person"], "@id": `${BASE}/#dr-g-rahul-reddy`, name: "Dr. G. Rahul Reddy", honorificPrefix: "Dr.", honorificSuffix: QUALIFICATIONS,
         jobTitle: "Consultant Microsurgical Andrologist", url: `${BASE}/dr-rahul-reddy/`, image: `${BASE}/images/doctors/dr-g-rahul-reddy-portrait.jpg`,
-        medicalSpecialty: "Urologic", worksFor: { "@id": `${BASE}/#clinic` },
+        worksFor: { "@id": `${BASE}/#clinic` },
         address: { "@type": "PostalAddress", streetAddress: STREET_ADDRESS, addressLocality: "Hyderabad", addressRegion: "Telangana", postalCode: "500033", addressCountry: "IN" },
         telephone: PHONE_E164,
       },

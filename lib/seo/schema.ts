@@ -583,7 +583,6 @@ export function physicianNode(): JsonObject {
     jobTitle: site.person[0].title,
     url: abs("/dr-rahul-reddy/"),
     image: abs("/images/doctors/dr-g-rahul-reddy-hero.webp"),
-    medicalSpecialty: "https://schema.org/Urologic",
     worksFor: ref(IDS.clinic),
     workLocation: ref(IDS.clinic),
     address,

@@ -696,7 +696,7 @@ Many men put off seeing a doctor about fertility, erections or a lump in the scr
 
 He studied medicine at MR Medical College in Gulbarga, then trained as a surgeon, completing his MS in General Surgery at Rajah Muthiah Medical College in Chidambaram. A DNB came next, at Apollo Hospitals, Jubilee Hills, where he received the Apollo Group's award for the best junior surgeon in 2010 to 2011. He then completed a Fellowship in Andrology and Men's Health through the Rajiv Gandhi University of Health Sciences, Bangalore.
 
-Andrology is the branch of medicine devoted to the male reproductive and sexual system. It sits between urology, endocrinology and fertility medicine, and it needs both fine surgical skill and patience in conversation. Dr. Rahul has also taught surgery, serving as a Professor of General Surgery at GEMS Medical College, Srikakulam.
+Andrology is the branch of medicine devoted to the male reproductive and sexual system. It draws on surgery, hormone medicine and fertility care, and it needs both fine surgical skill and patience in conversation. Dr. Rahul has also taught surgery, serving as a Professor of General Surgery at GEMS Medical College, Srikakulam.
 
 In 2014 he founded Androcare in Jubilee Hills, so that men could find every andrology service in one place: the consultation, the tests, the andrology lab, and day-care microsurgery. He sees patients himself, performs the procedures himself, and follows each man through to the result.
 
@@ -746,7 +746,7 @@ Training
 
 ## Four qualifications, one direction.
 
-Medicine, then surgery, then urology, then andrology: each stage narrowed the focus towards the health of men. Scroll to follow the line.
+Medicine, then general surgery, then specialist surgical training, then andrology: each stage narrowed the focus towards the health of men. Scroll to follow the line.
 
 2002MBBS 2007MS, General Surgery 2010DNB 2013Fellowship, Andrology
 
@@ -776,9 +776,9 @@ Surgical technique Wound care
 
 Apollo Hospitals, Jubilee Hills
 
-Specialist training in the kidneys, bladder, prostate and male genital organs. Registered with the Telangana State Medical Council, Reg. No. 58330.
+Three years of specialist surgical training at Apollo Hospitals, Hyderabad. Registered with the Telangana State Medical Council, Reg. No. 58330.
 
-Urology Endoscopy TSMC 58330
+Surgery Endoscopy TSMC 58330
 
 2010 to 2011
 
@@ -786,7 +786,7 @@ Urology Endoscopy TSMC 58330
 
 Apollo Group
 
-Recognition from his training hospital at the end of his urology residency, and the first of the honours listed further down this page.
+Recognition from his training hospital at the end of his DNB training, and the first of the honours listed further down this page.
 
 First award
 
@@ -23538,5 +23538,5 @@ Yes. Counselling for body image and anxiety has good evidence and helps many men
 
 ==============================================================================
 END OF COMPLETE MACHINE-READABLE CONTENT
-Generated: 2026-12-22
+Generated: 2026-12-23
 ==============================================================================
