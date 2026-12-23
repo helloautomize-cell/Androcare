@@ -727,7 +727,7 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/images/doctors/dr-rahul-whatsapp.jpg"
-                  alt="Dr. G. Rahul Reddy at the clinic reception holding a phone"
+                  alt="Dr. G. Rahul Reddy in front of his awards wall at Androcare"
                   width="1122"
                   height="1402"
                   loading="lazy"

@@ -11,23 +11,23 @@ const scene = (base: string, w: number, h: number, alt: string): PlacedImg => ({
 export const treatmentImages: Record<string, { hero?: PlacedImg; sections?: Record<string, PlacedImg> }> = {
   "semen-analysis": {
     hero: scene("andrology-lab-bench", 1672, 941, "Andrology lab bench with a microscope and sperm analysis screen"),
-    sections: { procedure: doc("dr-rahul-lab", 1536, 1024, "Dr. G. Rahul Reddy examining a sample under a laboratory microscope in the andrology lab") },
+    sections: { procedure: doc("dr-rahul-lab", 1536, 1024, "Dr. G. Rahul Reddy, andrologist at Androcare, in surgical scrubs") },
   },
   "couple-fertility-evaluation": {
-    hero: doc("dr-rahul-couple", 1672, 941, "Dr. G. Rahul Reddy explaining fertility test results to a couple"),
+    hero: doc("dr-rahul-couple", 1672, 941, "Dr. G. Rahul Reddy receiving the Worldwide Achievers Healthcare award in 2015"),
     sections: { procedure: scene("couple-consultation", 1672, 941, "A couple in a fertility consultation") },
   },
   "stapler-circumcision": {
     hero: scene("day-care-theatre", 1670, 942, "Day-care operating theatre"),
     sections: {
-      procedure: doc("dr-rahul-daycare", 1536, 1024, "Dr. G. Rahul Reddy in surgical scrubs in the day-care ward"),
+      procedure: doc("dr-rahul-daycare", 1536, 1024, "Dr. G. Rahul Reddy in surgical scrubs with a stethoscope"),
       what: scene("stapler-device", 1670, 942, "A sterile single-use circumcision stapler device in its packaging"),
     },
   },
   "sperm-banking": { hero: scene("sperm-freezing-tank", 1672, 941, "Liquid nitrogen tank used to freeze and store sperm") },
   "puberty-clinic": { hero: scene("father-and-son-waiting", 1670, 942, "A father and his teenage son in the clinic waiting area") },
   "andrology-lab": {
-    hero: doc("dr-rahul-lab", 1536, 1024, "Dr. G. Rahul Reddy examining a sample under a laboratory microscope in the andrology lab"),
+    hero: doc("dr-rahul-lab", 1536, 1024, "Dr. G. Rahul Reddy, andrologist at Androcare, in surgical scrubs"),
     sections: { tests: scene("andrology-lab-bench", 1672, 941, "Andrology lab bench with a microscope and sperm analysis screen") },
   },
   "erectile-dysfunction-penile-doppler": {
