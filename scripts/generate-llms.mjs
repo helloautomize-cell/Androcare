@@ -78,6 +78,18 @@ const GUIDE_SLUGS = [
   "priapism-prolonged-erection-emergency",
   "penile-lumps-spots-rashes-causes",
   "normal-penis-size-worry-counselling",
+  "testicular-pain-lumps-swellings-causes",
+  "testicular-torsion-symptoms-emergency",
+  "testicular-self-exam-lump",
+  "epididymitis-orchitis-causes-treatment",
+  "undescended-testis-boys-adults",
+  "varicocele-in-teenagers",
+  "adult-circumcision-reasons-techniques-recovery",
+  "phimosis-in-adults-treatment",
+  "balanitis-in-diabetic-men",
+  "paraphimosis-stuck-foreskin-emergency",
+  "recovery-after-circumcision-week-by-week",
+  "short-frenulum-frenuloplasty",
 ];
 
 const ORDER = [

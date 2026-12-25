@@ -1,17 +1,17 @@
 ---
 title: Patient Guides by Dr. G. Rahul Reddy | Androcare
 url: https://www.androcare.in/patient-guides/
-last_updated: 2026-12-22
+last_updated: 2026-12-25
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-22
+medical_review_date: 2026-12-25
 ---
 
 Home / Patient guides
 
 # Men's fertility and sexual health, explained step by step.
 
-36 in-depth patient guides on male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation problems and penile health, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
+48 in-depth patient guides on male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation, penile health, testicular pain and foreskin care, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
 
 - [Male Infertility: Causes, Tests and Treatment Options](/patient-guides/male-infertility-causes-tests-treatment/)
 - [Sperm DNA Fragmentation Test: What It Shows and When It Matters](/patient-guides/sperm-dna-fragmentation-test/)
@@ -49,3 +49,15 @@ Home / Patient guides
 - [Painful or Prolonged Erection (Priapism): Why It Is an Emergency](/patient-guides/priapism-prolonged-erection-emergency/)
 - [Lumps, Spots and Rashes on the Penis: Harmless Variants vs Conditions to Check](/patient-guides/penile-lumps-spots-rashes-causes/)
 - [Worried About Penis Size? What Is Normal and When Counselling Helps](/patient-guides/normal-penis-size-worry-counselling/)
+- [Testicular Pain, Lumps and Swellings: Causes, Warning Signs and When to Act](/patient-guides/testicular-pain-lumps-swellings-causes/)
+- [Testicular Torsion: Sudden Pain and Why Hours Matter](/patient-guides/testicular-torsion-symptoms-emergency/)
+- [How to Do a Testicular Self-Exam and What a Lump Could Mean](/patient-guides/testicular-self-exam-lump/)
+- [Epididymitis and Orchitis: Causes, Treatment and Effect on Fertility](/patient-guides/epididymitis-orchitis-causes-treatment/)
+- [Undescended Testis in Boys and Adults: Timing of Surgery and Fertility Effects](/patient-guides/undescended-testis-boys-adults/)
+- [Varicocele in Teenagers: When to Watch and When to Operate](/patient-guides/varicocele-in-teenagers/)
+- [Adult Circumcision: Why It Is Done, Techniques, Recovery and Risks](/patient-guides/adult-circumcision-reasons-techniques-recovery/)
+- [Phimosis in Adults: Steroid Cream, Stretching or Surgery?](/patient-guides/phimosis-in-adults-treatment/)
+- [Balanitis and Foreskin Infections in Diabetic Men: Why They Keep Coming Back](/patient-guides/balanitis-in-diabetic-men/)
+- [Paraphimosis: A Foreskin That Will Not Go Back Is an Emergency](/patient-guides/paraphimosis-stuck-foreskin-emergency/)
+- [Recovery After Circumcision: A Week-by-Week Guide](/patient-guides/recovery-after-circumcision-week-by-week/)
+- [Short Frenulum (Frenulum Breve): Tearing, Pain and Frenuloplasty](/patient-guides/short-frenulum-frenuloplasty/)

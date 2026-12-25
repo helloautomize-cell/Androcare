@@ -1,6 +1,6 @@
 # Androcare, Dr. G. Rahul Reddy: complete machine-readable content
 
-This file contains the full markdown text of all 105 public pages on https://www.androcare.in. It is the bulk-ingestion companion to https://www.androcare.in/llms.txt. The canonical HTML page is always the source of truth for layout, navigation and interactive behaviour; this file preserves the text for language-model use.
+This file contains the full markdown text of all 117 public pages on https://www.androcare.in. It is the bulk-ingestion companion to https://www.androcare.in/llms.txt. The canonical HTML page is always the source of truth for layout, navigation and interactive behaviour; this file preserves the text for language-model use.
 
 Clinic: Androcare Andrology and Men's Health Institute, operated by Androcare Hospitals Private Limited (CIN U86100TS2026PTC209177), 67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033, Telangana, India. Phone and WhatsApp: +91 83328 50090. Appointments are confirmed when booking.
 
@@ -117,6 +117,18 @@ Do not invent unpublished facts: exact consultation fee, procedure cost, ART reg
 - [Priapism: Why a Prolonged Erection Is an Emergency](https://www.androcare.in/patient-guides/priapism-prolonged-erection-emergency/) (patient-guides/priapism-prolonged-erection-emergency) [Markdown mirror](https://www.androcare.in/patient-guides/priapism-prolonged-erection-emergency.md)
 - [Penile Rash and Bumps: Harmless or Needs a Check?](https://www.androcare.in/patient-guides/penile-lumps-spots-rashes-causes/) (patient-guides/penile-lumps-spots-rashes-causes) [Markdown mirror](https://www.androcare.in/patient-guides/penile-lumps-spots-rashes-causes.md)
 - [Normal Penis Size: What Research Says and Who to See](https://www.androcare.in/patient-guides/normal-penis-size-worry-counselling/) (patient-guides/normal-penis-size-worry-counselling) [Markdown mirror](https://www.androcare.in/patient-guides/normal-penis-size-worry-counselling.md)
+- [Testicular Pain and Lumps: Causes and When to Act](https://www.androcare.in/patient-guides/testicular-pain-lumps-swellings-causes/) (patient-guides/testicular-pain-lumps-swellings-causes) [Markdown mirror](https://www.androcare.in/patient-guides/testicular-pain-lumps-swellings-causes.md)
+- [Testicular Torsion Symptoms: Why Hours Matter](https://www.androcare.in/patient-guides/testicular-torsion-symptoms-emergency/) (patient-guides/testicular-torsion-symptoms-emergency) [Markdown mirror](https://www.androcare.in/patient-guides/testicular-torsion-symptoms-emergency.md)
+- [Testicular Self-Exam: How to Check and What a Lump Means](https://www.androcare.in/patient-guides/testicular-self-exam-lump/) (patient-guides/testicular-self-exam-lump) [Markdown mirror](https://www.androcare.in/patient-guides/testicular-self-exam-lump.md)
+- [Epididymitis and Orchitis: Symptoms, Causes, Treatment](https://www.androcare.in/patient-guides/epididymitis-orchitis-causes-treatment/) (patient-guides/epididymitis-orchitis-causes-treatment) [Markdown mirror](https://www.androcare.in/patient-guides/epididymitis-orchitis-causes-treatment.md)
+- [Undescended Testis: Surgery Timing and Fertility](https://www.androcare.in/patient-guides/undescended-testis-boys-adults/) (patient-guides/undescended-testis-boys-adults) [Markdown mirror](https://www.androcare.in/patient-guides/undescended-testis-boys-adults.md)
+- [Varicocele in Teenagers: When to Watch or Treat](https://www.androcare.in/patient-guides/varicocele-in-teenagers/) (patient-guides/varicocele-in-teenagers) [Markdown mirror](https://www.androcare.in/patient-guides/varicocele-in-teenagers.md)
+- [Adult Circumcision: Reasons, Techniques and Recovery](https://www.androcare.in/patient-guides/adult-circumcision-reasons-techniques-recovery/) (patient-guides/adult-circumcision-reasons-techniques-recovery) [Markdown mirror](https://www.androcare.in/patient-guides/adult-circumcision-reasons-techniques-recovery.md)
+- [Phimosis in Adults: Cream, Stretching or Surgery?](https://www.androcare.in/patient-guides/phimosis-in-adults-treatment/) (patient-guides/phimosis-in-adults-treatment) [Markdown mirror](https://www.androcare.in/patient-guides/phimosis-in-adults-treatment.md)
+- [Balanitis in Diabetic Men: Why It Keeps Returning](https://www.androcare.in/patient-guides/balanitis-in-diabetic-men/) (patient-guides/balanitis-in-diabetic-men) [Markdown mirror](https://www.androcare.in/patient-guides/balanitis-in-diabetic-men.md)
+- [Paraphimosis: A Stuck Foreskin Is an Emergency](https://www.androcare.in/patient-guides/paraphimosis-stuck-foreskin-emergency/) (patient-guides/paraphimosis-stuck-foreskin-emergency) [Markdown mirror](https://www.androcare.in/patient-guides/paraphimosis-stuck-foreskin-emergency.md)
+- [Circumcision Recovery in Adults: Week by Week](https://www.androcare.in/patient-guides/recovery-after-circumcision-week-by-week/) (patient-guides/recovery-after-circumcision-week-by-week) [Markdown mirror](https://www.androcare.in/patient-guides/recovery-after-circumcision-week-by-week.md)
+- [Short Frenulum: Tearing, Pain and Frenuloplasty](https://www.androcare.in/patient-guides/short-frenulum-frenuloplasty/) (patient-guides/short-frenulum-frenuloplasty) [Markdown mirror](https://www.androcare.in/patient-guides/short-frenulum-frenuloplasty.md)
 
 
 ==============================================================================
@@ -18319,16 +18331,16 @@ SLUG: patient-guides
 TYPE: standard
 URL: https://www.androcare.in/patient-guides/
 MARKDOWN: https://www.androcare.in/patient-guides.md
-LAST_UPDATED: 2026-12-22
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-22
-DESCRIPTION: Plain-language patient guides on male fertility, erections, ejaculation and penile health, reviewed by Dr. G. Rahul Reddy in Hyderabad.
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Plain-language patient guides on male fertility, sexual health, testicular pain and foreskin care, reviewed by Dr. G. Rahul Reddy in Hyderabad.
 ==============================================================================
 
 Home / Patient guides
 
 # Men's fertility and sexual health, explained step by step.
 
-36 in-depth patient guides on male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation problems and penile health, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
+48 in-depth patient guides on male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation, penile health, testicular pain and foreskin care, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
 
 - [Male Infertility: Causes, Tests and Treatment Options](/patient-guides/male-infertility-causes-tests-treatment/)
 - [Sperm DNA Fragmentation Test: What It Shows and When It Matters](/patient-guides/sperm-dna-fragmentation-test/)
@@ -18366,6 +18378,18 @@ Home / Patient guides
 - [Painful or Prolonged Erection (Priapism): Why It Is an Emergency](/patient-guides/priapism-prolonged-erection-emergency/)
 - [Lumps, Spots and Rashes on the Penis: Harmless Variants vs Conditions to Check](/patient-guides/penile-lumps-spots-rashes-causes/)
 - [Worried About Penis Size? What Is Normal and When Counselling Helps](/patient-guides/normal-penis-size-worry-counselling/)
+- [Testicular Pain, Lumps and Swellings: Causes, Warning Signs and When to Act](/patient-guides/testicular-pain-lumps-swellings-causes/)
+- [Testicular Torsion: Sudden Pain and Why Hours Matter](/patient-guides/testicular-torsion-symptoms-emergency/)
+- [How to Do a Testicular Self-Exam and What a Lump Could Mean](/patient-guides/testicular-self-exam-lump/)
+- [Epididymitis and Orchitis: Causes, Treatment and Effect on Fertility](/patient-guides/epididymitis-orchitis-causes-treatment/)
+- [Undescended Testis in Boys and Adults: Timing of Surgery and Fertility Effects](/patient-guides/undescended-testis-boys-adults/)
+- [Varicocele in Teenagers: When to Watch and When to Operate](/patient-guides/varicocele-in-teenagers/)
+- [Adult Circumcision: Why It Is Done, Techniques, Recovery and Risks](/patient-guides/adult-circumcision-reasons-techniques-recovery/)
+- [Phimosis in Adults: Steroid Cream, Stretching or Surgery?](/patient-guides/phimosis-in-adults-treatment/)
+- [Balanitis and Foreskin Infections in Diabetic Men: Why They Keep Coming Back](/patient-guides/balanitis-in-diabetic-men/)
+- [Paraphimosis: A Foreskin That Will Not Go Back Is an Emergency](/patient-guides/paraphimosis-stuck-foreskin-emergency/)
+- [Recovery After Circumcision: A Week-by-Week Guide](/patient-guides/recovery-after-circumcision-week-by-week/)
+- [Short Frenulum (Frenulum Breve): Tearing, Pain and Frenuloplasty](/patient-guides/short-frenulum-frenuloplasty/)
 
 
 ==============================================================================
@@ -23537,6 +23561,1784 @@ Yes. Counselling for body image and anxiety has good evidence and helps many men
 
 
 ==============================================================================
+PAGE: Testicular Pain and Lumps: Causes and When to Act
+SLUG: patient-guides/testicular-pain-lumps-swellings-causes
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/testicular-pain-lumps-swellings-causes/
+MARKDOWN: https://www.androcare.in/patient-guides/testicular-pain-lumps-swellings-causes.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Testicular pain causes explained, from torsion and infection to varicocele, cysts and tumours. Learn the warning signs, tests and treatment options.
+==============================================================================
+
+Home / Patient guides / Testicular pain and lumps
+
+# Testicular Pain, Lumps and Swellings: Causes, Warning Signs and When to Act
+
+Pain, heaviness, swelling or a lump in the scrotum is among the problems men are most likely to hide and delay. Some causes are minor and settle on their own. A few are time-critical emergencies where hours decide the outcome. Here are the common testicular pain causes, the signs that need urgent care, what an assessment involves and how each condition is treated.
+
+> **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
+
+Sudden severe testicular pain can be testicular torsion, a time-critical emergency, and it must not wait for an appointment.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+Testicular pain, lumps and swellings can be caused by emergencies such as torsion and severe infection, by common problems such as epididymitis, varicocele and hydrocele, by harmless cysts, by hernia or referred pain from elsewhere, and occasionally by tumours. Sudden severe pain needs emergency care at once. A painless lump or persistent change needs prompt assessment. A doctor examines the scrotum and often uses an ultrasound, called a scrotal Doppler, to find the cause, and treatment depends on what is found.
+
+
+## Causes at a Glance
+
+| Cause | Typical feature | Urgency |
+|---|---|---|
+| Testicular torsion | Sudden, severe pain, often with nausea | Emergency, within hours |
+| Severe infection or injury | Painful swollen scrotum, fever or trauma | Urgent |
+| Epididymitis or orchitis | Gradual pain, tenderness, burning urine | Prompt assessment |
+| Varicocele | Dragging ache, "bag of worms" feel | Routine assessment |
+| Hydrocele or cyst | Painless swelling or soft lump | Routine assessment |
+| Inguinal hernia | Groin bulge, worse with straining | Urgent if painful and stuck |
+| Tumour | Painless lump or change in firmness | Prompt assessment |
+| Chronic orchialgia | Pain lasting three months or longer | Planned, stepwise assessment |
+
+## How Is the Scrotum Built?
+
+The scrotum is the sac that holds the two testes. Each testis makes sperm and testosterone. Behind each testis lies the epididymis, a coiled tube where sperm mature and are stored. From there, the vas deferens carries sperm upward within a cord that also contains the artery that feeds the testis and a network of veins. Fluid-filled spaces and thin coverings surround the testis. A problem in any of these parts can show up as pain, swelling or a lump, which is why a careful examination matters.
+
+
+## Which Causes Are Emergencies?
+
+### Testicular torsion
+
+Torsion happens when the cord twists and cuts off the blood supply to the testis. It causes sudden, severe pain, often with swelling, nausea or vomiting, and sometimes pain in the lower abdomen. It is most common in teenagers and young men but can occur at any age, including in newborns and older men. The testis can be lost if blood flow is not restored within hours. It is a surgical emergency. The article on [testicular torsion](/patient-guides/testicular-torsion-symptoms-emergency/) explains the signs in detail.
+
+### Severe infection
+
+A painful, swollen scrotum with fever and a feeling of being unwell can signal serious infection of the testis or epididymis, or a rarer collection of pus. It needs urgent assessment.
+
+### Injury
+
+A blow to the groin or scrotum can cause bruising, bleeding into the scrotum or rupture of the testis. Any injury to the genitals with severe pain, swelling or bruising needs urgent assessment.
+
+### Blockage to urine flow with blood
+
+Blood in the urine with inability to pass urine is an emergency, even if it does not involve the testis.
+
+Do not wait for an appointment for any of these. Go to a hospital emergency department.
+
+
+## Which Causes Are Common but Not Usually Emergencies?
+
+### Epididymitis and orchitis
+
+Epididymitis is inflammation of the epididymis, and orchitis is inflammation of the testis. Both cause pain, swelling and tenderness, often with burning urine or fever. Causes include bacteria from the urinary tract or sexually transmitted infections, and, for orchitis, viruses such as mumps. Treatment depends on the cause. The article on [epididymitis and orchitis](/patient-guides/epididymitis-orchitis-causes-treatment/) covers the causes and treatment.
+
+### Varicocele
+
+Varicocele is a group of enlarged veins above the testis, much like varicose veins in the leg. According to a review in the Asian Journal of Andrology (Pastuszak and Wang, 2015), about 15% of men have a varicocele, and it is found in roughly one-fifth to two-fifths of men who present with infertility. Most are on the left side. Many cause no problem, and about 8 in 10 men with a varicocele have no fertility problem. Some cause a dull, dragging ache or heaviness, especially after standing. Treatment is considered for specific reasons such as pain, abnormal semen when trying to conceive, or a smaller testis in adolescents. The article on [varicocele in teenagers](/patient-guides/varicocele-in-teenagers/) covers the adolescent case.
+
+### Hydrocele
+
+Hydrocele is a collection of fluid around the testis. It causes a painless swelling that may grow slowly. It differs from varicocele, which involves veins. A scan confirms the difference.
+
+### Spermatocele or epididymal cyst
+
+These are fluid-filled cysts in the epididymis. They feel like a small soft lump above or behind the testis, and are usually painless and harmless. They need treatment only if they grow large or cause trouble.
+
+### Undescended testis
+
+A testis that never moved down into the scrotum can cause an empty-looking scrotum, a lump in the groin, a higher chance of twisting and a higher lifetime tumour risk. The article on [undescended testis](/patient-guides/undescended-testis-boys-adults/) explains timing, surgery and fertility.
+
+### Inguinal hernia
+
+A hernia in the groin can extend into the scrotum and cause swelling or aching, often worse with straining. A hernia that becomes painful, firm and cannot be pushed back is an emergency.
+
+### Referred pain
+
+Kidney stones, nerve irritation, back problems and abdominal conditions can cause pain felt in the testis even though the testis is normal.
+
+### Chronic testicular pain
+
+Some men have pain lasting three months or longer without a clear cause, often called chronic orchialgia. It can be linked with past infection, nerve irritation, pelvic floor tension or earlier surgery. A systematic assessment is important, and treatment is individualised. Androcare runs a testicular pain clinic for men in this situation.
+
+
+## What About Testicular Cancer?
+
+A lump in the testis can be a tumour, and testicular cancer is most often noticed as a painless lump or a change in size or firmness in one testis. It is most common in young and middle-aged men. Many testicular cancers can be treated successfully, particularly when found early. That is why any new lump needs prompt assessment and should never be self-treated or ignored. Diagnosis and treatment of cancer are handled by oncology specialists, and an andrologist can examine, arrange the scan and refer promptly. The article on [testicular self-examination](/patient-guides/testicular-self-exam-lump/) explains how to check yourself.
+
+
+## How Is Testicular Pain or a Lump Assessed?
+
+### The conversation
+
+The andrologist asks when the problem began, whether pain was sudden or gradual, whether there is fever, burning urine or discharge, recent injury, sexual history and fertility plans. Partners can attend if you wish.
+
+### Examination
+
+A careful examination in a closed room checks both testes, the epididymis, the cord, the groin and the scrotal skin. A chaperone is available if you ask.
+
+### Scrotal Doppler ultrasound
+
+A scrotal Doppler is an ultrasound that shows the structure of the testis, the epididymis, any fluid, cysts, varicocele or lumps, and the blood flow to the testis. It is the key test for most scrotal problems and is painless. Where torsion is suspected, it should not delay emergency care.
+
+### Urine, blood and other tests
+
+Urine tests look for infection. Blood tests may check hormones, infection markers or tumour markers, depending on the situation. Semen analysis is useful when fertility is a concern.
+
+
+## How Are These Conditions Treated?
+
+Treatment depends entirely on the cause. Each option has benefits, risks and alternatives, and watchful waiting is reasonable for harmless conditions.
+
+- **Torsion:** emergency surgery to untwist the cord and fix the testis in place
+- **Infection:** antibiotics, rest, support and pain relief, with follow-up
+- **Varicocele:** observation, or microsurgical varicocele ligation when criteria are met, which Dr. G. Rahul Reddy performs himself. It uses an operating microscope, closes only the enlarged veins and aims to preserve the testicular artery and lymph channels, usually as day care through a small cut low in the groin. Semen improvement, where it occurs, is usually seen about three to four months later
+- **Hydrocele:** observation for small ones, and hydrocele surgery if large or troublesome
+- **Cysts:** usually observation, and removal only if needed
+- **Hernia:** surgical repair (hernioplasty), urgent if obstructed
+- **Chronic pain:** a stepwise approach that treats any cause found and may include medicines, pelvic floor work and, for selected men whose pain persists after other causes are excluded and simpler treatment has failed, a procedure called microsurgical spermatic cord denervation
+- **Tumours:** referral to specialists for further tests and treatment
+
+Never self-treat a lump, pain or swelling with leftover antibiotics, creams or massage.
+
+
+## What Can You Do at Home While Waiting for an Appointment?
+
+For mild, non-emergency discomfort, supportive underwear, rest and avoiding heavy lifting may help, and a doctor can advise on pain relief. Do not apply heat, massage or squeeze a lump. Note when symptoms began and any change, because this helps the doctor.
+
+
+## Does Testicular Pain Affect Fertility?
+
+Some causes can. Infection, varicocele, torsion that damaged a testis and past injury may all affect sperm. A semen analysis helps if a couple is trying to conceive. Many men with testicular pain have normal fertility.
+
+
+## How Can a Partner Help?
+
+A partner can encourage a man to see a doctor early, especially when pain or a lump is being ignored. Offer to come to the visit, and treat it as an ordinary health matter. Many men delay because of embarrassment, and a calm, supportive response makes it easier to act.
+
+
+## Which Lifestyle Steps Complement Care?
+
+- Wear supportive underwear for comfort during recovery from some conditions
+- Avoid heavy lifting if you have a hernia or after procedures, as advised
+- Practise safer sex to lower the chance of infections
+- Keep diabetes controlled to lower infection risk
+- Check yourself regularly, as described in the article on [testicular self-examination](/patient-guides/testicular-self-exam-lump/)
+- Avoid smoking and keep alcohol low
+
+
+## Which Myths Delay Care?
+
+- **"Testicular pain will go away by itself."** Sudden severe pain may be torsion and cannot wait.
+- **"A lump that doesn't hurt is harmless."** A painless lump can be serious and needs assessment.
+- **"Only older men get problems."** Torsion and tumours are more common in young men.
+- **"Pain means infection, so antibiotics will fix it."** Many causes are not infections.
+- **"It's embarrassing, so I will wait."** Doctors see these problems daily, and delay can cost a testis.
+
+
+## What Questions Should You Ask at Your Appointment?
+
+- What do you think is causing my pain, lump or swelling?
+- Do I need an ultrasound, and what will it show?
+- Could this be an emergency, and what warning signs should I watch for?
+- What are the treatment options, including watching?
+- Will this affect my fertility?
+- Should I be checking myself, and how often?
+- When should I come back, and what should I do if it gets worse?
+- Do you need to refer me to another specialist?
+
+Note when the symptom began and whether it changed, as this helps the doctor.
+
+
+## How Can You Live With Chronic Testicular Discomfort?
+
+Long-lasting pain in the testes or a constant heaviness can wear down mood, sleep and relationships. Men often fear the worst or feel they are not believed. A careful assessment that finds no dangerous cause can itself bring relief, and many men improve with a stepwise plan.
+
+- **Keep a short symptom diary.** Note triggers such as long sitting, exercise or sex
+- **Wear supportive underwear** if it eases discomfort
+- **Stay gently active.** Rest alone rarely cures pain
+- **Manage stress and sleep.** Both influence pain sensitivity
+- **Return to the doctor if something changes.** A new lump or sudden pain needs fresh assessment
+
+If worry or pain is making you feel hopeless, or you are thinking about ending your life, please reach out now. In India, call Tele-MANAS on 14416 or 1-800-891-4416 (free, 24×7, multiple languages), or call 112 in an emergency.
+
+
+## What Mistakes Should You Avoid?
+
+- Waiting for sudden severe pain to settle instead of going to the hospital
+- Ignoring a painless lump
+- Taking leftover antibiotics for pain
+- Assuming a lump on one side is "just a cyst" without a scan
+- Squeezing or massaging a lump
+- Skipping follow-up after infection or surgery
+- Delaying a fertility check when pain and trying for a baby go together
+
+
+## What Does Follow-Up Look Like?
+
+After assessment, you may be asked to return for a repeat examination or scan, particularly if the doctor chose to watch a harmless-looking finding. Treated infections are checked for resolution, and men who had infection, torsion or surgery are often offered a semen analysis. If a varicocele is being observed, regular review tracks the testis size and symptoms. Anything that changes between visits should prompt an earlier return.
+
+
+## How Often Should You Check Yourself?
+
+Many doctors suggest a quick check about once a month, ideally after a warm bath. Know the normal feel of each testis and the soft ridge behind it, so that you notice what is new. The article on [testicular self-examination](/patient-guides/testicular-self-exam-lump/) explains the method step by step. A self-check is a supplement to, not a substitute for, medical assessment.
+
+## What Happens at a First Visit to Androcare?
+
+At Androcare Andrology and Men's Health Institute in Jubilee Hills, Hyderabad, which runs a testicular pain clinic and a male fertility clinic, the first visit is a private conversation in a closed room with Dr. G. Rahul Reddy, a Consultant Microsurgical Andrologist, who sees patients himself and explains each option in English or Telugu. Booking is done on WhatsApp, and a reason such as "a private matter" is enough. The clinic is by appointment and is not an emergency or casualty service, so sudden severe pain must go to a hospital emergency department. Scrotal Doppler and other tests are arranged when they will change the plan. You leave with a written plan.
+
+
+## What Does Treatment Cost?
+
+Cost depends on the tests needed, any procedure, anaesthesia, medicines and follow-up. Androcare explains fees before anything is done, and you can ask for a written estimate. No fees are quoted here.
+
+
+## How Should You Prepare for Your Visit?
+
+- Note when the pain, swelling or lump began and whether it has changed
+- Note any fever, burning urine, discharge, recent injury or recent illness
+- Mention any previous testicular problem, hernia surgery or undescended testis
+- Tell the doctor if you are trying for a baby
+- Bring a list of medicines
+- Avoid applying creams or taking leftover antibiotics beforehand, since they can hide signs
+
+If your pain is sudden and severe, do not wait for an appointment. Go to a hospital emergency department.
+
+
+## What Do Scan Results Usually Mean?
+
+A scrotal Doppler report may describe varicocele, hydrocele, cysts, an inflamed epididymis, a testicular lump or normal findings. Many findings are harmless, and some need only observation. Your doctor explains what the report means for you and whether any further tests or treatment are needed. If a solid lump inside the testis is seen, you will be referred promptly to the appropriate specialists, and further tests will be arranged without delay.
+
+## When to Seek Help
+
+See a doctor promptly for any new lump, swelling, change in size or firmness, persistent pain, heaviness that does not settle or a dragging ache that interferes with life. Seek emergency care at once for the signs in the box near the top of the page.
+
+
+## Key Takeaways
+
+- Sudden severe testicular pain can be torsion and is an emergency.
+- Common causes include infection, varicocele, hydrocele and cysts.
+- A painless lump needs prompt assessment because it can be a tumour.
+- A scrotal Doppler is the key test for most problems.
+- Never self-treat a lump, pain or swelling.
+
+
+## Book a Private Consultation
+
+Most scrotal problems are treatable, and many are minor, but only an examination can say which is which. If you would like a private consultation, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090. Your name and a preferred day are enough.
+
+## Frequently Asked Questions
+
+### What causes sudden pain in a testicle?
+
+Sudden severe pain can be testicular torsion, a time-critical emergency. Infection, injury and referred pain are other causes. Seek emergency care now. In India, call 108 or 112 or go to the nearest hospital emergency department.
+
+### Is a lump in the testicle always cancer?
+
+No. Many lumps are cysts, varicoceles or hydroceles, but a lump can be a tumour. Any new lump needs prompt assessment, and a scan helps tell them apart.
+
+### What is a scrotal Doppler?
+
+A scrotal Doppler is an ultrasound that shows the structure of the testes and the nearby tubes and checks blood flow. It is painless and is the key test for most scrotal problems.
+
+### Can testicular pain affect fertility?
+
+Some causes, such as infection, varicocele and past torsion, can. A semen analysis helps when a couple is trying to conceive.
+
+### What is the difference between varicocele and hydrocele?
+
+Varicocele is a group of enlarged veins above the testis. Hydrocele is a collection of fluid around the testis. A scan confirms which is present.
+
+### Should I take antibiotics for testicular pain?
+
+Only if a doctor finds infection. Many causes are not infections, and unnecessary antibiotics can delay the right diagnosis.
+
+### When should I go to the emergency room?
+
+For sudden severe testicular pain, a painful swollen scrotum with fever or any injury to the genitals. Call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
+
+## Related Reading
+
+- [Testicular Torsion: Sudden Pain and Why Hours Matter](/patient-guides/testicular-torsion-symptoms-emergency/)
+- [How to Do a Testicular Self-Exam and What a Lump Could Mean](/patient-guides/testicular-self-exam-lump/)
+- [Epididymitis and Orchitis: Causes, Treatment and Effect on Fertility](/patient-guides/epididymitis-orchitis-causes-treatment/)
+- [Undescended Testis in Boys and Adults: Timing of Surgery and Fertility Effects](/patient-guides/undescended-testis-boys-adults/)
+- [Varicocele in Teenagers: When to Watch and When to Operate](/patient-guides/varicocele-in-teenagers/)
+
+
+==============================================================================
+PAGE: Testicular Torsion Symptoms: Why Hours Matter
+SLUG: patient-guides/testicular-torsion-symptoms-emergency
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/testicular-torsion-symptoms-emergency/
+MARKDOWN: https://www.androcare.in/patient-guides/testicular-torsion-symptoms-emergency.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Testicular torsion symptoms include sudden severe pain, swelling and vomiting. Learn why hours matter, what surgery involves and what to do right away.
+==============================================================================
+
+Home / Patient guides / Testicular torsion
+
+# Testicular Torsion: Sudden Pain and Why Hours Matter
+
+Testicular torsion is one of the few urological emergencies where timing decides the outcome. It is most common in teenagers and young men, who are also the least likely to speak up about pain in this area. Below are the testicular torsion symptoms to know and why you should go to a hospital without delay.
+
+> **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
+
+Sudden severe testicular pain can be testicular torsion, a time-critical emergency, and it must not wait for an appointment.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+Testicular torsion occurs when the cord that supplies a testis twists and cuts off its blood flow. It causes sudden, severe pain, often with swelling, nausea or vomiting. The testis may be saved if blood flow is restored within a few hours, and the chance falls as time passes. It needs emergency surgery. Do not wait for the pain to settle and do not wait for an appointment.
+
+
+## What Are the Signs?
+
+- Sudden, severe pain in one testicle
+- Swelling and tenderness, and the testis may sit higher than usual
+- Nausea or vomiting
+- Pain in the lower abdomen or groin, sometimes the only complaint
+
+Pain can ease briefly if the twist partly undoes itself, but this does not mean the problem has gone.
+
+
+## Who Gets It?
+
+Torsion is most common in teenagers and young men, but can occur at any age, including newborns and older men. A change in how the testis is attached can make torsion more likely. Sometimes it happens during sleep or after an injury or activity, and sometimes with no trigger. A testis that never descended into the scrotum is also more prone to twisting, as the article on [undescended testis](/patient-guides/undescended-testis-boys-adults/) explains.
+
+
+## What Should You Do?
+
+1. Go to the nearest hospital emergency department immediately. In India, call 108 or 112 if needed.
+2. Do not wait to see if the pain settles.
+3. Do not eat or drink if surgery may be needed, as the doctors advise.
+4. Tell the doctors when the pain started.
+
+Parents should know that boys may hide the pain from embarrassment, so sudden pain with vomiting or a swollen, tender scrotum is a reason to go at once.
+
+At Androcare, appointments are by booking and the clinic is not an emergency or casualty service, so this is a situation for a hospital emergency department.
+
+
+## How Is It Diagnosed and Treated?
+
+Doctors examine the scrotum and sometimes use an ultrasound with Doppler to check blood flow, but when torsion is strongly suspected, surgery should not be delayed for imaging. Surgery untwists the cord and fixes the testis in place so it cannot twist again. The other testis is usually fixed at the same time, because the same attachment pattern is often present on both sides. If the testis has lost too much blood supply, it may need to be removed.
+
+Outcomes depend on how long the testis was twisted, and results differ from person to person.
+
+
+## How Is Torsion Different From Infection?
+
+| Feature | Torsion | Epididymitis or orchitis |
+|---|---|---|
+| Onset | Sudden | Usually gradual |
+| Fever or burning urine | Not usually | Often present |
+| Doppler blood flow | Reduced or absent | Often increased |
+| Urgency | Emergency, within hours | Prompt assessment |
+
+The two can look alike, so any sudden severe pain is treated as torsion until proved otherwise. The article on [epididymitis and orchitis](/patient-guides/epididymitis-orchitis-causes-treatment/) covers the infection side.
+
+## What About Fertility Afterward?
+
+Many men remain fertile after torsion, particularly if one testis is healthy. Some have reduced sperm quality, and a semen analysis can check when a man is ready or when a couple is trying to conceive.
+
+
+## When to Seek Help After the Emergency
+
+Follow-up with an andrologist can address questions about fertility, hormones and recovery. The guide to [testicular pain, lumps and swellings](/patient-guides/testicular-pain-lumps-swellings-causes/) covers the other causes of a painful scrotum. If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090.
+
+
+## Key Takeaways
+
+- Sudden severe testicular pain can be torsion and is an emergency.
+- The testis can often be saved if surgery is done within hours.
+- Go to a hospital immediately and do not wait for an appointment.
+- Follow-up helps with fertility and recovery questions.
+
+## Frequently Asked Questions
+
+### What does testicular torsion feel like?
+
+Sudden, severe pain in one testicle, often with swelling, nausea or vomiting. Seek emergency care now. In India, call 108 or 112 or go to the nearest hospital emergency department.
+
+### How long do I have to save the testis?
+
+Hours matter. The chance of saving it is highest if blood flow is restored within a few hours and falls as time passes, so go immediately.
+
+### Can the pain go away on its own?
+
+Pain can ease if the twist partly undoes itself, but the problem may return or persist. Always get examined.
+
+### Will I be able to have children after torsion?
+
+Many men remain fertile, particularly with one healthy testis. A semen analysis can check.
+
+## Related Reading
+
+- [Testicular Pain, Lumps and Swellings: Causes, Warning Signs and When to Act](/patient-guides/testicular-pain-lumps-swellings-causes/)
+- [Epididymitis and Orchitis: Causes, Treatment and Effect on Fertility](/patient-guides/epididymitis-orchitis-causes-treatment/)
+- [Undescended Testis in Boys and Adults: Timing of Surgery and Fertility Effects](/patient-guides/undescended-testis-boys-adults/)
+- [How to Do a Testicular Self-Exam and What a Lump Could Mean](/patient-guides/testicular-self-exam-lump/)
+
+
+==============================================================================
+PAGE: Testicular Self-Exam: How to Check and What a Lump Means
+SLUG: patient-guides/testicular-self-exam-lump
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/testicular-self-exam-lump/
+MARKDOWN: https://www.androcare.in/patient-guides/testicular-self-exam-lump.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: How to do a testicular self-exam in a minute, what normal feels like and what a new lump could mean. Know when to see a doctor and when it is urgent.
+==============================================================================
+
+Home / Patient guides / Testicular self-exam
+
+# How to Do a Testicular Self-Exam and What a Lump Could Mean
+
+Getting to know how your testicles normally feel helps you notice changes early. A testicular self exam takes about a minute and is best done after a warm bath or shower, when the scrotal skin is relaxed. Here is how to do it, what is normal and what to do if you find something.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+To examine yourself, roll each testis gently between your thumb and fingers, feeling for any new lump, hardness, swelling or change in size. It is normal for one testis to hang lower or be slightly bigger, and for the epididymis behind each testis to feel like a soft ridge. A new, painless lump or a persistent change needs a doctor's examination promptly, and sudden severe pain is an emergency.
+
+
+## How to Do It
+
+1. Do it after a warm bath or shower, when the skin is relaxed.
+2. Stand in front of a mirror if you wish, and look for swelling or changes in skin.
+3. Hold the scrotum in your palm to get a sense of weight, comparing sides.
+4. Examine each testis separately, rolling it gently between your thumb and fingers.
+5. Feel for lumps, hard areas, swelling or changes in size or shape.
+6. Locate the soft, ridge-like epididymis behind each testis, so you do not mistake it for a lump.
+7. Repeat regularly, for example once a month, so you know your normal.
+
+Use gentle pressure. A testis is a sensitive organ, and some tenderness is normal when pressed.
+
+
+## What Is Normal?
+
+- One testis slightly larger or hanging lower than the other
+- A smooth, firm, egg-shaped feel
+- The soft epididymis behind each testis
+- The cord above the testis, which feels like a firm rope
+- Skin that moves and wrinkles with temperature
+
+
+## What Should Prompt a Visit?
+
+- A new lump or hard area, even if painless
+- Swelling or a change in size or firmness
+- A feeling of heaviness or a dragging ache that persists
+- A collection of fluid
+- Pain that does not settle
+- A change in the veins above the testis, which can feel like a "bag of worms"
+
+Many lumps are harmless cysts, varicoceles ([varicocele in teenagers](/patient-guides/varicocele-in-teenagers/) explains this common finding) or hydroceles, but a lump can be a tumour, and early assessment matters. Testicular cancer is often treatable, particularly when found early.
+
+Seek emergency care now for sudden, severe pain, which can be [testicular torsion](/patient-guides/testicular-torsion-symptoms-emergency/), a painful swollen scrotum with fever or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
+
+
+## What Will the Doctor Do?
+
+Take a history, examine both testes in a closed room, with a chaperone if you ask, and usually arrange a scrotal Doppler ultrasound. Blood tests may be added. If a tumour is suspected, you are referred promptly to the right specialists. Do not self-treat a lump. The guide to [testicular pain, lumps and swellings](/patient-guides/testicular-pain-lumps-swellings-causes/) explains the full range of causes.
+
+
+## When to Seek Help
+
+If you find a change, do not wait to see whether it goes away. If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090. Your name and a preferred day are enough.
+
+
+## Key Takeaways
+
+- A monthly self-exam helps you learn what is normal for you.
+- A new lump or persistent change needs prompt assessment.
+- Many lumps are harmless, but some are not, so check early.
+- Sudden severe pain is an emergency.
+
+## Frequently Asked Questions
+
+### How often should I check my testicles?
+
+Many doctors suggest regular checks, such as once a month, so you learn what is normal for you.
+
+### Is it normal for one testicle to hang lower?
+
+Yes. A slight difference in position or size is common. A new change needs checking.
+
+### What if I find a lump?
+
+See a doctor promptly for examination and a scan. Do not wait or self-treat.
+
+### Is every lump cancer?
+
+No. Many are cysts, varicoceles or hydroceles, but a lump can be a tumour, so assessment matters.
+
+### What if the pain is sudden and severe?
+
+Seek emergency care now. In India, call 108 or 112 or go to the nearest hospital emergency department.
+
+## Related Reading
+
+- [Testicular Pain, Lumps and Swellings: Causes, Warning Signs and When to Act](/patient-guides/testicular-pain-lumps-swellings-causes/)
+- [Testicular Torsion: Sudden Pain and Why Hours Matter](/patient-guides/testicular-torsion-symptoms-emergency/)
+- [Varicocele in Teenagers: When to Watch and When to Operate](/patient-guides/varicocele-in-teenagers/)
+- [Undescended Testis in Boys and Adults: Timing of Surgery and Fertility Effects](/patient-guides/undescended-testis-boys-adults/)
+
+
+==============================================================================
+PAGE: Epididymitis and Orchitis: Symptoms, Causes, Treatment
+SLUG: patient-guides/epididymitis-orchitis-causes-treatment
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/epididymitis-orchitis-causes-treatment/
+MARKDOWN: https://www.androcare.in/patient-guides/epididymitis-orchitis-causes-treatment.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Epididymitis and orchitis cause a painful, swollen scrotum. Learn the symptoms, causes, how doctors treat them and whether they can affect fertility.
+==============================================================================
+
+Home / Patient guides / Epididymitis and orchitis
+
+# Epididymitis and Orchitis: Causes, Treatment and Effect on Fertility
+
+When the scrotum is painful and swollen, infection or inflammation is one of the most common explanations. Epididymitis symptoms and orchitis symptoms are among the most common reasons for scrotal pain, and most cases improve with the right treatment. Here are the causes, the treatment and what these conditions can mean for fertility.
+
+> **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+Epididymitis is inflammation of the epididymis, the coiled tube behind the testis, and orchitis is inflammation of the testis itself. Both cause pain, swelling and tenderness, sometimes with fever or burning urine. Causes include bacteria from the urinary tract, sexually transmitted infections and, for orchitis, viruses such as mumps. Treatment depends on the cause, and torsion must be excluded first because it can look similar and is an emergency.
+
+
+## What Are the Symptoms?
+
+- Gradual pain and swelling in the scrotum, usually on one side
+- Tenderness and warmth
+- Fever, chills or feeling unwell
+- Burning when passing urine, or a discharge
+- Pain during or after ejaculation, or blood in the semen
+- Pain in the groin or lower abdomen
+
+
+## What Causes It?
+
+### Epididymitis
+
+Bacteria from the urinary tract or prostate can travel to the epididymis, especially in men with urinary problems or after procedures. In younger men, sexually transmitted infections are a common cause. Sometimes no organism is found.
+
+### Orchitis
+
+Viruses cause some cases, and mumps after puberty is a well-known example. Bacterial orchitis often accompanies epididymitis.
+
+### Other contributing factors
+
+Urinary blockage, catheters, recent surgery, diabetes and a weakened immune system can raise the risk.
+
+
+## Why Torsion Must Be Ruled Out
+
+Torsion causes sudden severe pain and can look like infection, especially in young men. Because the testis can be lost within hours, any sudden severe pain is treated as torsion until proved otherwise. The article on [testicular torsion](/patient-guides/testicular-torsion-symptoms-emergency/) explains the signs.
+
+
+The table below shows how the two usually differ.
+
+| Feature | Epididymitis or orchitis | Torsion |
+|---|---|---|
+| Onset | Usually gradual | Sudden |
+| Fever or burning urine | Often present | Not usually |
+| Doppler blood flow | Often increased | Reduced or absent |
+| Urgency | Prompt assessment | Emergency |
+
+## How Is It Diagnosed?
+
+A history, examination, urine tests, swabs when relevant and often a scrotal Doppler ultrasound, which shows increased blood flow in inflammation, unlike in torsion. The doctor may check for urinary problems or prostate involvement.
+
+
+## How Is It Treated?
+
+- **Antibiotics** chosen for the likely cause, when a bacterial infection is present
+- **Rest, scrotal support and pain relief** as the doctor advises
+- **Treatment of partners** when a sexually transmitted infection is found
+- **Supportive care for viral orchitis,** since antibiotics do not treat viruses
+- **Review and treatment of any underlying urinary or prostate problem**
+
+Complete any course exactly as prescribed, and never use leftover antibiotics.
+
+
+## Can It Affect Fertility?
+
+It can. Inflammation may scar the epididymis, causing a blockage, or reduce sperm production, particularly with severe or repeated infection and with mumps orchitis in both testes. Many men recover fully. A semen analysis after recovery helps, especially when a couple is trying to conceive.
+
+
+## When to Seek Help
+
+The guide to [testicular pain, lumps and swellings](/patient-guides/testicular-pain-lumps-swellings-causes/) covers other causes of a painful scrotum. See a doctor if you have a painful, swollen scrotum, burning urine or fever. Seek emergency care for a painful swollen scrotum with fever or sudden severe pain. If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090.
+
+
+## Key Takeaways
+
+- Epididymitis and orchitis are inflammation of the epididymis and testis.
+- Causes include bacteria, sexually transmitted infections and viruses.
+- Torsion must be excluded in any sudden painful scrotum.
+- Complete treatment as prescribed, and check fertility after recovery if needed.
+
+## Frequently Asked Questions
+
+### What is the difference between epididymitis and orchitis?
+
+Epididymitis is inflammation of the tube behind the testis, and orchitis is inflammation of the testis itself. They often occur together.
+
+### Do I need antibiotics?
+
+Only if a bacterial infection is likely. Viral orchitis, such as from mumps, is not treated with antibiotics. A doctor decides.
+
+### Can it cause infertility?
+
+Sometimes, through scarring or reduced sperm production, but many men recover fully. A semen analysis after recovery can check.
+
+### How is it different from torsion?
+
+Torsion is sudden, severe and an emergency. Infection often builds more gradually, but the two can look alike, so examination and a scan are important.
+
+### Should my partner be treated?
+
+When a sexually transmitted infection is found, yes. The doctor advises.
+
+## Related Reading
+
+- [Testicular Pain, Lumps and Swellings: Causes, Warning Signs and When to Act](/patient-guides/testicular-pain-lumps-swellings-causes/)
+- [Testicular Torsion: Sudden Pain and Why Hours Matter](/patient-guides/testicular-torsion-symptoms-emergency/)
+- [How to Do a Testicular Self-Exam and What a Lump Could Mean](/patient-guides/testicular-self-exam-lump/)
+
+
+==============================================================================
+PAGE: Undescended Testis: Surgery Timing and Fertility
+SLUG: patient-guides/undescended-testis-boys-adults
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/undescended-testis-boys-adults/
+MARKDOWN: https://www.androcare.in/patient-guides/undescended-testis-boys-adults.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Undescended testis explained: why timing of surgery matters, what orchidopexy involves, and what adults who were never treated should know about fertility.
+==============================================================================
+
+Home / Patient guides / Undescended testis
+
+# Undescended Testis in Boys and Adults: Timing of Surgery and Fertility Effects
+
+Normally, the testes move down into the scrotum before or soon after birth. Sometimes one or both do not. This is called an undescended testis, and it matters for fertility and long-term health. Here is why timing matters, what treatment involves and what to do if you are an adult who was never treated.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+An undescended testis is one that has not moved into the scrotum. Doctors usually advise surgery, called orchidopexy, in infancy or early childhood, because a testis kept at body temperature may make fewer sperm and carries a higher chance of certain problems later. Adults who were never treated should be assessed, because a retained testis may need to be brought down or removed, and a doctor should check for tumour risk and fertility.
+
+
+## Why Does It Matter?
+
+Sperm production works best a few degrees below body temperature, which is why the testes sit in the scrotum. A testis that stays inside the body or groin is warmer and may produce fewer sperm. An undescended testis also has a higher chance of twisting, and a higher lifetime risk of testicular tumour, though the absolute risk remains low. For these reasons, an undescended testis needs medical attention.
+
+
+## What Are the Signs?
+
+- A scrotum that looks empty or underdeveloped on one or both sides
+- A testis that can be felt in the groin but cannot be brought down
+- A testis that moves in and out, called a retractile testis, which is a different and usually harmless variation
+
+Only an examination can tell these apart.
+
+
+## When Is Surgery Advised in Children?
+
+Doctors generally advise surgery in infancy or early childhood, in line with guidance from paediatric and urology specialists. A paediatric surgeon or urologist advises the exact timing. A testis that has not descended by a few months of age is unlikely to do so afterward on its own. Delay reduces the chance of the testis developing normally.
+
+
+## How Does the Approach Change With Age?
+
+| Stage | Usual approach |
+|---|---|
+| Infancy or early childhood | Orchidopexy, with timing advised by a paediatric surgeon or urologist |
+| Teenager or adult, testis in the groin | Examination, scan and a decision between orchidopexy, removal or monitoring |
+| Both testes affected | Semen analysis and fertility counselling, including sperm retrieval or banking where relevant |
+
+## What Does Surgery Involve?
+
+Orchidopexy is a procedure in which the testis is brought down into the scrotum and fixed there. It is usually done through a small cut in the groin and scrotum. In some cases, a laparoscopic approach is used to find a testis inside the abdomen. The surgeon explains risks, such as bleeding, infection and, uncommonly, shrinkage of the testis if its blood supply is affected.
+
+
+## What If an Adult Was Never Treated?
+
+An adult with an undescended testis should see an andrologist or urologist. The testis may be examined, scanned and assessed. Depending on the situation, options include bringing it down if it is suitable, removing it if it is non-functioning or at risk, or monitoring. Fertility can be assessed with a semen analysis. A man with one normally descended testis often remains fertile. Self-examination of both testes is advisable, as described in the article on [testicular self-examination](/patient-guides/testicular-self-exam-lump/).
+
+
+## Does It Affect Fertility?
+
+It can. Fertility is generally better when treatment was done early and when only one testis was affected. Men with both testes undescended have a higher chance of low sperm count or azoospermia. An andrologist can assess and advise, including on sperm retrieval (TESA, PESA or microTESE) and sperm banking where relevant.
+
+
+## When to Seek Help
+
+If you notice that a boy's scrotum looks empty, or you are an adult with an undescended testis, see a doctor. Seek emergency care now for sudden severe testicular or groin pain, as a testis in the wrong position is more prone to [twisting](/patient-guides/testicular-torsion-symptoms-emergency/). In India, call 108 or 112 or go to the nearest hospital emergency department.
+
+If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090.
+
+
+## Key Takeaways
+
+- An undescended testis should be assessed early, and surgery is usually advised in infancy or early childhood.
+- Untreated, it can affect fertility and carries a higher chance of certain problems.
+- Adults who were never treated should be assessed.
+- Sudden severe pain is an emergency.
+
+## Frequently Asked Questions
+
+### At what age should an undescended testis be treated?
+
+Doctors generally advise surgery in infancy or early childhood. A paediatric surgeon or urologist gives the exact timing.
+
+### Can an undescended testis come down by itself?
+
+Sometimes in the first few months of life, but one that has not descended by then is unlikely to do so afterward.
+
+### Does it cause infertility?
+
+It can reduce sperm production, particularly if both testes are affected or treatment is late. A semen analysis helps assess.
+
+### What if I am an adult with an undescended testis?
+
+See an andrologist or urologist. Options include assessment, bringing the testis down, removing it or monitoring.
+
+## Related Reading
+
+- [Testicular Pain, Lumps and Swellings: Causes, Warning Signs and When to Act](/patient-guides/testicular-pain-lumps-swellings-causes/)
+- [How to Do a Testicular Self-Exam and What a Lump Could Mean](/patient-guides/testicular-self-exam-lump/)
+- [Testicular Torsion: Sudden Pain and Why Hours Matter](/patient-guides/testicular-torsion-symptoms-emergency/)
+
+
+==============================================================================
+PAGE: Varicocele in Teenagers: When to Watch or Treat
+SLUG: patient-guides/varicocele-in-teenagers
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/varicocele-in-teenagers/
+MARKDOWN: https://www.androcare.in/patient-guides/varicocele-in-teenagers.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Varicocele in teenagers is often found by chance. Learn when watching with follow-up is enough, when treatment is considered and what parents should know.
+==============================================================================
+
+Home / Patient guides / Varicocele in teenagers
+
+# Varicocele in Teenagers: When to Watch and When to Operate
+
+A varicocele is often first noticed in the teenage years, sometimes by the boy, sometimes by a parent or doctor, and sometimes only on a school check-up. The finding can alarm families. In most cases, a varicocele in a teenager needs only watching. Here is how it is assessed and when treatment becomes a reasonable option.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+Varicocele is a group of enlarged veins above the testis, much like varicose veins in the leg, and most are on the left side. Many teenage boys have one without any problem, so finding it is a reason to check, not automatically a reason to operate. Treatment is considered for specific reasons such as persistent pain, a smaller testis on the affected side, or abnormal semen in an older adolescent. A specialist examination and scrotal Doppler help decide.
+
+
+## How Common Is It?
+
+According to a review in the Asian Journal of Andrology (Pastuszak and Wang, 2015), about 15% of men have a varicocele. It often becomes noticeable around puberty, when blood flow to the testes increases. Most men with a varicocele, about 8 in 10, have no fertility problem.
+
+
+## Why Does It Form?
+
+Tiny valves inside the veins stop blood from flowing backward. When valves fail, blood pools and the veins stretch. It is more common on the left because the left testicular vein runs a longer path and joins its main vein at a right angle. A varicocele on the right alone, or one that appears suddenly, is checked with a scan.
+
+
+## What Signs Might Be Noticed?
+
+- A "bag of worms" feel above the testis, more visible when standing
+- A dull, dragging ache or heaviness, especially after standing or exercise
+- A smaller testis on the affected side
+- No symptoms at all, which is common
+
+A varicocele is not caused by anything a teenager did, and it is not related to masturbation.
+
+
+## How Is It Assessed?
+
+An examination standing and lying down, and a scrotal Doppler ultrasound to measure testis size on both sides and confirm the veins. The doctor checks growth of both testes over time, because a testis that grows less than its partner is a key concern. Older adolescents may have a semen analysis when appropriate and acceptable to the family, handled sensitively.
+
+
+## When Is Watching Enough?
+
+If there is no pain, both testes are growing similarly and no other concern exists, watching with regular follow-up is a common approach. The doctor typically reviews every six to twelve months, and may repeat scans. Wearing supportive underwear and avoiding heavy straining may ease discomfort.
+
+
+## When Is Treatment Considered?
+
+- Persistent pain that does not respond to simple measures
+- A clearly smaller testis on the affected side, or a growing size difference
+- Abnormal semen in an older adolescent, where assessable
+- Other specific concerns identified by the specialist
+
+Microsurgical varicocele ligation uses an operating microscope to close only the enlarged veins while aiming to preserve the testicular artery and lymph channels. It is usually done as day care through a small cut low in the groin. Risks include fluid collection, infection, bleeding and recurrence, and the surgeon explains these. Dr. G. Rahul Reddy performs microsurgical varicocele ligation himself. Results differ from person to person.
+
+
+## What Should Parents Know?
+
+Teenagers are often embarrassed. A calm approach, privacy at the visit and the offer of a chaperone help. Parents can attend, and the doctor explains in plain words, in English or Telugu. Emphasise that this is a common finding and rarely an emergency. Seek emergency care now for sudden severe testicular pain, which can be [torsion](/patient-guides/testicular-torsion-symptoms-emergency/). In India, call 108 or 112 or go to the nearest hospital emergency department.
+
+
+## When to Seek Help
+
+The guide to [testicular pain, lumps and swellings](/patient-guides/testicular-pain-lumps-swellings-causes/) covers other causes of scrotal pain, and the article on [testicular self-examination](/patient-guides/testicular-self-exam-lump/) shows older boys how to check themselves. If you have noticed a varicocele or heaviness in a teenage son, see a doctor for assessment. If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090. Your name and a preferred day are enough.
+
+
+## Key Takeaways
+
+- Many teenagers have a varicocele without any problem.
+- Watching with regular follow-up is common.
+- Pain, a smaller testis or abnormal semen are reasons to consider treatment.
+- A specialist examination and scan guide the decision.
+
+## Frequently Asked Questions
+
+### Does every teenage varicocele need surgery?
+
+No. Many need only watching. Treatment is considered for pain, a smaller testis on that side or abnormal semen.
+
+### Can a varicocele affect a teenager's fertility later?
+
+In some, yes, particularly when the testis is smaller. Most boys with a varicocele have no fertility problem, and follow-up helps.
+
+### Is it painful?
+
+Often not. Some boys have a dull ache or heaviness after standing.
+
+### How is it diagnosed?
+
+By examination and a scrotal Doppler ultrasound that measures testis size and confirms the veins.
+
+### Is it caused by anything the boy did?
+
+No. It is a vein valve problem and is not caused by activity or habits.
+
+## Related Reading
+
+- [Testicular Pain, Lumps and Swellings: Causes, Warning Signs and When to Act](/patient-guides/testicular-pain-lumps-swellings-causes/)
+- [How to Do a Testicular Self-Exam and What a Lump Could Mean](/patient-guides/testicular-self-exam-lump/)
+- [Testicular Torsion: Sudden Pain and Why Hours Matter](/patient-guides/testicular-torsion-symptoms-emergency/)
+
+
+==============================================================================
+PAGE: Adult Circumcision: Reasons, Techniques and Recovery
+SLUG: patient-guides/adult-circumcision-reasons-techniques-recovery
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/adult-circumcision-reasons-techniques-recovery/
+MARKDOWN: https://www.androcare.in/patient-guides/adult-circumcision-reasons-techniques-recovery.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Adult circumcision explained: medical reasons, alternatives, techniques, week-by-week recovery, risks, aftercare and how to decide with a doctor.
+==============================================================================
+
+Home / Patient guides / Adult circumcision
+
+# Adult Circumcision: Why It Is Done, Techniques, Recovery and Risks
+
+Adult circumcision is something many men consider, and most delay asking questions because the subject feels private. The reasons range from a tight foreskin and repeated infections to hygiene, comfort, cultural or personal preference. Below are the medical reasons, the options, the techniques, recovery week by week and the risks, so that you can decide with full information.
+
+> **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+Adult circumcision is a minor operation that removes the foreskin, the fold of skin covering the head of the penis. It is usually done as day care under local or other anaesthesia. Medical reasons include a foreskin that is too tight to retract (phimosis), repeated infections of the head and foreskin (balanitis), scarring from conditions such as lichen sclerosus, and a foreskin that gets stuck behind the head (paraphimosis). Some men choose it for personal, cultural or religious reasons. Recovery usually takes a few weeks, and risks include bleeding, infection and changes in sensation. Alternatives exist for some conditions, and the right choice depends on your situation.
+
+
+## What Is the Foreskin?
+
+The foreskin is a double layer of skin that covers the head of the penis, called the glans. In most uncircumcised men, it slides back during an erection or on request, which allows the head to be cleaned and exposed. The inner layer is moist and thin, and the outer layer continues the skin of the shaft. Under the head lies the frenulum, a small band of tissue that connects the foreskin to the underside of the glans.
+
+A healthy foreskin retracts easily and does not cause pain. Problems arise when it is too tight, scarred, inflamed or injured.
+
+
+## What Is Circumcision?
+
+Circumcision is the surgical removal of the foreskin. In adults, it is generally done as a planned day care procedure in a clean, private setting. The amount of skin removed is planned with the patient, ranging from a tighter to a looser result. Once the foreskin is removed, the head of the penis is permanently exposed.
+
+
+## Why Do Adults Choose or Need Circumcision?
+
+### Medical reasons
+
+- **Phimosis:** a foreskin that is too tight to pull back, causing pain, tearing or difficulty cleaning. When creams and gentle stretching do not work, circumcision may be advised. The article on [phimosis in adults](/patient-guides/phimosis-in-adults-treatment/) covers the options.
+- **Recurrent balanitis:** repeated inflammation or infection of the head and foreskin, common in men with diabetes. The article on [balanitis in diabetic men](/patient-guides/balanitis-in-diabetic-men/) explains why it recurs.
+- **Lichen sclerosus:** a skin condition that scars and tightens the foreskin. Circumcision often helps, though follow-up remains important.
+- **Paraphimosis:** a foreskin trapped behind the head, which is an emergency. Circumcision is often advised afterward to prevent recurrence. The article on [paraphimosis](/patient-guides/paraphimosis-stuck-foreskin-emergency/) explains what to do.
+- **Short frenulum with tearing:** sometimes treated with a smaller procedure called frenuloplasty. The article on the [short frenulum](/patient-guides/short-frenulum-frenuloplasty/) explains the options.
+- **Scarring after injury or infection**
+- **Certain tumours or pre-cancerous skin changes of the foreskin,** which need specialist assessment
+
+### Preventive and other reasons
+
+Some men choose circumcision for hygiene, comfort or because of cultural or religious reasons. Studies suggest circumcision can lower the chance of some infections, but good hygiene and safer sex remain important, and circumcision is not a reason by itself to skip protection.
+
+### What is not a good reason
+
+Circumcision is not a treatment for erectile dysfunction, infertility or low desire. It should not be done to "fix" unrealistic worries about appearance or size. If you are unsure of your reasons, a conversation with a doctor helps.
+
+
+## Are There Alternatives?
+
+Many foreskin problems can be treated without surgery, and a doctor will usually discuss these first when they are suitable.
+
+| Condition | Options tried first | When circumcision is considered |
+|---|---|---|
+| Phimosis | Prescribed steroid cream with gentle stretching, or preputioplasty | Scarring, or when other treatment has failed |
+| Recurrent balanitis | Treating the infection, hygiene advice, diabetes control and avoiding irritants | Repeated attacks despite good control, or a tight foreskin |
+| Short frenulum | Frenuloplasty | Foreskin also tight, scarred or repeatedly infected |
+| Lichen sclerosus | Specific medicines under specialist care | Scarring or tightening of the foreskin |
+
+Circumcision remains the most definitive option for some conditions, and a doctor explains the benefits, risks and alternatives so that you can decide.
+
+
+## How Do You Prepare?
+
+### The consultation
+
+The andrologist asks about symptoms, previous infections, diabetes, bleeding problems, allergies, medicines and what you hope to achieve. You are examined in a closed room, with a chaperone if you ask. The doctor explains your options, including the alternatives above.
+
+### Tests and checks
+
+Blood tests, including blood sugar, may be advised, especially if you have diabetes. Any infection should be treated before surgery. Tell the doctor about blood thinners and other medicines, and do not stop any without advice.
+
+### Before the day
+
+Follow the clinic's instructions on eating and drinking if sedation or general anaesthesia is planned. Arrange for someone to accompany you. Wear loose clothing and bring comfortable underwear. Trim or shave as advised.
+
+
+## How Is Circumcision Done?
+
+### Anaesthesia
+
+Most adult circumcisions are done under local anaesthesia, sometimes with sedation, or under spinal or general anaesthesia when appropriate. The choice depends on your health, preference and the procedure. The anaesthesia team explains the options and risks.
+
+### Techniques
+
+Several techniques exist. The surgeon selects what is best for you, and each has advantages and limits.
+
+- **Conventional (open) technique:** the foreskin is cut away with a scalpel or scissors, bleeding vessels are sealed, and the edges are stitched. It allows careful control of how much skin is removed.
+- **Device-assisted techniques, including stapler circumcision:** a disposable device helps guide the cut and closes the wound, and it may shorten the procedure. Androcare offers stapler circumcision. These devices are not suitable for every man, particularly where there is scarring or infection.
+- **Laser or electrocautery-assisted methods:** used by some surgeons to cut or seal tissue, with similar outcomes in suitable cases.
+
+No technique is universally best. Careful planning, sterile conditions and an experienced surgeon matter more than the tool.
+
+### What happens during the procedure
+
+You are positioned comfortably, the area is cleaned, anaesthesia is given and the foreskin is removed according to plan. Stitches are placed, usually dissolvable, and a light dressing is applied. The procedure often takes under an hour. You are observed briefly and usually go home the same day with instructions.
+
+
+## What Is Recovery Like?
+
+Recovery varies from person to person. A general pattern is below, and your surgeon gives specific advice. The article on [recovery after circumcision](/patient-guides/recovery-after-circumcision-week-by-week/) gives a week-by-week guide.
+
+- **First days:** soreness, swelling and some bruising are common. Pain relief as prescribed helps. Keep the area clean and dry, and wear loose underwear.
+- **First one to two weeks:** swelling and tenderness gradually ease, and stitches dissolve. Avoid heavy exercise, cycling and straining. Morning erections may be uncomfortable.
+- **Around two to four weeks:** most men return to normal daily activity and desk work earlier, with healing continuing.
+- **Sexual activity:** most surgeons advise a break from sex and masturbation for around four to six weeks, until healing is complete. Your surgeon gives the exact advice.
+
+Follow-up visits check healing and remove any dressings or non-dissolvable stitches.
+
+
+## What Are the Risks and Possible Complications?
+
+Every operation carries risk. A doctor explains these before you consent.
+
+- **Bleeding or a collection of blood:** may need dressing, pressure or occasionally a return to theatre
+- **Infection:** treated with antibiotics and wound care
+- **Swelling and bruising:** common and usually settle
+- **Too much or too little skin removed:** can affect comfort and appearance and rarely needs further surgery
+- **Scarring or a tight scar ring**
+- **Change in sensation:** the head becomes more exposed, and some men notice a difference in sensitivity
+- **Injury to nearby structures:** rare, such as the urethra
+- **Anaesthesia risks:** explained by the anaesthesia team
+- **Dissatisfaction with the appearance**
+
+Rare complications may need further procedures. Choosing an experienced surgeon and following aftercare reduce risk.
+
+
+## How Does It Affect Sex and Sensation?
+
+Circumcision removes skin that contains nerve endings and some men notice a change in sensitivity, while others notice little or none. Studies report mixed findings, and experiences vary. Sexual function, erections and fertility are generally not affected. Discuss your expectations with the doctor beforehand, and be wary of anyone promising dramatic improvements in performance or stamina.
+
+
+## Does It Affect Fertility?
+
+No. Circumcision does not change sperm production or the ability to father a child. If fertility is a concern, an andrologist can assess it separately.
+
+
+## Is It Suitable for Men With Diabetes?
+
+Yes, but diabetes needs careful control before and after surgery, because high sugar slows healing and raises the risk of infection. Many men with diabetes have repeated balanitis, as the article on [balanitis in diabetic men](/patient-guides/balanitis-in-diabetic-men/) explains, and benefit from circumcision once sugar is well controlled. The doctor may adjust the timing and ask for blood tests.
+
+
+## What Does Aftercare Involve?
+
+- Keep the area clean and dry, as advised
+- Take only the prescribed pain relief and antibiotics, if any
+- Wear loose underwear and avoid friction
+- Avoid heavy lifting, cycling and strenuous exercise for the advised period
+- Avoid sexual activity until your surgeon clears you
+- Do not pick at stitches or scabs
+- Contact the clinic if bleeding, severe swelling, rising pain, fever or discharge develops
+
+
+## When Should You Call the Doctor After Surgery?
+
+Call the surgeon promptly for bleeding that soaks the dressing, increasing pain or swelling, redness spreading from the wound, pus, fever, or difficulty passing urine. Seek emergency care now if you cannot pass urine or bleeding does not stop with gentle pressure. In India, call 108 or 112 or go to the nearest hospital emergency department.
+
+
+## What Questions Should You Ask Your Surgeon?
+
+- Why do you recommend circumcision for me, and what are the alternatives?
+- Which technique will you use, and why?
+- What type of anaesthesia will be used?
+- How much skin will be removed, and can I discuss the planned result?
+- Who will do the procedure, and who will see me afterward?
+- What are the main risks in my case?
+- What does recovery look like, and when can I return to work and to sex?
+- What should I do if there is a problem after I go home?
+
+
+## Which Myths About Circumcision Are Wrong?
+
+- **"Circumcision cures erectile problems."** It does not. Erection difficulty needs its own assessment.
+- **"It makes you last longer."** Results vary, and it is not a treatment for ejaculation problems.
+- **"It is too painful as an adult."** Anaesthesia and pain relief keep it manageable, though recovery involves soreness.
+- **"It is only for religious reasons."** Many adults need it for medical reasons.
+- **"There is nothing else to try."** For several conditions, creams, stretching or preputioplasty are options first.
+
+
+## Is Circumcision Right for You?
+
+The decision should be yours, made with a doctor who has examined you and explained the choices. A few questions can help you reflect.
+
+- Is there a medical problem that circumcision would treat, such as a tight foreskin that tears, repeated infections or scarring?
+- Have simpler options been tried or discussed, such as cream, stretching or a foreskin-preserving procedure?
+- Are my reasons clear, and are my expectations realistic?
+- Am I comfortable with the permanent nature of the change?
+- Have I discussed it with my partner, if relevant?
+- Is my diabetes or any other condition well controlled before surgery?
+
+If you are unsure, it is reasonable to take time or get a second opinion.
+
+
+## What Mistakes Should You Avoid?
+
+- Choosing a clinic by price or promotion rather than by the surgeon's experience and explanation
+- Skipping the pre-operative check, including blood sugar
+- Having surgery during an active infection
+- Returning to sex, cycling or heavy exercise too early
+- Picking at stitches or scabs
+- Ignoring warning signs such as spreading redness, pus or bleeding
+- Expecting circumcision to treat erectile dysfunction or ejaculation problems
+- Using home or unlicensed practitioners
+
+
+## How Should You Plan Your Time Off?
+
+Most men plan around a few days of rest at home, a gradual return to desk work in the first days to couple of weeks and a longer pause from physical work, exercise and sex. Arrange transport, loose clothing and someone to help on the first day. If your work is physical or involves long travel, discuss it with the surgeon beforehand.
+
+
+## What Does Follow-Up Look Like?
+
+You are usually seen again within the first week or two to check the wound, and later to confirm healing. Non-dissolvable stitches or dressings, if used, are removed at these visits. The surgeon reviews the appearance, comfort and any concerns, and advises when sex and full exercise can resume. If the foreskin was removed for lichen sclerosus, longer-term follow-up is advised to watch for changes at the urethral opening and skin.
+
+
+## How Does Circumcision Affect Partners?
+
+Partners often have questions about appearance, sensation and timing of sex. Discussing the plan beforehand reduces surprises. Agree that sex will wait until the surgeon clears you, plan other ways to stay close and expect that sensitivity of the head may feel different for a while. Open conversation avoids misunderstandings.
+
+## What Happens at a First Visit to Androcare?
+
+At Androcare Andrology and Men's Health Institute in Jubilee Hills, Hyderabad, the first visit is a private conversation in a closed room with Dr. G. Rahul Reddy, a Consultant Microsurgical Andrologist, who sees patients himself and explains each option in English or Telugu. Booking is done on WhatsApp, and a reason such as "a private matter" is enough. Androcare runs a circumcision clinic that offers stapler, cosmetic and conventional circumcision, and preputioplasty as a foreskin-preserving option. Day care surgery is arranged when it will help, and he performs procedures himself. You leave with a written plan that covers alternatives where they exist.
+
+
+## What Does Circumcision Cost?
+
+Cost depends on the technique, anaesthesia, any tests, medicines and follow-up. Androcare explains fees before anything is done, and you can ask for a written estimate. No fees are quoted here.
+
+
+## How Should You Prepare for Your Visit?
+
+- Note your symptoms, how long they have been present and what you have tried
+- Mention diabetes, blood thinners, allergies and previous surgery
+- List all medicines you take
+- Think about why you are considering circumcision and what you hope it will achieve
+- Consider whether you would like your partner to join, if relevant
+- Arrange the day of the procedure so you can rest afterward
+
+Doctors see these concerns regularly, and a calm, clear conversation helps you choose well.
+
+
+## How Do You Choose Where and by Whom It Is Done?
+
+A procedure like this is best done by a surgeon who examines you personally, explains the options and risks, performs the procedure himself and sees you afterward. Ask who will operate, what anaesthesia is planned, how complications are handled and how you can reach the team after you go home. A clean, properly equipped day care setting matters. Be cautious about promotions that treat circumcision as a quick, no-questions service.
+
+## When to Seek Help
+
+See a doctor if the foreskin is too tight to pull back, if you have repeated soreness or infection under the foreskin, if skin is tearing or scarring, or if you are considering circumcision for any reason. Seek emergency care for a foreskin stuck behind the head of the penis, as described in the box near the top.
+
+
+## Key Takeaways
+
+- Circumcision removes the foreskin and is usually done as day care.
+- Medical reasons include phimosis, repeated infection, scarring and paraphimosis.
+- Alternatives such as creams, stretching and preputioplasty suit some men.
+- Recovery takes a few weeks, and risks include bleeding, infection and change in sensation.
+- It does not affect fertility and is not a treatment for erection or ejaculation problems.
+
+
+## Book a Private Consultation
+
+A good decision begins with understanding your options. If you would like a private consultation, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090. Your name and a preferred day are enough.
+
+## Frequently Asked Questions
+
+### Why do adults get circumcised?
+
+For medical reasons such as a tight foreskin, repeated infection, scarring or a trapped foreskin, and sometimes for personal, cultural or religious reasons.
+
+### Is adult circumcision painful?
+
+Anaesthesia prevents pain during the procedure. Soreness afterward is common and is managed with prescribed pain relief.
+
+### How long is recovery?
+
+Most men return to normal activity within a couple of weeks, and sexual activity is usually delayed for four to six weeks. Your surgeon gives exact advice.
+
+### Does circumcision affect sexual function or fertility?
+
+Fertility and erections are generally unaffected. Some men notice a change in sensitivity.
+
+### Are there alternatives to circumcision?
+
+For some conditions, yes, such as steroid creams, stretching, preputioplasty and frenuloplasty. A doctor explains which suit you.
+
+### Can men with diabetes have circumcision?
+
+Yes, once blood sugar is well controlled, since high sugar slows healing and raises infection risk.
+
+### What are the main risks?
+
+Bleeding, infection, swelling, scarring, changes in skin amount or sensation and, rarely, injury to nearby structures. A doctor explains these before consent.
+
+## Related Reading
+
+- [Phimosis in Adults: Steroid Cream, Stretching or Surgery?](/patient-guides/phimosis-in-adults-treatment/)
+- [Balanitis and Foreskin Infections in Diabetic Men: Why They Keep Coming Back](/patient-guides/balanitis-in-diabetic-men/)
+- [Paraphimosis: A Foreskin That Will Not Go Back Is an Emergency](/patient-guides/paraphimosis-stuck-foreskin-emergency/)
+- [Recovery After Circumcision: A Week-by-Week Guide](/patient-guides/recovery-after-circumcision-week-by-week/)
+- [Short Frenulum (Frenulum Breve): Tearing, Pain and Frenuloplasty](/patient-guides/short-frenulum-frenuloplasty/)
+
+
+==============================================================================
+PAGE: Phimosis in Adults: Cream, Stretching or Surgery?
+SLUG: patient-guides/phimosis-in-adults-treatment
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/phimosis-in-adults-treatment/
+MARKDOWN: https://www.androcare.in/patient-guides/phimosis-in-adults-treatment.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Phimosis in adults can often be treated without surgery. Compare steroid cream, stretching, preputioplasty and circumcision and learn what to avoid.
+==============================================================================
+
+Home / Patient guides / Phimosis
+
+# Phimosis in Adults: Steroid Cream, Stretching or Surgery?
+
+A foreskin that will not pull back, or that tears, cracks or hurts when you try, is a common reason men seek help. This condition, phimosis in adults, is treatable, and surgery is not always the first step. Here are the causes and the options.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+Phimosis is a foreskin that is too tight to retract over the head of the penis. In adults, it may come from scarring after infections, diabetes, skin conditions such as lichen sclerosus or repeated tearing. Treatment options include prescribed steroid cream with gentle stretching, a foreskin-preserving procedure called preputioplasty, and circumcision. The right choice depends on the cause, the degree of tightness and your preference, and a doctor explains each.
+
+
+## What Are the Signs?
+
+- A foreskin that cannot be pulled back fully
+- Pain, tearing or bleeding on retraction or during sex
+- Ballooning of the foreskin when passing urine
+- Repeated soreness or infection under the foreskin
+- Whitish, hardened or scarred skin at the tip of the foreskin
+- Difficulty keeping the area clean
+
+
+## What Causes It in Adults?
+
+- Repeated infection or inflammation, called balanitis, which is common in men with diabetes (see [balanitis in diabetic men](/patient-guides/balanitis-in-diabetic-men/))
+- Lichen sclerosus, a skin condition that scars and tightens skin
+- Scarring from tearing or forceful retraction
+- Persistent tightness since childhood
+
+A doctor examines the foreskin and may check blood sugar.
+
+
+## What Are the Treatment Options?
+
+| Option | What it involves | Foreskin kept? |
+|---|---|---|
+| Steroid cream with stretching | Prescribed cream and gentle stretching over weeks | Yes |
+| Preputioplasty | Minor procedure that widens the tight ring | Yes |
+| Circumcision | Removal of the foreskin | No |
+| Treating the cause | Diabetes control, treating infection, specialist care for lichen sclerosus | Yes |
+
+Androcare's circumcision clinic offers preputioplasty as well as circumcision, so the choice can be made after examination.
+
+### Steroid cream with gentle stretching
+
+A doctor may prescribe a steroid cream, applied to the tight skin for a number of weeks, along with gentle stretching as taught. Many men improve without surgery. Use only what is prescribed, and do not force the foreskin back.
+
+### Preputioplasty
+
+A minor procedure that widens the tight ring while keeping the foreskin. If the tight band is the frenulum rather than the foreskin ring, see the article on the [short frenulum](/patient-guides/short-frenulum-frenuloplasty/). It may suit men who prefer to avoid circumcision, depending on the amount of scarring.
+
+### Circumcision
+
+Removal of the foreskin is the most definitive option, especially for scarring, lichen sclerosus or repeated infections. The guide to [adult circumcision](/patient-guides/adult-circumcision-reasons-techniques-recovery/) explains the technique and recovery.
+
+### Treating the underlying cause
+
+Controlling diabetes and treating infection reduce recurrence. Lichen sclerosus needs specialist follow-up.
+
+
+## What Should You Avoid?
+
+- Forcing the foreskin back, which can cause tearing and scarring
+- Using strong creams or home remedies without advice
+- Ignoring repeated infections
+
+
+## When Is It an Emergency?
+
+A foreskin that is pulled back and stuck behind the head of the penis, becoming swollen and painful, is [paraphimosis](/patient-guides/paraphimosis-stuck-foreskin-emergency/), an emergency. Seek emergency care now. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
+
+
+## When to Seek Help
+
+See a doctor if the foreskin is tight, painful or recurrently infected. If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090. Your name and a preferred day are enough.
+
+
+## Key Takeaways
+
+- Phimosis is a foreskin too tight to retract.
+- Cream and stretching help many men.
+- Preputioplasty preserves the foreskin, and circumcision is the definitive option.
+- Never force the foreskin back.
+
+## Frequently Asked Questions
+
+### Can phimosis be treated without surgery?
+
+Often, yes. Prescribed steroid cream with gentle stretching helps many men. A doctor advises.
+
+### What is preputioplasty?
+
+A minor procedure that widens the tight foreskin while preserving it.
+
+### When is circumcision needed?
+
+For significant scarring, lichen sclerosus, repeated infections or when other treatments fail.
+
+### Is phimosis linked to diabetes?
+
+Yes. Diabetes raises the chance of repeated infection and scarring.
+
+### Should I force the foreskin back?
+
+No. It can cause tearing, scarring and, if it gets stuck, an emergency.
+
+## Related Reading
+
+- [Adult Circumcision: Why It Is Done, Techniques, Recovery and Risks](/patient-guides/adult-circumcision-reasons-techniques-recovery/)
+- [Balanitis and Foreskin Infections in Diabetic Men: Why They Keep Coming Back](/patient-guides/balanitis-in-diabetic-men/)
+- [Paraphimosis: A Foreskin That Will Not Go Back Is an Emergency](/patient-guides/paraphimosis-stuck-foreskin-emergency/)
+- [Short Frenulum (Frenulum Breve): Tearing, Pain and Frenuloplasty](/patient-guides/short-frenulum-frenuloplasty/)
+
+
+==============================================================================
+PAGE: Balanitis in Diabetic Men: Why It Keeps Returning
+SLUG: patient-guides/balanitis-in-diabetic-men
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/balanitis-in-diabetic-men/
+MARKDOWN: https://www.androcare.in/patient-guides/balanitis-in-diabetic-men.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Balanitis in diabetic men keeps returning when sugar control, hygiene and a tight foreskin are not addressed. Learn the causes, treatment and prevention.
+==============================================================================
+
+Home / Patient guides / Balanitis and diabetes
+
+# Balanitis and Foreskin Infections in Diabetic Men: Why They Keep Coming Back
+
+Balanitis is soreness and inflammation of the head of the penis, often with the foreskin involved. Balanitis in diabetic men is more common, and it often keeps coming back. Treating only the rash while ignoring blood sugar rarely solves the problem. Here is why that happens and what helps.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+Balanitis is inflammation of the head of the penis, called balanoposthitis when the foreskin is also affected. In men with diabetes, high sugar in the urine and skin feeds yeast and bacteria, so infections return easily, particularly under a tight foreskin. Treatment combines medicine for the infection, careful hygiene, good diabetes control and, for repeated attacks or a tight foreskin, sometimes circumcision.
+
+
+## What Are the Signs?
+
+- Redness, soreness or swelling of the head of the penis
+- Itching or burning
+- A white, cheesy coating or discharge under the foreskin
+- A bad smell
+- Painful retraction of the foreskin
+- Pain with sex or passing urine
+
+
+## Why Is It More Common in Diabetes?
+
+Sugar in the urine and on the skin gives yeast, such as Candida, a place to grow. Diabetes can also weaken the skin's defences and slow healing. A tight foreskin traps moisture and makes cleaning difficult, and the article on [phimosis in adults](/patient-guides/phimosis-in-adults-treatment/) explains how that is treated. For these reasons, recurrent balanitis may be one of the first signs that blood sugar is poorly controlled. Men who develop it without known diabetes should have their sugar checked.
+
+
+## Why Does It Keep Coming Back?
+
+| Reason | Why it matters | What helps |
+|---|---|---|
+| High blood sugar | Feeds yeast and bacteria | Better diabetes control |
+| Tight foreskin | Traps moisture, hard to clean | A doctor may advise treating the tightness |
+| Partial treatment | Infection not fully cleared | Finish the course the doctor prescribes |
+| Irritants | Strong soaps and perfumes inflame the skin | Gentle washing and drying |
+| Skin conditions | Scarring conditions can mimic or add to infection | Examination by a doctor |
+
+## How Is It Treated?
+
+- Anti-fungal or antibiotic treatment, as the doctor finds appropriate after examination and, if needed, a swab
+- Gentle washing with water or a mild, non-irritating cleanser, followed by careful drying
+- Avoiding irritants such as strong soaps, perfumed products and over-washing
+- Control of blood sugar, which is the most important long-term step
+- Treatment of a partner if the doctor advises
+
+Never use leftover antibiotics or strong creams without advice. Partial treatment makes recurrence more likely.
+
+
+## How Can You Prevent It?
+
+- Keep blood sugar in the range your doctor advises
+- Wash and dry under the foreskin daily
+- Wear clean, breathable cotton underwear
+- Change out of damp clothes promptly
+- Avoid irritant soaps and products
+
+## When Does Circumcision Help?
+
+If balanitis keeps returning despite good control and hygiene, or the foreskin is tight or scarred, circumcision may be advised. It removes the area where moisture is trapped. Diabetes should be well controlled before surgery, because high sugar slows healing. See the guide to [adult circumcision](/patient-guides/adult-circumcision-reasons-techniques-recovery/).
+
+
+## When to Seek Help
+
+See a doctor for repeated soreness, redness or discharge. Seek emergency care now for a foreskin stuck behind the head of the penis ([paraphimosis](/patient-guides/paraphimosis-stuck-foreskin-emergency/)), or for a painful, swollen penis with fever. In India, call 108 or 112 or go to the nearest hospital emergency department.
+
+If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090.
+
+
+## Key Takeaways
+
+- Diabetes makes balanitis common and recurrent.
+- Treat the infection and the sugar control together.
+- Good hygiene and the right clothing help.
+- Circumcision is an option for repeated attacks or a tight foreskin.
+
+## Frequently Asked Questions
+
+### Why do I keep getting balanitis?
+
+Common reasons are poorly controlled diabetes, a tight foreskin, and incomplete treatment or irritants. A doctor finds the cause.
+
+### Can balanitis be a sign of diabetes?
+
+Yes. Repeated balanitis can be an early sign, so blood sugar should be checked.
+
+### Is it a sexually transmitted infection?
+
+Not usually, but some infections can look similar. A doctor can examine and test if needed.
+
+### Will circumcision stop it?
+
+It often reduces recurrence, especially with a tight foreskin, but good sugar control still matters.
+
+### Can I use over-the-counter creams?
+
+Not without advice. The wrong cream can worsen the problem or mask other conditions.
+
+## Related Reading
+
+- [Adult Circumcision: Why It Is Done, Techniques, Recovery and Risks](/patient-guides/adult-circumcision-reasons-techniques-recovery/)
+- [Phimosis in Adults: Steroid Cream, Stretching or Surgery?](/patient-guides/phimosis-in-adults-treatment/)
+- [Paraphimosis: A Foreskin That Will Not Go Back Is an Emergency](/patient-guides/paraphimosis-stuck-foreskin-emergency/)
+
+
+==============================================================================
+PAGE: Paraphimosis: A Stuck Foreskin Is an Emergency
+SLUG: patient-guides/paraphimosis-stuck-foreskin-emergency
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/paraphimosis-stuck-foreskin-emergency/
+MARKDOWN: https://www.androcare.in/patient-guides/paraphimosis-stuck-foreskin-emergency.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Paraphimosis is a foreskin stuck behind the head of the penis. Learn the signs, what to do straight away, how it is treated and how to prevent it.
+==============================================================================
+
+Home / Patient guides / Paraphimosis
+
+# Paraphimosis: A Foreskin That Will Not Go Back Is an Emergency
+
+Paraphimosis happens when the foreskin is pulled behind the head of the penis and cannot be brought forward again. The trapped band tightens, the head swells and blood flow can be affected. It is an emergency, and early care often allows simple treatment. Here is what to do.
+
+> **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+Paraphimosis is a foreskin trapped behind the head of the penis, causing pain and swelling. It is an emergency because the swelling worsens the squeeze and can reduce blood flow to the head. Go to a hospital emergency department without delay. Doctors usually reduce the swelling and bring the foreskin forward, and circumcision is often advised afterward to stop it returning.
+
+
+## What Are the Signs?
+
+- A foreskin that is pulled back and will not come forward
+- A swollen, painful head of the penis, sometimes dark or bluish
+- A tight ring of skin behind the head
+- Difficulty passing urine in some cases
+
+## Why Does It Happen?
+
+- Pulling back a tight foreskin and leaving it there, for example after sex, cleaning, a medical examination or a catheter
+- Infection or inflammation
+- Repeated forceful retraction
+- Tight foreskin from phimosis
+
+## How Is It Different From Phimosis?
+
+| Condition | What happens | Urgency |
+|---|---|---|
+| Phimosis | The foreskin is too tight to pull back | Needs treatment, not an emergency |
+| Paraphimosis | The foreskin is pulled back and stuck behind the head | Emergency |
+
+The article on [phimosis in adults](/patient-guides/phimosis-in-adults-treatment/) covers the tight foreskin that often leads to paraphimosis.
+
+## What Should You Do?
+
+1. Go to the nearest hospital emergency department immediately. In India, call 108 or 112 if needed.
+2. Do not wait for the swelling to settle.
+3. Do not force or keep pulling at the foreskin.
+4. A cold pack wrapped in cloth may ease swelling on the way, but it is not a substitute for treatment.
+5. Tell the doctors when it happened.
+
+At Androcare, appointments are by booking and the clinic is not an emergency or casualty service, so this is a situation for a hospital emergency department.
+
+
+## How Is It Treated?
+
+Doctors may use local anaesthesia and techniques to reduce swelling, such as gentle compression, and then bring the foreskin forward. If this does not work, a small cut in the tight band, or other procedures, may be needed. Circumcision is often advised afterward, because paraphimosis can recur. The surgeon explains risks and options.
+
+## How Can You Prevent It?
+
+- Always return the foreskin to its normal position after cleaning, sex or medical care
+- Treat a tight foreskin early
+- Do not force a tight foreskin back
+- Mention it to staff before catheter insertion or examination
+
+
+## When to Seek Help After the Emergency
+
+Once the emergency is over, circumcision is often advised to stop it returning, as the guide to [adult circumcision](/patient-guides/adult-circumcision-reasons-techniques-recovery/) explains, and Androcare's circumcision clinic can plan it. If you would like a private consultation in Hyderabad about preventing recurrence, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090.
+
+
+## Key Takeaways
+
+- A foreskin stuck behind the head is an emergency.
+- Go to a hospital emergency department the same day without delay.
+- Treatment is usually simple if done early.
+- Circumcision is often advised afterward.
+
+## Frequently Asked Questions
+
+### What is paraphimosis?
+
+A foreskin trapped behind the head of the penis that cannot be brought forward. Seek emergency care now. In India, call 108 or 112 or go to the nearest hospital emergency department.
+
+### Can I fix it myself?
+
+No. Forcing it can worsen swelling. Get emergency care.
+
+### Will it cause permanent damage?
+
+It can if left untreated, since the swelling can reduce blood flow. Early treatment usually prevents this.
+
+### Will it happen again?
+
+It can. Circumcision is often advised afterward.
+
+### How do I prevent it?
+
+Always return the foreskin after cleaning or sex and treat a tight foreskin early.
+
+## Related Reading
+
+- [Adult Circumcision: Why It Is Done, Techniques, Recovery and Risks](/patient-guides/adult-circumcision-reasons-techniques-recovery/)
+- [Phimosis in Adults: Steroid Cream, Stretching or Surgery?](/patient-guides/phimosis-in-adults-treatment/)
+- [Balanitis and Foreskin Infections in Diabetic Men: Why They Keep Coming Back](/patient-guides/balanitis-in-diabetic-men/)
+
+
+==============================================================================
+PAGE: Circumcision Recovery in Adults: Week by Week
+SLUG: patient-guides/recovery-after-circumcision-week-by-week
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/recovery-after-circumcision-week-by-week/
+MARKDOWN: https://www.androcare.in/patient-guides/recovery-after-circumcision-week-by-week.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Circumcision recovery in adults, week by week: what is normal, when to return to work and sex, and which signs mean you should call the doctor.
+==============================================================================
+
+Home / Patient guides / Circumcision recovery
+
+# Recovery After Circumcision: A Week-by-Week Guide
+
+Circumcision recovery in adults is usually smooth, and knowing what is normal makes the weeks easier. Every person and every surgeon's advice differs, so treat this as a general guide and follow the instructions you are given.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+Expect soreness, swelling and bruising in the first week, gradual improvement over the next two weeks and full healing at about four to six weeks. Most men return to desk work within days to a couple of weeks and wait four to six weeks before sex or masturbation, as the surgeon advises. Call the doctor for bleeding that soaks the dressing, spreading redness, pus, fever or inability to pass urine.
+
+
+## Recovery at a Glance
+
+| Period | What to expect | Activity |
+|---|---|---|
+| First 24 to 48 hours | Soreness, mild oozing, swelling | Rest at home |
+| Week 1 | Swelling and bruising peak, then ease | Walking only, desk work for some |
+| Weeks 2 to 3 | Stitches dissolve, swelling settles | Back to normal work and light activity |
+| Weeks 4 to 6 | Healing largely complete | Sex and exercise once the surgeon clears you |
+
+## The First 24 to 48 Hours
+
+- Rest, and keep the area clean and dry as advised
+- Take pain relief as prescribed
+- Some oozing on the dressing and mild swelling are common
+- Wear loose underwear to reduce friction
+- Passing urine may sting slightly
+
+
+## Week 1
+
+- Soreness, swelling and bruising peak in the first few days and then begin to ease
+- Bathe or shower as advised, and pat dry gently
+- Walking is fine, but avoid heavy lifting and strenuous exercise
+- Morning erections can be uncomfortable. Many men find that lying on their back helps
+- Keep the follow-up visit for a wound check
+
+
+## Weeks 2 to 3
+
+- Swelling continues to settle and stitches usually dissolve
+- Many men are back to normal work and light activity
+- Continue to avoid cycling, heavy exercise and friction
+- Some tightness or sensitivity of the head is normal and improves
+
+
+## Weeks 4 to 6
+
+- Healing is largely complete, and the scar softens
+- The surgeon reviews and usually clears you for sex and masturbation at around four to six weeks, though advice varies
+- Go back gradually, and use lubricant if it feels dry or sensitive
+
+
+## What Is Normal and What Is Not?
+
+Normal: bruising, mild swelling, tenderness, small amounts of oozing, dissolving stitches, increased sensitivity.
+
+Call the doctor promptly for: bleeding that soaks through the dressing, increasing pain, spreading redness, pus, fever or a bad smell, or if a stitch line opens.
+
+Seek emergency care now if you cannot pass urine or bleeding does not stop with gentle pressure. In India, call 108 or 112 or go to the nearest hospital emergency department.
+
+
+## Tips for Smoother Recovery
+
+- Follow the surgeon's instructions on dressings and bathing
+- Do not pick at scabs or stitches
+- Wear supportive, loose underwear
+- Keep diabetes under control, as high sugar slows healing (see [balanitis in diabetic men](/patient-guides/balanitis-in-diabetic-men/) for why this matters before surgery)
+- Avoid smoking, which slows healing
+- Take only the medicines prescribed for you
+
+
+## When to Seek Help
+
+The guide to [adult circumcision](/patient-guides/adult-circumcision-reasons-techniques-recovery/) explains the reasons, techniques and risks.
+
+If you would like a private consultation in Hyderabad about circumcision, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090. Your name and a preferred day are enough.
+
+
+## Key Takeaways
+
+- Soreness and swelling are normal early and settle over weeks.
+- Healing is mostly complete at four to six weeks.
+- Wait for the surgeon's clearance before sex.
+- Call for bleeding, spreading redness, pus, fever or trouble passing urine.
+
+## Frequently Asked Questions
+
+### How long does swelling last after circumcision?
+
+It usually peaks in the first few days and settles over two to three weeks, though some mild swelling can last longer.
+
+### When can I go back to work?
+
+Many men with desk jobs return within days to a couple of weeks. Your surgeon advises.
+
+### When can I have sex again?
+
+Usually after about four to six weeks, once the surgeon clears you.
+
+### Are erections painful after circumcision?
+
+They can be uncomfortable in the early weeks. This usually eases as healing progresses.
+
+### What signs mean I should call the doctor?
+
+Bleeding that soaks the dressing, spreading redness, pus, fever, increasing pain or trouble passing urine.
+
+## Related Reading
+
+- [Adult Circumcision: Why It Is Done, Techniques, Recovery and Risks](/patient-guides/adult-circumcision-reasons-techniques-recovery/)
+- [Short Frenulum (Frenulum Breve): Tearing, Pain and Frenuloplasty](/patient-guides/short-frenulum-frenuloplasty/)
+- [Balanitis and Foreskin Infections in Diabetic Men: Why They Keep Coming Back](/patient-guides/balanitis-in-diabetic-men/)
+
+
+==============================================================================
+PAGE: Short Frenulum: Tearing, Pain and Frenuloplasty
+SLUG: patient-guides/short-frenulum-frenuloplasty
+TYPE: guide
+URL: https://www.androcare.in/patient-guides/short-frenulum-frenuloplasty/
+MARKDOWN: https://www.androcare.in/patient-guides/short-frenulum-frenuloplasty.md
+LAST_UPDATED: 2026-12-25
+MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-25
+DESCRIPTION: Short frenulum causes pain and tearing during erection or sex. Learn how frenuloplasty works, when circumcision is advised and how to prevent tears.
+==============================================================================
+
+Home / Patient guides / Short frenulum
+
+# Short Frenulum (Frenulum Breve): Tearing, Pain and Frenuloplasty
+
+A short frenulum is a tight band of skin on the underside of the penis, where the frenulum joins the head to the foreskin. It can tug the head downward, cause pain and sometimes tear, often during sex. The problem is common and treatable, and often without removing the foreskin.
+
+Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
+
+
+## Quick Answer
+
+A short frenulum, called frenulum breve, is a tight band under the head of the penis that limits foreskin movement and can cause pain, tugging or tearing during erection or sex. A tear can bleed and heal with scarring, making the problem worse. A small procedure called frenuloplasty releases or lengthens the band, usually as day care, and keeps the foreskin. In some men with other foreskin problems, circumcision is advised instead.
+
+
+## What Are the Signs?
+
+- Pain or a pulling sensation on the underside of the penis during erection
+- A downward bend of the head when the foreskin is pulled back
+- Tearing or bleeding of the frenulum during sex
+- Repeated small tears with scarring
+- Difficulty retracting the foreskin fully
+
+
+## What Causes It?
+
+Some men are born with a short frenulum. Others develop one after scarring from tears, infection or inflammation. A tight foreskin often goes along with it.
+
+
+## What Should You Do After a Tear?
+
+A frenulum tear can bleed more than expected, since the area has many small vessels. Apply gentle, steady pressure with a clean cloth for several minutes. If bleeding does not stop, seek care. Keep the area clean and avoid sex until healed. Seek emergency care now if bleeding is heavy and does not stop with pressure. In India, call 108 or 112 or go to the nearest hospital emergency department.
+
+
+## How Is It Treated?
+
+| Option | When it is used | Foreskin kept? |
+|---|---|---|
+| Observation | Mild cases with no pain or tears | Yes |
+| Frenuloplasty | Small procedure, usually under local anaesthesia, that releases the band and lengthens it | Yes |
+| Circumcision | Foreskin also tight, scarred or repeatedly infected | No |
+
+Recovery from frenuloplasty is usually a few weeks, with a break from sex until healed. Risks include bleeding, infection, scarring and recurrence, and the surgeon explains them.
+
+
+## How Does It Relate to a Tight Foreskin?
+
+A short frenulum often goes along with a tight foreskin. The article on [phimosis in adults](/patient-guides/phimosis-in-adults-treatment/) explains the options for that problem, the guide to [adult circumcision](/patient-guides/adult-circumcision-reasons-techniques-recovery/) covers surgery and the article on [recovery after circumcision](/patient-guides/recovery-after-circumcision-week-by-week/) explains healing.
+
+## When to Seek Help
+
+See a doctor for repeated tearing, pain under the head of the penis or difficulty retracting the foreskin. If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090. Your name and a preferred day are enough.
+
+
+## Key Takeaways
+
+- A short frenulum can cause pain and repeated tears.
+- Frenuloplasty treats it while keeping the foreskin.
+- Circumcision is considered if the foreskin is also affected.
+- Do not ignore repeated tears.
+
+## Frequently Asked Questions
+
+### What is a short frenulum?
+
+A tight band under the head of the penis that limits foreskin movement and can cause pain or tearing.
+
+### Is frenuloplasty painful?
+
+It is done under local anaesthesia. Some soreness afterward is managed with prescribed pain relief.
+
+### Do I need circumcision?
+
+Not always. Frenuloplasty keeps the foreskin. Circumcision is considered if the foreskin is also tight or scarred.
+
+### Can a torn frenulum heal on its own?
+
+Often, but repeated tears can scar and worsen the problem.
+
+### How long before sex after frenuloplasty?
+
+Usually a few weeks, until healing is complete. Your surgeon advises.
+
+## Related Reading
+
+- [Adult Circumcision: Why It Is Done, Techniques, Recovery and Risks](/patient-guides/adult-circumcision-reasons-techniques-recovery/)
+- [Phimosis in Adults: Steroid Cream, Stretching or Surgery?](/patient-guides/phimosis-in-adults-treatment/)
+- [Recovery After Circumcision: A Week-by-Week Guide](/patient-guides/recovery-after-circumcision-week-by-week/)
+
+
+==============================================================================
 END OF COMPLETE MACHINE-READABLE CONTENT
-Generated: 2026-12-23
+Generated: 2026-12-25
 ==============================================================================

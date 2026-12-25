@@ -6,7 +6,7 @@
 // docs/seo-meta.csv. Routes, nav and sitemap are edited by hand.
 //
 // Add one later batch without rewriting published pages:
-//   node scripts/build-guides.mjs --append <batch-3-md-path>
+//   node scripts/build-guides.mjs --append <batch-md-path>   (batch 3 onwards, see LATER_BATCHES)
 // This writes only that batch and extends the existing index and seo-meta.csv.
 
 import fs from "node:fs";
@@ -47,39 +47,27 @@ const PUBLISH_DATES = {
   A11: "2026-12-16",
   A12: "2026-12-17",
 };
-const BATCH_THREE_DATES = {
-  A01: "2026-12-01",
-  A02: "2026-12-03",
-  A03: "2026-12-05",
-  A04: "2026-12-07",
-  A05: "2026-12-09",
-  A06: "2026-12-11",
-  A07: "2026-12-12",
-  A08: "2026-12-14",
-  A09: "2026-12-16",
-  A10: "2026-12-18",
-  A11: "2026-12-20",
-  A12: "2026-12-22",
+// Batches added with --append. `reviewed` is the approval date, so it is not backdated with the publish date.
+const LATER_BATCHES = {
+  3: {
+    dates: ["01", "03", "05", "07", "09", "11", "12", "14", "16", "18", "20", "22"],
+    reviewed: "2026-12-22",
+    oldTopics: "male infertility, azoospermia, trying to conceive and erectile dysfunction",
+    newTopics: "male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation problems and penile health",
+    indexDesc: "Plain-language patient guides on male fertility, erections, ejaculation and penile health, reviewed by Dr. G. Rahul Reddy in Hyderabad.",
+  },
+  4: {
+    dates: ["01", "03", "05", "07", "09", "11", "13", "15", "17", "19", "22", "25"],
+    reviewed: "2026-12-25",
+    oldTopics: "male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation problems and penile health",
+    newTopics: "male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation, penile health, testicular pain and foreskin care",
+    indexDesc: "Plain-language patient guides on male fertility, sexual health, testicular pain and foreskin care, reviewed by Dr. G. Rahul Reddy in Hyderabad.",
+  },
 };
-// Batch 3 was approved on this date, so its review date is not backdated with the publish date.
-const BATCH_THREE_REVIEWED = "2026-12-22";
-const INDEX_DATE = APPEND ? BATCH_THREE_REVIEWED : PUBLISH_DATES.A12;
-
-// Per-article presentation metadata, keyed by article number.
-const ARTICLES = {
-  A01: { cluster: "Trying to conceive", icon: "couple-eval", crumb: "Trying to conceive", pillar: true },
-  A02: { cluster: "Trying to conceive", icon: "cal", crumb: "Fertile window for conception" },
-  A03: { cluster: "Trying to conceive", icon: "route", crumb: "IUI vs IVF vs ICSI" },
-  A04: { cluster: "Trying to conceive", icon: "flask", crumb: "Unexplained infertility" },
-  A05: { cluster: "Trying to conceive", icon: "clock", crumb: "Father's age and fertility" },
-  A06: { cluster: "Trying to conceive", icon: "pill", crumb: "Sperm booster supplements" },
-  A07: { cluster: "Erectile dysfunction", icon: "heart", crumb: "Erectile dysfunction", pillar: true },
-  A08: { cluster: "Erectile dysfunction", icon: "pill", crumb: "Erection tablets" },
-  A09: { cluster: "Erectile dysfunction", icon: "drop", crumb: "Diabetes and erections" },
-  A10: { cluster: "Erectile dysfunction", icon: "act", crumb: "ED and heart disease" },
-  A11: { cluster: "Erectile dysfunction", icon: "brain", crumb: "Performance anxiety" },
-  A12: { cluster: "Erectile dysfunction", icon: "shield", crumb: "Buying ED pills online" },
-};
+const APPEND_BATCH = APPEND ? fs.readFileSync(SOURCES[0] ?? "", "utf8").match(/\bBatch\s*(\d+)\b/i)?.[1] : undefined;
+const LATER = LATER_BATCHES[APPEND_BATCH];
+if (APPEND && (!LATER || SOURCES.length !== 1)) throw new Error("--append takes one approval document for a batch listed in LATER_BATCHES");
+const INDEX_DATE = LATER ? LATER.reviewed : PUBLISH_DATES.A12;
 
 const BATCH_ONE_ARTICLES = {
   A01: { cluster: "Male infertility", icon: "flask", crumb: "Male infertility", pillar: true },
@@ -111,7 +99,23 @@ const BATCH_THREE_ARTICLES = {
   A12: { cluster: "Peyronie's and penile health", icon: "chat", crumb: "Penis size worries" },
 };
 
+const BATCH_FOUR_ARTICLES = {
+  A01: { cluster: "Testicular pain and lumps", icon: "doppler-scan", crumb: "Testicular pain and lumps", pillar: true },
+  A02: { cluster: "Testicular pain and lumps", icon: "zap", crumb: "Testicular torsion" },
+  A03: { cluster: "Testicular pain and lumps", icon: "eye", crumb: "Testicular self-exam" },
+  A04: { cluster: "Testicular pain and lumps", icon: "lab-analysis", crumb: "Epididymitis and orchitis" },
+  A05: { cluster: "Testicular pain and lumps", icon: "growth-up", crumb: "Undescended testis" },
+  A06: { cluster: "Testicular pain and lumps", icon: "vein-ligation", crumb: "Varicocele in teenagers" },
+  A07: { cluster: "Foreskin and circumcision", icon: "stapler-ring", crumb: "Adult circumcision", pillar: true },
+  A08: { cluster: "Foreskin and circumcision", icon: "foreskin-plasty", crumb: "Phimosis" },
+  A09: { cluster: "Foreskin and circumcision", icon: "drop", crumb: "Balanitis and diabetes" },
+  A10: { cluster: "Foreskin and circumcision", icon: "shield", crumb: "Paraphimosis" },
+  A11: { cluster: "Foreskin and circumcision", icon: "cal", crumb: "Circumcision recovery" },
+  A12: { cluster: "Foreskin and circumcision", icon: "cut", crumb: "Short frenulum" },
+};
+
 function articleMeta(batch, id) {
+  if (batch === "4") return BATCH_FOUR_ARTICLES[id];
   if (batch === "3") return BATCH_THREE_ARTICLES[id];
   if (batch === "1") return BATCH_ONE_ARTICLES[id];
   if (batch === "2") return ARTICLES[id];
@@ -120,6 +124,8 @@ function articleMeta(batch, id) {
 
 // Service guide each cluster points to for the last related card.
 const CLUSTER_HUB = {
+  "Testicular pain and lumps": ["/testicular-pain-clinic/", "Testicular pain care", "doppler-scan"],
+  "Foreskin and circumcision": ["/cosmetic-circumcision-preputioplasty/", "Circumcision and preputioplasty", "foreskin-plasty"],
   "Ejaculation and desire": ["/premature-delayed-ejaculation/", "Ejaculation care", "timer-control"],
   "Peyronie's and penile health": ["/sexual-health/", "Sexual health care", "heart"],
   "Male infertility": ["/male-infertility/", "Male infertility care", "flask"],
@@ -129,6 +135,8 @@ const CLUSTER_HUB = {
 };
 
 const CLUSTER_HEADS = {
+  "Testicular pain and lumps": ["Testicular pain and lumps", "Warning signs, causes and what a scan shows."],
+  "Foreskin and circumcision": ["Foreskin and circumcision", "Tight foreskin, infections, surgery and healing."],
   "Ejaculation and desire": ["Ejaculation and desire", "Timing, pain, semen changes and low drive."],
   "Peyronie's and penile health": ["Peyronie's and penile health", "Curves, emergencies, skin changes and size."],
   "Male infertility": ["Male infertility", "Causes, tests and treatment options."],
@@ -269,8 +277,12 @@ function splitSections(body) {
   return { intro, secs };
 }
 
-function art(icon) {
-  return `<svg class="sx-art" viewBox="0 0 400 400" aria-hidden="true"><g class="sx-orb"><circle cx="200" cy="200" r="172" fill="none" stroke="#B9D7E1" stroke-width="1.2" stroke-dasharray="3 8"/><circle cx="372" cy="200" r="7" fill="#E3A13A"/><circle cx="28" cy="200" r="5" fill="#2B87A8"/><circle cx="200" cy="28" r="4" fill="#1C6E8A"/></g><circle cx="200" cy="200" r="128" fill="#E3F1F5"/><circle cx="200" cy="200" r="92" fill="#fff" stroke="#E3EAED" stroke-width="2"/><g class="sx-bob"><svg x="140" y="140" width="120" height="120" viewBox="0 0 24 24" style="color:#1C6E8A"><use href="#i-${icon}"/></svg></g></svg>`;
+// The sprite holds line icons, which fill solid black unless drawn as strokes.
+// Batches 1 and 2 were published without this and are left as they were.
+const LINE_ART = ' fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"';
+
+function art(icon, line = false) {
+  return `<svg class="sx-art" viewBox="0 0 400 400" aria-hidden="true"><g class="sx-orb"><circle cx="200" cy="200" r="172" fill="none" stroke="#B9D7E1" stroke-width="1.2" stroke-dasharray="3 8"/><circle cx="372" cy="200" r="7" fill="#E3A13A"/><circle cx="28" cy="200" r="5" fill="#2B87A8"/><circle cx="200" cy="28" r="4" fill="#1C6E8A"/></g><circle cx="200" cy="200" r="128" fill="#E3F1F5"/><circle cx="200" cy="200" r="92" fill="#fff" stroke="#E3EAED" stroke-width="2"/><g class="sx-bob"><svg x="140" y="140" width="120" height="120" viewBox="0 0 24 24" style="color:#1C6E8A"${line ? LINE_ART : ""}><use href="#i-${icon}"/></svg></g></svg>`;
 }
 
 const ic = (n) => `<svg class="ic"><use href="#i-${n}"/></svg>`;
@@ -344,10 +356,11 @@ for (const ch of doc.chunks) {
   if (!meta) throw new Error(`No presentation metadata configured for batch ${doc.batch} ${id}`);
   const { slug, metaDesc } = doc.seo[id];
   let { titleTag } = doc.seo[id];
-  if (doc.batch === "3" && !titleTag.endsWith("| Androcare")) titleTag += " | Androcare";
-  const date = doc.batch === "3" ? BATCH_THREE_DATES[id] : PUBLISH_DATES[id];
+  const later = LATER_BATCHES[doc.batch];
+  if (later && !titleTag.endsWith("| Androcare")) titleTag += " | Androcare";
+  const date = later ? `2026-12-${later.dates[ch.n - 1]}` : PUBLISH_DATES[id];
   const dateStr = monthName(date);
-  const reviewed = doc.batch === "3" ? BATCH_THREE_REVIEWED : date;
+  const reviewed = later ? later.reviewed : date;
   guideSlugs.push(slug);
 
   for (const re of BANNED) {
@@ -439,7 +452,7 @@ for (const ch of doc.chunks) {
   const hub = CLUSTER_HUB[meta.cluster] ?? ["/", "Androcare", "building"];
   const hubCard = `<a class="fh-rc sp-up" href="${hub[0]}">${ic(hub[2])}<b>${hub[1]} at Androcare</b><span>Service guide</span><em>Read the guide ${ic("arrow")}</em></a>`;
 
-  const html = `<main id="top" class="sp"><section class="sp-hero sx-hero"><div class="wrap sp-hero-in"><div class="sp-hero-copy"><nav class="fh-crumb sp-up" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/${SECTION}/">${SECTION_LABEL}</a><span>/</span><b>${esc(meta.crumb)}</b></nav><span class="sp-kick sp-up">${ic(meta.icon)}${esc(meta.cluster)} · patient guide</span><h1 class="sp-h1"><span class="sp-rv"><span>${inline(h1)}</span></span></h1><p class="sp-dek sp-up">${inline(quickPara)}<br><span class="sx-upd">${ic("clock")}Published ${dateStr} · Last medically reviewed ${monthName(reviewed)}</span></p><div class="sp-acts sp-up"><a class="btn btn-c" href="#detail">Read the full guide <span class="o">${ic("arrow")}</span></a></div></div><div class="sx-vis sp-up">${art(meta.icon)}</div></div></section>
+  const html = `<main id="top" class="sp"><section class="sp-hero sx-hero"><div class="wrap sp-hero-in"><div class="sp-hero-copy"><nav class="fh-crumb sp-up" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/${SECTION}/">${SECTION_LABEL}</a><span>/</span><b>${esc(meta.crumb)}</b></nav><span class="sp-kick sp-up">${ic(meta.icon)}${esc(meta.cluster)} · patient guide</span><h1 class="sp-h1"><span class="sp-rv"><span>${inline(h1)}</span></span></h1><p class="sp-dek sp-up">${inline(quickPara)}<br><span class="sx-upd">${ic("clock")}Published ${dateStr} · Last medically reviewed ${monthName(reviewed)}</span></p><div class="sp-acts sp-up"><a class="btn btn-c" href="#detail">Read the full guide <span class="o">${ic("arrow")}</span></a></div></div><div class="sx-vis sp-up">${art(meta.icon, !!later)}</div></div></section>
 <section class="pad sp-sec sp-mist" id="summary"><div class="wrap"><div class="sp-head sp-up"><span class="eb"><span class="b"></span>In 60 seconds</span><h2 class="sp-h2">Key points, <span class="sp-ac">at a glance.</span></h2></div><div class="sx-grid" style="--c:${Math.min(4, keyPoints.length)}">${cards}</div></div></section>
 <section class="pad sp-sec" id="detail"><div class="wrap sx-legal"><nav class="sx-toc" aria-label="Contents"><b>Contents</b>${toc.join("")}<a href="#questions"><span>Q</span>Questions</a></nav><div class="sx-art2">${introBlocks}${docSecs.join("")}</div></div></section>
 <section class="pad sp-sec sp-mist" id="questions"><div class="wrap"><div class="sp-head sp-up"><span class="eb"><span class="b"></span>Questions</span><h2 class="sp-h2">What patients <span class="sp-ac">usually ask.</span></h2></div><div class="fh-qs sp-up">${faqHtml}</div><p class="srcnote sp-up">This page is for general information and does not replace a consultation with a qualified doctor.</p><div class="sx-review sp-up"><span class="p5"><picture><source srcset="/images/doctors/dr-g-rahul-reddy-avatar.webp" type="image/webp"><img src="/images/doctors/dr-g-rahul-reddy-avatar.jpg" alt="Dr. G. Rahul Reddy" width="800" height="800" loading="lazy" decoding="async"></picture></span><p>${REVIEWER_LINE}</p></div><div class="sx-note sp-up">${ic("shield")}<p>These guides are general information, not advice for your own case. A diagnosis needs a consultation. Read the <a href="/terms/#disclaimer">medical disclaimer</a>.</p></div></div></section>
@@ -569,8 +582,7 @@ function appendToIndex() {
   const { sections } = renderSections(indexCards);
   const published = new Set([...html.matchAll(new RegExp(`href="/${SECTION}/([a-z0-9-]+)/"`, "g"))].map((m) => m[1])).size;
   const total = published + indexCards.length;
-  const oldTopics = "male infertility, azoospermia, trying to conceive and erectile dysfunction";
-  const newTopics = "male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation problems and penile health";
+  const { oldTopics, newTopics } = LATER;
   const retitle = (text) => text
     .replace(`${published} in-depth patient guides`, `${total} in-depth patient guides`)
     .replaceAll(oldTopics, newTopics);
@@ -703,7 +715,7 @@ ${indexCards.map((c) => `- [${c.h1}](/${SECTION}/${c.slug}/)`).join("\n")}
   if (APPEND) {
     const at = withoutGuides.findIndex((l) => l.startsWith(`${SECTION},`));
     if (at !== -1) {
-      const desc = "Plain-language patient guides on male fertility, erections, ejaculation and penile health, reviewed by Dr. G. Rahul Reddy in Hyderabad.";
+      const desc = LATER.indexDesc;
       withoutGuides[at] = withoutGuides[at].replace(/"Plain-language[^"]*",\d+/, `"${desc}",${desc.length}`);
     }
   }
