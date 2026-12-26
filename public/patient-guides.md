@@ -1,17 +1,17 @@
 ---
 title: Patient Guides by Dr. G. Rahul Reddy | Androcare
 url: https://www.androcare.in/patient-guides/
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
-medical_review_date: 2026-12-25
+medical_review_date: 2026-12-26
 ---
 
 Home / Patient guides
 
 # Men's fertility and sexual health, explained step by step.
 
-48 in-depth patient guides on male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation, penile health, testicular pain and foreskin care, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
+60 in-depth patient guides on male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation, penile, testicular and foreskin health, prostate problems and low testosterone, written in plain language and medically reviewed by Dr. G. Rahul Reddy.
 
 - [Male Infertility: Causes, Tests and Treatment Options](/patient-guides/male-infertility-causes-tests-treatment/)
 - [Sperm DNA Fragmentation Test: What It Shows and When It Matters](/patient-guides/sperm-dna-fragmentation-test/)
@@ -61,3 +61,15 @@ Home / Patient guides
 - [Paraphimosis: A Foreskin That Will Not Go Back Is an Emergency](/patient-guides/paraphimosis-stuck-foreskin-emergency/)
 - [Recovery After Circumcision: A Week-by-Week Guide](/patient-guides/recovery-after-circumcision-week-by-week/)
 - [Short Frenulum (Frenulum Breve): Tearing, Pain and Frenuloplasty](/patient-guides/short-frenulum-frenuloplasty/)
+- [Prostate and Urinary Problems in Men After 40: Symptoms, Tests and Treatment](/patient-guides/prostate-urinary-problems-men-after-40/)
+- [PSA Test Explained: What a Raised Result Does and Does Not Mean](/patient-guides/psa-test-explained-raised-result/)
+- [Chronic Prostatitis and Pelvic Pain in Men: Why It Lingers and What Helps](/patient-guides/chronic-prostatitis-pelvic-pain-men/)
+- [Urinary Tract Infection in Men: Why It Is Not "Just a UTI"](/patient-guides/urinary-tract-infection-in-men/)
+- [Flexible Cystoscopy: What to Expect, Preparation and Recovery](/patient-guides/flexible-cystoscopy-what-to-expect/)
+- [Sexual Side Effects of Prostate Medicines and Surgery: What to Ask Before Treatment](/patient-guides/sexual-side-effects-prostate-medicines-surgery/)
+- [Low Testosterone in Men: Symptoms, Reliable Testing, Causes and Treatment Choices](/patient-guides/low-testosterone-in-men-symptoms-tests-treatment/)
+- [Testosterone Therapy and Fertility: Why TRT Can Lower Your Sperm Count](/patient-guides/testosterone-therapy-and-fertility/)
+- [How to Get a Reliable Testosterone Test: Timing, Fasting and Repeat Testing](/patient-guides/reliable-testosterone-blood-test/)
+- [Anabolic Steroids and Gym Supplements: Effects on Sperm, Testes and Hormones](/patient-guides/anabolic-steroids-gym-supplements-sperm-hormones/)
+- [Early Puberty and Growth Concerns in Boys: Signs for Parents](/patient-guides/early-puberty-in-boys-signs-parents/)
+- [Obesity, Sleep Apnoea and Low Testosterone: A Two-Way Problem](/patient-guides/obesity-sleep-apnoea-low-testosterone/)

@@ -104,6 +104,18 @@ const GUIDE_SLUGS = [
   "paraphimosis-stuck-foreskin-emergency",
   "recovery-after-circumcision-week-by-week",
   "short-frenulum-frenuloplasty",
+  "prostate-urinary-problems-men-after-40",
+  "psa-test-explained-raised-result",
+  "chronic-prostatitis-pelvic-pain-men",
+  "urinary-tract-infection-in-men",
+  "flexible-cystoscopy-what-to-expect",
+  "sexual-side-effects-prostate-medicines-surgery",
+  "low-testosterone-in-men-symptoms-tests-treatment",
+  "testosterone-therapy-and-fertility",
+  "reliable-testosterone-blood-test",
+  "anabolic-steroids-gym-supplements-sperm-hormones",
+  "early-puberty-in-boys-signs-parents",
+  "obesity-sleep-apnoea-low-testosterone",
 ];
 
 const ORDER: { path: string; images?: string[] }[] = [

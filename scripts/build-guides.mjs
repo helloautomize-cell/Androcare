@@ -63,6 +63,13 @@ const LATER_BATCHES = {
     newTopics: "male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation, penile health, testicular pain and foreskin care",
     indexDesc: "Plain-language patient guides on male fertility, sexual health, testicular pain and foreskin care, reviewed by Dr. G. Rahul Reddy in Hyderabad.",
   },
+  5: {
+    dates: ["01", "03", "05", "07", "09", "11", "13", "15", "18", "20", "23", "26"],
+    reviewed: "2026-12-26",
+    oldTopics: "male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation, penile health, testicular pain and foreskin care",
+    newTopics: "male infertility, azoospermia, trying to conceive, erectile dysfunction, ejaculation, penile, testicular and foreskin health, prostate problems and low testosterone",
+    indexDesc: "Plain-language patient guides on male fertility, sexual health, prostate problems and low testosterone, reviewed by Dr. G. Rahul Reddy in Hyderabad.",
+  },
 };
 const APPEND_BATCH = APPEND ? fs.readFileSync(SOURCES[0] ?? "", "utf8").match(/\bBatch\s*(\d+)\b/i)?.[1] : undefined;
 const LATER = LATER_BATCHES[APPEND_BATCH];
@@ -114,7 +121,23 @@ const BATCH_FOUR_ARTICLES = {
   A12: { cluster: "Foreskin and circumcision", icon: "cut", crumb: "Short frenulum" },
 };
 
+const BATCH_FIVE_ARTICLES = {
+  A01: { cluster: "Prostate and urinary health", icon: "pelvic-shield", crumb: "Prostate problems after 40", pillar: true },
+  A02: { cluster: "Prostate and urinary health", icon: "lab-analysis", crumb: "PSA test" },
+  A03: { cluster: "Prostate and urinary health", icon: "pelvic-chair", crumb: "Chronic prostatitis" },
+  A04: { cluster: "Prostate and urinary health", icon: "flask", crumb: "Urinary tract infection" },
+  A05: { cluster: "Prostate and urinary health", icon: "eye", crumb: "Flexible cystoscopy" },
+  A06: { cluster: "Prostate and urinary health", icon: "pill", crumb: "Prostate treatment and sex" },
+  A07: { cluster: "Testosterone and hormones", icon: "hormone-low", crumb: "Low testosterone", pillar: true },
+  A08: { cluster: "Testosterone and hormones", icon: "semen-dna", crumb: "Testosterone therapy and fertility" },
+  A09: { cluster: "Testosterone and hormones", icon: "clock", crumb: "Testosterone testing" },
+  A10: { cluster: "Testosterone and hormones", icon: "zap", crumb: "Steroids and supplements" },
+  A11: { cluster: "Testosterone and hormones", icon: "growth-up", crumb: "Puberty in boys" },
+  A12: { cluster: "Testosterone and hormones", icon: "act", crumb: "Weight, sleep and testosterone" },
+};
+
 function articleMeta(batch, id) {
+  if (batch === "5") return BATCH_FIVE_ARTICLES[id];
   if (batch === "4") return BATCH_FOUR_ARTICLES[id];
   if (batch === "3") return BATCH_THREE_ARTICLES[id];
   if (batch === "1") return BATCH_ONE_ARTICLES[id];
@@ -124,6 +147,8 @@ function articleMeta(batch, id) {
 
 // Service guide each cluster points to for the last related card.
 const CLUSTER_HUB = {
+  "Prostate and urinary health": ["/prostatitis-clinic/", "Prostatitis and pelvic pain care", "pelvic-shield"],
+  "Testosterone and hormones": ["/low-testosterone/", "Low testosterone care", "hormone-low"],
   "Testicular pain and lumps": ["/testicular-pain-clinic/", "Testicular pain care", "doppler-scan"],
   "Foreskin and circumcision": ["/cosmetic-circumcision-preputioplasty/", "Circumcision and preputioplasty", "foreskin-plasty"],
   "Ejaculation and desire": ["/premature-delayed-ejaculation/", "Ejaculation care", "timer-control"],
@@ -135,6 +160,8 @@ const CLUSTER_HUB = {
 };
 
 const CLUSTER_HEADS = {
+  "Prostate and urinary health": ["Prostate and urinary health", "Symptoms, tests and treatment after 40."],
+  "Testosterone and hormones": ["Testosterone and hormones", "Reliable testing, fertility, puberty and weight."],
   "Testicular pain and lumps": ["Testicular pain and lumps", "Warning signs, causes and what a scan shows."],
   "Foreskin and circumcision": ["Foreskin and circumcision", "Tight foreskin, infections, surgery and healing."],
   "Ejaculation and desire": ["Ejaculation and desire", "Timing, pain, semen changes and low drive."],
