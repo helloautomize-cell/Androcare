@@ -1,6 +1,6 @@
 # Androcare, Dr. G. Rahul Reddy: complete machine-readable content
 
-This file contains the full markdown text of all 129 public pages on https://www.androcare.in. It is the bulk-ingestion companion to https://www.androcare.in/llms.txt. The canonical HTML page is always the source of truth for layout, navigation and interactive behaviour; this file preserves the text for language-model use.
+This file contains the full markdown text of all 128 public pages on https://www.androcare.in. It is the bulk-ingestion companion to https://www.androcare.in/llms.txt. The canonical HTML page is always the source of truth for layout, navigation and interactive behaviour; this file preserves the text for language-model use.
 
 Clinic: Androcare Andrology and Men's Health Institute, operated by Androcare Hospitals Private Limited (CIN U86100TS2026PTC209177), 67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033, Telangana, India. Phone and WhatsApp: +91 83328 50090. Appointments are confirmed when booking.
 
@@ -111,7 +111,6 @@ Do not invent unpublished facts: exact consultation fee, procedure cost, ART reg
 - [Low Libido in Men: Hormones, Mood and Medicines](https://www.androcare.in/patient-guides/low-sex-drive-in-men-causes/) (patient-guides/low-sex-drive-in-men-causes) [Markdown mirror](https://www.androcare.in/patient-guides/low-sex-drive-in-men-causes.md)
 - [Painful Ejaculation: Causes and When to Worry](https://www.androcare.in/patient-guides/painful-ejaculation-causes/) (patient-guides/painful-ejaculation-causes) [Markdown mirror](https://www.androcare.in/patient-guides/painful-ejaculation-causes.md)
 - [Blood in Semen: Is It Serious? Causes and Checks](https://www.androcare.in/patient-guides/blood-in-semen-haematospermia/) (patient-guides/blood-in-semen-haematospermia) [Markdown mirror](https://www.androcare.in/patient-guides/blood-in-semen-haematospermia.md)
-- [Peyronie's Disease: Symptoms, Stages and Treatment](https://www.androcare.in/patient-guides/peyronies-disease-penile-curvature-treatment/) (patient-guides/peyronies-disease-penile-curvature-treatment) [Markdown mirror](https://www.androcare.in/patient-guides/peyronies-disease-penile-curvature-treatment.md)
 - [Curved Penis: Normal Bend or Peyronie's Disease?](https://www.androcare.in/patient-guides/curved-erection-normal-or-peyronies/) (patient-guides/curved-erection-normal-or-peyronies) [Markdown mirror](https://www.androcare.in/patient-guides/curved-erection-normal-or-peyronies.md)
 - [Penile Fracture: Emergency Signs and Same-Day Care](https://www.androcare.in/patient-guides/penile-fracture-emergency-signs/) (patient-guides/penile-fracture-emergency-signs) [Markdown mirror](https://www.androcare.in/patient-guides/penile-fracture-emergency-signs.md)
 - [Priapism: Why a Prolonged Erection Is an Emergency](https://www.androcare.in/patient-guides/priapism-prolonged-erection-emergency/) (patient-guides/priapism-prolonged-erection-emergency) [Markdown mirror](https://www.androcare.in/patient-guides/priapism-prolonged-erection-emergency.md)
@@ -18384,7 +18383,6 @@ Home / Patient guides
 - [Low Sex Drive in Men: Hormones, Mood, Medicines and Relationship Causes](/patient-guides/low-sex-drive-in-men-causes/)
 - [Pain During or After Ejaculation: Causes and When to Check the Prostate](/patient-guides/painful-ejaculation-causes/)
 - [Blood in Semen (Haematospermia): Is It Serious?](/patient-guides/blood-in-semen-haematospermia/)
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
 - [Penile Fracture: Emergency Signs and Why Same-Day Care Matters](/patient-guides/penile-fracture-emergency-signs/)
 - [Painful or Prolonged Erection (Priapism): Why It Is an Emergency](/patient-guides/priapism-prolonged-erection-emergency/)
@@ -22682,30 +22680,60 @@ A doctor can advise. Many men simply wait and are reviewed if it persists.
 
 
 ==============================================================================
-PAGE: Peyronie's Disease: Symptoms, Stages and Treatment
-SLUG: patient-guides/peyronies-disease-penile-curvature-treatment
+PAGE: Curved Penis: Normal Bend or Peyronie's Disease?
+SLUG: patient-guides/curved-erection-normal-or-peyronies
 TYPE: guide
-URL: https://www.androcare.in/patient-guides/peyronies-disease-penile-curvature-treatment/
-MARKDOWN: https://www.androcare.in/patient-guides/peyronies-disease-penile-curvature-treatment.md
+URL: https://www.androcare.in/patient-guides/curved-erection-normal-or-peyronies/
+MARKDOWN: https://www.androcare.in/patient-guides/curved-erection-normal-or-peyronies.md
 LAST_UPDATED: 2026-12-22
 MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-22
-DESCRIPTION: Peyronie's disease explained: curve, lump and pain, the active and stable phases, tests and treatment from watchful waiting to shockwave and surgery.
+DESCRIPTION: Is a curved penis normal? How to tell a natural bend from congenital curvature and Peyronie's disease, plus when to see a doctor and what to avoid.
 ==============================================================================
 
-Home / Patient guides / Peyronie's disease
+Home / Patient guides / Curved erection
 
-# Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices
+# Curved Erection: When a Bend Is Normal and When It Is Peyronie's
 
-Noticing a new bend, lump or pain in the penis can be deeply unsettling, and many men delay seeing a doctor for months out of embarrassment. Peyronie's disease is a recognised, treatable condition, and it is more common than most people realise. Below is what it is, how it progresses, how an andrologist assesses it and which treatment choices exist, including waiting and watching.
-
-> **Seek emergency care now** if you have sudden, severe pain in a testicle, an erection that lasts more than four hours, a foreskin that is stuck behind the head of the penis and cannot be brought forward, a painful swollen scrotum with fever, blood in the urine with inability to pass urine, or any injury to the genitals. In India, call 108 or 112 or go to the nearest hospital emergency department. Hours matter.
+Many men worry about a bend in the penis, often after noticing it for the first time. Most penises are not perfectly straight. Even so, some curves signal a condition that deserves attention. Here are the main penile curvature causes and how they differ, though only an examination can diagnose you.
 
 Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
 
 
 ## Quick Answer
 
-Peyronie's disease is a condition in which scar tissue, called a plaque, forms in the tissue of the penis and causes a curve, a lump, pain with erections or a change in shape. It often has an early active phase with pain and a changing curve, followed by a stable phase. Some men improve without treatment, and others benefit from medicines, devices or surgery. The right choice depends on the phase, the degree of curve and the effect on sex, and a specialist assessment guides it.
+A mild curve that has always been present, causes no pain and does not interfere with sex is common and usually normal. A new curve, a changing curve, a lump or pain with erections suggests Peyronie's disease and deserves a doctor's assessment. Some men are born with a curvature that becomes more noticeable after puberty, called congenital curvature, and it differs because there is no lump and no pain.
+
+
+## Normal Curve, Congenital Curvature or Peyronie's Disease?
+
+| | Normal variation | Congenital curvature | Peyronie's disease |
+|---|---|---|---|
+| When noticed | Always present | Present from birth, often noticed after puberty | Appears or changes later in life |
+| Pain | None | None | Often in the early phase |
+| Lump or plaque | No | No | Often felt |
+| Changes over time | No | No | May change at first |
+| Usual approach | Reassurance | Treated only if sex is prevented | Depends on the phase |
+
+## What Counts as a Normal Curve?
+
+Penises vary in shape, and a slight bend up, down or to a side is common. If the curve has been there since youth, does not hurt and does not make sex difficult, it is usually a normal variation. Looking at the erect penis in the mirror or at images online can mislead, because the idea of a perfectly straight penis is unrealistic. The article on [penis size worries](/patient-guides/normal-penis-size-worry-counselling/) explains how online images distort what looks normal.
+
+
+## How Does Congenital Curvature Differ?
+
+Congenital curvature is present from birth but may be noticed only after puberty. The bend is usually smooth, in one direction, with no plaque and no pain, and it does not change over time. Treatment is considered only if the curve prevents sex, and surgery is the main option.
+
+
+## What Points to Peyronie's Disease?
+
+- A curve that appeared or changed recently
+- A firm lump or band felt along the shaft
+- Pain with erections
+- Shortening or a narrowed, hourglass shape
+- Difficulty with intercourse
+- Softer erections beyond the scarred area
+
+Peyronie's disease is caused by scar tissue in the sheath of the penis. It is not an infection and is not contagious. See the [pillar article on Peyronie's disease](/patient-guides/curved-erection-normal-or-peyronies/) for the full picture.
 
 
 ## What Is Peyronie's Disease?
@@ -22767,11 +22795,6 @@ The exact cause is not fully understood. A common theory is that small injuries 
 - Age
 
 Having a risk factor does not mean a man will develop the condition, and having none does not rule it out.
-
-
-## Is Every Curve Peyronie's Disease?
-
-No. Many men have a mild natural bend, and this is common. A curve that has always been present is not usually Peyronie's disease. Some men are born with a curvature that becomes more noticeable after puberty, called congenital curvature, and it differs because there is no plaque and no pain. The article on [curved erections](/patient-guides/curved-erection-normal-or-peyronies/) explains how to tell these apart.
 
 
 ## How Is Peyronie's Disease Assessed?
@@ -22941,120 +22964,6 @@ Doctors see this condition regularly, and nothing you describe will surprise the
 
 Timing matters in Peyronie's disease. In the active phase, the aim is to relieve pain, limit further change and protect erections, and surgery is usually deferred. In the stable phase, the question becomes whether the curve prevents satisfying sex. Many men find that the curve is mild enough to live with, and some choose treatment for a more significant bend. Sharing your priorities openly helps the doctor suggest what fits you best.
 
-## When to Seek Help
-
-See a doctor if you notice a new curve, lump or pain in the penis, if a curve is getting worse, if sex has become painful or difficult, or if erections have changed. Earlier assessment lets the doctor judge the phase. Seek emergency care for an erection lasting more than four hours, a sudden injury with a snap, swelling and severe pain, or any of the other signs in the box near the top.
-
-
-## Key Takeaways
-
-- Peyronie's disease is caused by scar tissue in the penis and can cause a curve, lump or pain.
-- It has an active phase and a stable phase, and treatment depends on which one.
-- Mild cases may need only watching, and others benefit from medicines, devices or surgery.
-- Surgery is generally considered only when the condition is stable.
-- Counselling and treatment of erection difficulty are part of care.
-
-
-## Book a Private Consultation
-
-A new curve is easier to deal with once it has a name and a plan. If you would like a private consultation, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090. Your name and a preferred day are enough.
-
-## Frequently Asked Questions
-
-### What is Peyronie's disease?
-
-It is a condition in which scar tissue forms in the sheath of the penis, causing a curve, lump or pain during erections. It is not an infection and is not contagious. It often has an active phase followed by a stable phase.
-
-### Does Peyronie's disease go away on its own?
-
-Sometimes the curve improves or stabilises without treatment, especially early on, but many men are left with some curve. A doctor reviews over time to see whether the condition is changing.
-
-### When is surgery considered?
-
-Generally when the condition is stable, the curve prevents sex and other options have not helped. A specialist explains the types of surgery, the risks and the alternatives.
-
-### Can Peyronie's disease cause erectile dysfunction?
-
-Yes, in some men, through the scar itself, through diabetes or anxiety. Treating erection difficulty is part of the plan.
-
-### Are supplements or devices sold online safe for Peyronie's disease?
-
-Not necessarily. Unregulated products may be ineffective or unsafe, and devices used incorrectly can cause injury. Use them only under a doctor's guidance.
-
-### Is a curved penis always Peyronie's disease?
-
-No. Many men have a mild natural curve, and some have a curve present from birth. Peyronie's disease usually appears later with a lump, pain or a changing curve.
-
-### Do I need to bring photographs?
-
-Doctors often find a photograph of the erect penis taken at home helpful. Keep it private and ask the clinic how it will be stored.
-
-## Related Reading
-
-- [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
-- [Penile Fracture: Emergency Signs and Why Same-Day Care Matters](/patient-guides/penile-fracture-emergency-signs/)
-- [Painful or Prolonged Erection (Priapism): Why It Is an Emergency](/patient-guides/priapism-prolonged-erection-emergency/)
-- [Lumps, Spots and Rashes on the Penis: Harmless Variants vs Conditions to Check](/patient-guides/penile-lumps-spots-rashes-causes/)
-- [Worried About Penis Size? What Is Normal and When Counselling Helps](/patient-guides/normal-penis-size-worry-counselling/)
-
-
-==============================================================================
-PAGE: Curved Penis: Normal Bend or Peyronie's Disease?
-SLUG: patient-guides/curved-erection-normal-or-peyronies
-TYPE: guide
-URL: https://www.androcare.in/patient-guides/curved-erection-normal-or-peyronies/
-MARKDOWN: https://www.androcare.in/patient-guides/curved-erection-normal-or-peyronies.md
-LAST_UPDATED: 2026-12-22
-MEDICAL_REVIEW: reviewed by Dr. G. Rahul Reddy on 2026-12-22
-DESCRIPTION: Is a curved penis normal? How to tell a natural bend from congenital curvature and Peyronie's disease, plus when to see a doctor and what to avoid.
-==============================================================================
-
-Home / Patient guides / Curved erection
-
-# Curved Erection: When a Bend Is Normal and When It Is Peyronie's
-
-Many men worry about a bend in the penis, often after noticing it for the first time. Most penises are not perfectly straight. Even so, some curves signal a condition that deserves attention. Here are the main penile curvature causes and how they differ, though only an examination can diagnose you.
-
-Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (General Surgery), DNB, Fellowship in Andrology and Men's Health, Consultant Microsurgical Andrologist, TSMC Reg. No. 58330.
-
-
-## Quick Answer
-
-A mild curve that has always been present, causes no pain and does not interfere with sex is common and usually normal. A new curve, a changing curve, a lump or pain with erections suggests Peyronie's disease and deserves a doctor's assessment. Some men are born with a curvature that becomes more noticeable after puberty, called congenital curvature, and it differs because there is no lump and no pain.
-
-
-## Normal Curve, Congenital Curvature or Peyronie's Disease?
-
-| | Normal variation | Congenital curvature | Peyronie's disease |
-|---|---|---|---|
-| When noticed | Always present | Present from birth, often noticed after puberty | Appears or changes later in life |
-| Pain | None | None | Often in the early phase |
-| Lump or plaque | No | No | Often felt |
-| Changes over time | No | No | May change at first |
-| Usual approach | Reassurance | Treated only if sex is prevented | Depends on the phase |
-
-## What Counts as a Normal Curve?
-
-Penises vary in shape, and a slight bend up, down or to a side is common. If the curve has been there since youth, does not hurt and does not make sex difficult, it is usually a normal variation. Looking at the erect penis in the mirror or at images online can mislead, because the idea of a perfectly straight penis is unrealistic. The article on [penis size worries](/patient-guides/normal-penis-size-worry-counselling/) explains how online images distort what looks normal.
-
-
-## How Does Congenital Curvature Differ?
-
-Congenital curvature is present from birth but may be noticed only after puberty. The bend is usually smooth, in one direction, with no plaque and no pain, and it does not change over time. Treatment is considered only if the curve prevents sex, and surgery is the main option.
-
-
-## What Points to Peyronie's Disease?
-
-- A curve that appeared or changed recently
-- A firm lump or band felt along the shaft
-- Pain with erections
-- Shortening or a narrowed, hourglass shape
-- Difficulty with intercourse
-- Softer erections beyond the scarred area
-
-Peyronie's disease is caused by scar tissue in the sheath of the penis. It is not an infection and is not contagious. See the [pillar article on Peyronie's disease](/patient-guides/peyronies-disease-penile-curvature-treatment/) for the full picture.
-
-
 ## When Should You See a Doctor?
 
 See a doctor if the curve is new or worsening, if there is pain or a lump, or if the curve interferes with sex. Earlier assessment lets the doctor judge the phase of the condition. Bring a photograph of the erect penis if you can, kept private and used only for medical care.
@@ -23105,9 +23014,37 @@ In the active phase of Peyronie's disease it can. A doctor reviews over time.
 
 They help the doctor assess the curve. Keep them private and ask the clinic how they are stored.
 
+### What is Peyronie's disease?
+
+It is a condition in which scar tissue forms in the sheath of the penis, causing a curve, lump or pain during erections. It is not an infection and is not contagious. It often has an active phase followed by a stable phase.
+
+### Does Peyronie's disease go away on its own?
+
+Sometimes the curve improves or stabilises without treatment, especially early on, but many men are left with some curve. A doctor reviews over time to see whether the condition is changing.
+
+### When is surgery considered?
+
+Generally when the condition is stable, the curve prevents sex and other options have not helped. A specialist explains the types of surgery, the risks and the alternatives.
+
+### Can Peyronie's disease cause erectile dysfunction?
+
+Yes, in some men, through the scar itself, through diabetes or anxiety. Treating erection difficulty is part of the plan.
+
+### Are supplements or devices sold online safe for Peyronie's disease?
+
+Not necessarily. Unregulated products may be ineffective or unsafe, and devices used incorrectly can cause injury. Use them only under a doctor's guidance.
+
+### Is a curved penis always Peyronie's disease?
+
+No. Many men have a mild natural curve, and some have a curve present from birth. Peyronie's disease usually appears later with a lump, pain or a changing curve.
+
+### Do I need to bring photographs?
+
+Doctors often find a photograph of the erect penis taken at home helpful. Keep it private and ask the clinic how it will be stored.
+
+
 ## Related Reading
 
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Penile Fracture: Emergency Signs and Why Same-Day Care Matters](/patient-guides/penile-fracture-emergency-signs/)
 - [Lumps, Spots and Rashes on the Penis: Harmless Variants vs Conditions to Check](/patient-guides/penile-lumps-spots-rashes-causes/)
 - [Worried About Penis Size? What Is Normal and When Counselling Helps](/patient-guides/normal-penis-size-worry-counselling/)
@@ -23190,7 +23127,7 @@ Care with positions in which the erect penis can slip out and strike hard agains
 
 ## When to Seek Help After the Emergency
 
-Once treated, a follow-up with an andrologist can address concerns about curvature, erections or confidence, and the [Peyronie's disease pillar](/patient-guides/peyronies-disease-penile-curvature-treatment/) explains how a curve after injury is assessed. If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090.
+Once treated, a follow-up with an andrologist can address concerns about curvature, erections or confidence, and the [Peyronie's disease pillar](/patient-guides/curved-erection-normal-or-peyronies/) explains how a curve after injury is assessed. If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090.
 
 
 ## Key Takeaways
@@ -23224,7 +23161,6 @@ No. Doctors treat this injury regularly, and early care protects your sexual hea
 
 ## Related Reading
 
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Painful or Prolonged Erection (Priapism): Why It Is an Emergency](/patient-guides/priapism-prolonged-erection-emergency/)
 - [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
 
@@ -23342,7 +23278,6 @@ Yes. Tell the doctors if you have this or any blood condition.
 
 ## Related Reading
 
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Penile Fracture: Emergency Signs and Why Same-Day Care Matters](/patient-guides/penile-fracture-emergency-signs/)
 - [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
 
@@ -23472,7 +23407,6 @@ Not without advice. The wrong cream can worsen some conditions.
 
 ## Related Reading
 
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
 - [Worried About Penis Size? What Is Normal and When Counselling Helps](/patient-guides/normal-penis-size-worry-counselling/)
 
@@ -23521,7 +23455,7 @@ Men who worry a great deal may also notice anxiety, avoidance of intimacy, low m
 | Normal variation | Most men who worry are within the normal range |
 | Micropenis | A recognised condition, usually identified in infancy or childhood |
 | Hidden or buried penis | Skin or fat covers the penis, so it looks small |
-| Shortening after change | May follow [Peyronie's disease](/patient-guides/peyronies-disease-penile-curvature-treatment/) or surgery, and needs assessment |
+| Shortening after change | May follow [Peyronie's disease](/patient-guides/curved-erection-normal-or-peyronies/) or surgery, and needs assessment |
 
 
 Micropenis is a recognised medical condition in which the penis is significantly smaller than the normal range and is usually identified in infancy or childhood, often with hormone causes. A hidden or "buried" penis, where it is covered by skin or fat, can look small. Some men are concerned about shortening due to Peyronie's disease or after surgery. A doctor can assess whether any real condition is present and, if so, discuss options. The article on [curved erections](/patient-guides/curved-erection-normal-or-peyronies/) covers shape concerns separately.
@@ -23579,7 +23513,6 @@ Yes. Counselling for body image and anxiety has good evidence and helps many men
 
 ## Related Reading
 
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
 - [Lumps, Spots and Rashes on the Penis: Harmless Variants vs Conditions to Check](/patient-guides/penile-lumps-spots-rashes-causes/)
 

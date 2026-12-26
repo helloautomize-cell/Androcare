@@ -178,5 +178,15 @@
   "source": "/app_privacy_policy.html",
   "destination": "/privacy-policy/",
   "permanent": true
+ },
+ {
+  "source": "/patient-guides/peyronies-disease-penile-curvature-treatment/",
+  "destination": "/patient-guides/curved-erection-normal-or-peyronies/",
+  "permanent": true
+ },
+ {
+  "source": "/patient-guides/peyronies-disease-penile-curvature-treatment.md",
+  "destination": "/patient-guides/curved-erection-normal-or-peyronies.md",
+  "permanent": true
  }
 ]

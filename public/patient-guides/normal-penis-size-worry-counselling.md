@@ -40,7 +40,7 @@ Men who worry a great deal may also notice anxiety, avoidance of intimacy, low m
 | Normal variation | Most men who worry are within the normal range |
 | Micropenis | A recognised condition, usually identified in infancy or childhood |
 | Hidden or buried penis | Skin or fat covers the penis, so it looks small |
-| Shortening after change | May follow [Peyronie's disease](/patient-guides/peyronies-disease-penile-curvature-treatment/) or surgery, and needs assessment |
+| Shortening after change | May follow [Peyronie's disease](/patient-guides/curved-erection-normal-or-peyronies/) or surgery, and needs assessment |
 
 
 Micropenis is a recognised medical condition in which the penis is significantly smaller than the normal range and is usually identified in infancy or childhood, often with hormone causes. A hidden or "buried" penis, where it is covered by skin or fat, can look small. Some men are concerned about shortening due to Peyronie's disease or after surgery. A doctor can assess whether any real condition is present and, if so, discuss options. The article on [curved erections](/patient-guides/curved-erection-normal-or-peyronies/) covers shape concerns separately.
@@ -98,6 +98,5 @@ Yes. Counselling for body image and anxiety has good evidence and helps many men
 
 ## Related Reading
 
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
 - [Lumps, Spots and Rashes on the Penis: Harmless Variants vs Conditions to Check](/patient-guides/penile-lumps-spots-rashes-causes/)

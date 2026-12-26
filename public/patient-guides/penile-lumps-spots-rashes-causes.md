@@ -121,6 +121,5 @@ Not without advice. The wrong cream can worsen some conditions.
 
 ## Related Reading
 
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
 - [Worried About Penis Size? What Is Normal and When Counselling Helps](/patient-guides/normal-penis-size-worry-counselling/)

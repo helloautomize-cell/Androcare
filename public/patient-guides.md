@@ -43,7 +43,6 @@ Home / Patient guides
 - [Low Sex Drive in Men: Hormones, Mood, Medicines and Relationship Causes](/patient-guides/low-sex-drive-in-men-causes/)
 - [Pain During or After Ejaculation: Causes and When to Check the Prostate](/patient-guides/painful-ejaculation-causes/)
 - [Blood in Semen (Haematospermia): Is It Serious?](/patient-guides/blood-in-semen-haematospermia/)
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
 - [Penile Fracture: Emergency Signs and Why Same-Day Care Matters](/patient-guides/penile-fracture-emergency-signs/)
 - [Painful or Prolonged Erection (Priapism): Why It Is an Emergency](/patient-guides/priapism-prolonged-erection-emergency/)

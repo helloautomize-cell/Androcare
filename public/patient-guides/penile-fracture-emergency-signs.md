@@ -73,7 +73,7 @@ Care with positions in which the erect penis can slip out and strike hard agains
 
 ## When to Seek Help After the Emergency
 
-Once treated, a follow-up with an andrologist can address concerns about curvature, erections or confidence, and the [Peyronie's disease pillar](/patient-guides/peyronies-disease-penile-curvature-treatment/) explains how a curve after injury is assessed. If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090.
+Once treated, a follow-up with an andrologist can address concerns about curvature, erections or confidence, and the [Peyronie's disease pillar](/patient-guides/curved-erection-normal-or-peyronies/) explains how a curve after injury is assessed. If you would like a private consultation in Hyderabad, you can message Dr. G. Rahul Reddy's team at Androcare on WhatsApp at +91 83328 50090.
 
 
 ## Key Takeaways
@@ -107,6 +107,5 @@ No. Doctors treat this injury regularly, and early care protects your sexual hea
 
 ## Related Reading
 
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Painful or Prolonged Erection (Priapism): Why It Is an Emergency](/patient-guides/priapism-prolonged-erection-emergency/)
 - [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)

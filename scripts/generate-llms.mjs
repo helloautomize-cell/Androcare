@@ -72,7 +72,6 @@ const GUIDE_SLUGS = [
   "low-sex-drive-in-men-causes",
   "painful-ejaculation-causes",
   "blood-in-semen-haematospermia",
-  "peyronies-disease-penile-curvature-treatment",
   "curved-erection-normal-or-peyronies",
   "penile-fracture-emergency-signs",
   "priapism-prolonged-erection-emergency",

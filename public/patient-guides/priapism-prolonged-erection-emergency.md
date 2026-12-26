@@ -109,6 +109,5 @@ Yes. Tell the doctors if you have this or any blood condition.
 
 ## Related Reading
 
-- [Peyronie's Disease and Penile Curvature: Symptoms, Stages and Treatment Choices](/patient-guides/peyronies-disease-penile-curvature-treatment/)
 - [Penile Fracture: Emergency Signs and Why Same-Day Care Matters](/patient-guides/penile-fracture-emergency-signs/)
 - [Curved Erection: When a Bend Is Normal and When It Is Peyronie's](/patient-guides/curved-erection-normal-or-peyronies/)
