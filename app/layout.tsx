@@ -10,6 +10,7 @@ import { GaLoader } from "@/components/ga-loader";
 import { site } from "@/lib/site";
 import "./globals.css";
 import "./shell.css";
+import { LeadClicks } from "@/components/lead-clicks";
 
 const bricolage = localFont({
   src: [{ path: "./fonts/bricolage-grotesque-variable.woff2", weight: "200 800", style: "normal" }],
@@ -97,6 +98,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <DesktopQuickActions />
         <CookieNotice />
         <GaLoader />
+        <LeadClicks />
         <div className="cursor" id="cursor" aria-hidden="true" />
       </body>
     </html>
