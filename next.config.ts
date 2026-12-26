@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
         source: "/:slug.md",
         headers: [
           { key: "content-type", value: "text/markdown; charset=utf-8" },
+          { key: "X-Robots-Tag", value: "noindex" },
           { key: "cache-control", value: "public, max-age=3600" },
         ],
       },
@@ -20,6 +21,7 @@ const nextConfig: NextConfig = {
         source: "/answers/:slug.md",
         headers: [
           { key: "content-type", value: "text/markdown; charset=utf-8" },
+          { key: "X-Robots-Tag", value: "noindex" },
           { key: "cache-control", value: "public, max-age=3600" },
         ],
       },
@@ -27,6 +29,7 @@ const nextConfig: NextConfig = {
         source: "/patient-guides/:slug.md",
         headers: [
           { key: "content-type", value: "text/markdown; charset=utf-8" },
+          { key: "X-Robots-Tag", value: "noindex" },
           { key: "cache-control", value: "public, max-age=3600" },
         ],
       },

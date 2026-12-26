@@ -35,13 +35,13 @@ const CRAWLERS = [
   "Twitterbot",
 ];
 
-const crawlerRules = CRAWLERS.flatMap((bot) => [`User-agent: ${bot}`, "Allow: /", "Disallow: /api/", ""]);
+const crawlerRules = CRAWLERS.flatMap((bot) => [`User-agent: ${bot}`, "Allow: /", "Disallow: /api/", "Disallow: /*?_rsc=", ""]);
 
 export const robotsTxt = [
   "# Powered by Automize Media Labs, https://www.automizemedialabs.com/",
   "User-agent: *",
   "Allow: /",
-  "Disallow: /api/",
+  "Disallow: /api/", "Disallow: /*?_rsc=",
   "",
   ...crawlerRules,
   "Sitemap: https://www.androcare.in/sitemap.xml",

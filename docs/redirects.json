@@ -173,5 +173,10 @@
   "source": "/other.html",
   "destination": "/",
   "permanent": true
+ },
+ {
+  "source": "/app_privacy_policy.html",
+  "destination": "/privacy-policy/",
+  "permanent": true
  }
 ]
