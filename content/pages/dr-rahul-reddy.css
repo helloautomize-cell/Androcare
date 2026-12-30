@@ -2078,3 +2078,4 @@ html.sn-lock{overflow:hidden}
 }
 @media (max-width:900px){.sp-port{width:min(100%,420px)}}
 @media (max-width:640px){.sp-port{width:min(86%,330px)}}
+.sp-orbit{display:none}

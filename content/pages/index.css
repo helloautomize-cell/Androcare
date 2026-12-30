@@ -1515,8 +1515,8 @@ html.js main section.rcx{min-height:1300px}
 /* Bigger hero portrait (2026-12-30) */
 @media (min-width:1101px){
   .hB-grid{column-gap:clamp(20px,3vw,56px)}
-  .hB-stage{height:clamp(520px,calc(100svh - 160px),860px);margin-left:-3%}
-  .hB-arch{left:1%;right:1%;top:12%}
+  .hB-stage{height:clamp(520px,calc(100svh - 160px),860px)}
+  .hB-arch{left:10%;right:10%;top:12%}
   .hB-cut{left:1%;right:1%}
   .hB-cut img{height:115%}
 }
