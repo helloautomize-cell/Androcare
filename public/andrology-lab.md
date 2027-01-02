@@ -1,19 +1,21 @@
 ---
 title: Andrology Lab and Semen Tests in Hyderabad | Androcare
 url: https://www.androcare.in/andrology-lab/
-last_updated: 2026-12-01
+last_updated: 2027-01-02
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
 medical_review_date: 2026-12-01
 ---
 
-Home / Male infertility / Andrology lab Treatment guide
+Treatment guide
 
-# Inside the andrology lab
+# Andrology lab in Hyderabad
 
 A fertility plan is only as good as the test behind it. The andrology lab is where semen samples are measured, checked by eye and by computer, and reported against the WHO 2021 standard, with the doctor reading every result.
 
-Medically reviewed by Dr. G. Rahul Reddy Consultant andrologist · Updated 1 December 2026 · 8 minute read
+Medically reviewed by Dr. G. Rahul Reddy Consultant andrologist · Updated 2 January 2027 · 8 minute read
+
+Treated by [Dr. G. Rahul Reddy](https://www.androcare.in/dr-rahul-reddy/) at Androcare, Road No. 70, Jubilee Hills, Hyderabad. Monday to Saturday, 8 AM to 6 PM; Sunday closed. [Call +91 83328 50090](tel:+918332850090)
 
 At a glance
 
@@ -37,7 +39,7 @@ Privacy
 
 Private collection room
 
-Book a lab test
+[Book a lab test](https://wa.me/918332850090?text=Hello%20Androcare%2C%20I%20would%20like%20to%20book%20a%20test%20at%20the%20andrology%20lab.)
 
 On this page
 
@@ -51,7 +53,7 @@ On this page
 
 - How to prepare
 
-- Sample journey
+- How your sample is handled
 
 - Reading results
 
@@ -77,7 +79,7 @@ Men in a couple trying to conceive, men after vasectomy or reversal, men banking
 
 The outcome
 
-Results you can trust, explained by the doctor, not just a printout.
+Results you can trust, explained by the doctor along with the printout.
 
 What is inside
 
@@ -143,7 +145,7 @@ Medicines Bring a list
 
 Some medicines, including testosterone, affect results.
 
-Sample journey
+How your sample is handled
 
 ## How your sample is handled.
 
@@ -195,11 +197,11 @@ Concentration, million/mL 16
 
 Total count, million 39
 
-Progressive motility, % 30
+Progressive motility, %30
 
-Vitality, % 54
+Vitality, %54
 
-Normal forms, % 4
+Normal forms, %4
 
 WHO laboratory manual, 6th edition. 1
 
@@ -251,45 +253,45 @@ Questions
 
 ## What men usually ask.
 
-### What is CASA?
+What is CASA?
 
 Computer-assisted semen analysis. A camera and software track each sperm's movement, giving fast and consistent measurements that staff then confirm.
 
-### Why is the sample collected at the clinic?
+Why is the sample collected at the clinic?
 
 Sperm change quickly as they cool. Collecting next to the lab gives the most accurate result.
 
-### Which tests are done in-house?
+Which tests are done in-house?
 
 The in-house test list is being finalised. The team confirms what is available when you book.
 
-### How long do results take?
+How long do results take?
 
 It depends on the test. The team tells you when to expect your results when you book, and specialist tests take longer.
 
-### Can my doctor elsewhere use your results?
+Can my doctor elsewhere use your results?
 
 Yes. Reports follow the WHO 2021 standard, so they can be read by any fertility specialist. 1
 
-### Is my sample kept private?
+Is my sample kept private?
 
 Yes. Samples are labelled with two identifiers and handled only by lab staff, and results go only to you and the doctors you choose.
 
-### Can I freeze sperm at the lab?
+Can I freeze sperm at the lab?
 
 Sperm freezing is available. Blood tests for HIV and hepatitis are needed before storage.
 
-### Do I need a doctor's referral?
+Do I need a doctor's referral?
 
 No. You can book directly, and the doctor explains the result with you.
 
 Sources
 
-- WHO laboratory manual for the examination and processing of human semen, 6th edition: lower reference limits, as reproduced by Manchester University NHS Foundation Trust andrology laboratory, 2021.
+- [WHO laboratory manual for the examination and processing of human semen, 6th edition: lower reference limits](https://mft.nhs.uk/app/uploads/sites/4/2023/01/Lower-reference-limits-2021.pdf), as reproduced by Manchester University NHS Foundation Trust andrology laboratory, 2021.
 
-- Agarwal A and colleagues, The Society for Translational Medicine: clinical practice guidelines for sperm DNA fragmentation testing in male infertility, Translational Andrology and Urology, 2017.
+- [Agarwal A and colleagues, The Society for Translational Medicine: clinical practice guidelines for sperm DNA fragmentation testing in male infertility](https://tau.amegroups.org/article/view/16120/html), Translational Andrology and Urology, 2017.
 
-- American Society for Reproductive Medicine, Male fertility evaluation: what do I need to know?, ReproductiveFacts, revised 2023.
+- [American Society for Reproductive Medicine, Male fertility evaluation: what do I need to know?](https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/male-fertilty-evaluation-what-do-i-need-to-know/), ReproductiveFacts, revised 2023.
 
 Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
@@ -297,7 +299,7 @@ Keep reading
 
 ## Related guides.
 
-Service hub Male infertility at Androcare Back to the overview Treatment guide Semen analysis and DNA fragmentation Read the guide Treatment guide Sperm banking Read the guide
+[Service hub Male infertility at Androcare Back to the overview](https://www.androcare.in/male-infertility/)[Treatment guide Semen analysis and DNA fragmentation Read the guide](https://www.androcare.in/semen-analysis/)[Treatment guide Sperm banking Read the guide](https://www.androcare.in/sperm-banking/)
 
 Ready when you are
 
@@ -305,6 +307,8 @@ Ready when you are
 
 Book a test and the doctor will go through the result with you. WhatsApp opens with your message written for you.
 
-Book on WhatsApp +91 83328 50090
+[Book on WhatsApp](https://wa.me/918332850090?text=Hello%20Androcare%2C%20I%20would%20like%20to%20book%20a%20test%20at%20the%20andrology%20lab.)[+91 83328 50090](tel:+918332850090)
+
+67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033. Beside Canara Bank. Monday to Saturday, 8 AM to 6 PM; Sunday closed. English and Telugu. The team shares the consultation fee when you book.
 
 Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the nearest emergency department.

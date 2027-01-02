@@ -12,7 +12,7 @@
  ],
  "dek": "Coming too soon, or not being able to come at all, can quietly strain confidence and relationships. Both are recognised medical conditions with clear definitions, and both respond to treatment. Many men feel better after a single conversation.",
  "read": 9,
- "updated": "17 December 2026",
+ "updated": "2 January 2027",
  "glance": [
   [
    "clock",
@@ -52,7 +52,7 @@
    [
     "clock",
     "What DE is",
-    "Taking much longer than wished to ejaculate, or being unable to, often beyond 25 to 30 minutes of stimulation, causing distress. [[1]]"
+    "Taking much longer than wished to ejaculate, or being unable to, often beyond 25 to 30 minutes of stimulation, and it troubles you. [[1]]"
    ],
    [
     "brain",
@@ -95,7 +95,7 @@
     "i": "pill",
     "k": "Medicines",
     "t": "First-line for many",
-    "p": "Daily or on-demand tablets and numbing sprays, chosen after an assessment."
+    "p": "Tablets taken daily or when needed, and numbing sprays. The doctor chooses after a check-up."
    },
    {
     "s": "s",
@@ -109,7 +109,7 @@
     "i": "nerve",
     "k": "Selective dorsal neurectomy",
     "t": "Microsurgery for selected men",
-    "p": "Some of the small nerves on the top of the penis are divided under magnification to lower sensitivity. Results vary, and current guidelines do not recommend it as routine, so it is offered only after other treatments and a full discussion."
+    "p": "The surgeon cuts some of the small nerves on the top of the penis under magnification to lower sensitivity. Results vary, and current guidelines do not recommend it as routine, so it is offered only after other treatments and a full discussion."
    },
    {
     "s": "s",
@@ -530,7 +530,7 @@
     ]
    }
   ],
-  "note": "Bars show effort relative to the other options. Medicines for premature ejaculation are prescribed after assessment; some are used outside their original licence."
+  "note": "Bars show effort relative to the other options. The doctor prescribes medicines for premature ejaculation after a check-up; some are used outside their original licence."
  },
  "results": {
   "toc": "Results and risks",
@@ -562,12 +562,12 @@
     "type": "dots",
     "n": 2,
     "title": "About 1 in 5 men who seek help",
-    "sub": "actually last longer than two minutes. Reassurance and simple steps help many of them.",
+    "sub": "actually last longer than two minutes. Clear answers and simple steps help many of them.",
     "src": "American Academy of Family Physicians, 2025. [[1]]"
    }
   ],
   "paras": [
-   "For lifelong premature ejaculation, medicine usually gives the clearest improvement, and behavioural techniques help men keep control when medicine is reduced. For acquired PE, treating the trigger, such as an erection problem, prostate inflammation or anxiety, often solves it.",
+   "For lifelong premature ejaculation, medicine usually gives the clearest improvement, and control exercises help men stay in control when medicine is reduced. For acquired PE, treating the trigger, such as an erection problem, prostate inflammation or anxiety, often solves it.",
    "For delayed ejaculation, the most common fix is reviewing medicines, especially antidepressants, with the doctor who prescribed them. Therapy helps with anxiety, habits and relationship factors, and treating low testosterone or diabetes can help where they are involved. [[1]]",
    "Progress takes time. Most men notice change within weeks, but a stable result can take a few months. Involving a partner, when you are comfortable, often speeds things up and lowers the pressure for both of you."
   ],
@@ -597,7 +597,7 @@
   "miles": [
    [
     "First visit",
-    "Cause assessed, plan agreed, techniques explained"
+    "Cause found, plan agreed, techniques explained"
    ],
    [
     "4 to 6 weeks",
@@ -618,7 +618,7 @@
    ],
    [
     "Can premature ejaculation be cured?",
-    "Acquired PE often resolves once the trigger is treated. Lifelong PE is usually managed rather than cured, very effectively, with medicine and techniques."
+    "Acquired PE often goes away once the cause is treated. Lifelong PE is usually managed rather than cured, very effectively, with medicine and techniques."
    ],
    [
     "Are the medicines addictive?",
@@ -638,7 +638,7 @@
    ],
    [
     "Will you need to examine me?",
-    "Usually only briefly. Much of the assessment is a private conversation."
+    "Usually only briefly. Much of the check-up is a private talk."
    ],
    [
     "Can my partner come?",

@@ -1,53 +1,37 @@
 const CRAWLERS = [
   "Googlebot",
-  "Googlebot-Image",
-  "Googlebot-Video",
   "Google-Extended",
   "Bingbot",
-  "Applebot",
-  "Applebot-Extended",
-  "DuckDuckBot",
-  "DuckAssistBot",
-  "YandexBot",
-  "GPTBot",
   "OAI-SearchBot",
-  "OAI-AdsBot",
   "ChatGPT-User",
+  "GPTBot",
   "ClaudeBot",
   "Claude-SearchBot",
   "Claude-User",
-  "anthropic-ai",
   "PerplexityBot",
   "Perplexity-User",
+  "Applebot",
+  "Applebot-Extended",
+  "DuckAssistBot",
   "Meta-ExternalAgent",
-  "Meta-ExternalFetcher",
-  "Meta-WebIndexer",
   "Amazonbot",
   "MistralAI-User",
-  "cohere-ai",
-  "YouBot",
   "CCBot",
-  "DiffBot",
-  "Bytespider",
-  "facebookexternalhit",
-  "WhatsApp",
-  "LinkedInBot",
-  "Twitterbot",
 ];
 
-const crawlerRules = CRAWLERS.flatMap((bot) => [`User-agent: ${bot}`, "Allow: /", "Disallow: /api/", "Disallow: /*?_rsc=", ""]);
+// A named group replaces the * group, so both carry the same rules.
+const RULES = ["Allow: /", "Disallow: /api/", "Disallow: /*?_rsc="];
 
 export const robotsTxt = [
-  "# Powered by Automize Media Labs, https://www.automizemedialabs.com/",
   "User-agent: *",
-  "Allow: /",
-  "Disallow: /api/", "Disallow: /*?_rsc=",
+  ...RULES,
   "",
-  ...crawlerRules,
+  ...CRAWLERS.map((bot) => `User-agent: ${bot}`),
+  ...RULES,
+  "",
   "Sitemap: https://www.androcare.in/sitemap.xml",
-  "# LLM guide: https://www.androcare.in/llms.txt",
-  "# Full content: https://www.androcare.in/llms-full.txt",
   "",
 ].join("\n");
 
-export const robotsPreviewTxt = "# Preview and staging hosts only: never index\nUser-agent: *\nDisallow: /\n";
+// Other hosts answer with an X-Robots-Tag: noindex header, which crawlers can only see if they may fetch the page.
+export const robotsPreviewTxt = "User-agent: *\nAllow: /\n";

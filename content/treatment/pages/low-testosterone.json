@@ -6,10 +6,7 @@
   "Men's health"
  ],
  "crumb": "Low testosterone",
- "h1": [
-  "Low testosterone,",
-  "tested properly"
- ],
+ "h1": ["Low testosterone", "tests and treatment"],
  "dek": "Tiredness and low drive have many causes, and low testosterone is only one of them. A proper diagnosis needs both symptoms and two low morning blood tests. When it is confirmed, treatment can help, but it is not right for everyone, especially men who want children.",
  "read": 9,
  "glance": [
@@ -74,7 +71,7 @@
   ],
   "paras": [
    "Testosterone is made in the testes, but the brain is in charge. The hypothalamus and pituitary gland release a hormone called LH, which tells the testes to make testosterone. When levels are high enough, testosterone signals back to the brain to slow down. This loop keeps levels steady, highest in the morning.",
-   "Low testosterone happens when part of this loop fails. If the testes themselves are damaged, LH is high because the brain is pushing hard. If the brain is not sending enough signal, LH is low or normal. Measuring LH tells the doctor which part of the loop is the problem, and prolactin is checked when LH is not raised. [[1]]",
+   "Low testosterone happens when part of this loop fails. If the testes themselves are damaged, LH is high because the brain is pushing hard. If the brain is not sending enough signal, LH is low or normal. The LH level tells the doctor which part of the loop is the problem. We check prolactin when LH is not raised. [[1]]",
    "Levels fall slowly with age, by about 1% a year after 40, but this gradual fall alone is not deficiency. [[1]] [[2]] Obesity is a major cause: about half of men with obesity have low levels. Diabetes, sleep apnoea, opioid pain medicines and steroid tablets also lower testosterone. [[1]]"
   ],
   "note": "The phrase male menopause is misleading. Men do not have a sudden fall in hormones like women at menopause, and true late-onset deficiency is uncommon. [[3]]",
@@ -301,7 +298,7 @@
    ],
    [
     "Treatment if right for you",
-    "Causes are treated first. Testosterone injections or gel are offered if deficiency is confirmed and fertility is not a current goal. [[1]]"
+    "Causes are treated first. We offer testosterone injections or gel if tests confirm low testosterone and you are not trying for a baby now. [[1]]"
    ],
    [
     "Levels and blood count checked",
@@ -460,7 +457,7 @@
   ],
   "paras": [
    "For men with confirmed deficiency, treatment mainly aims to relieve symptoms such as low drive and low energy. It may also improve bone density, blood sugar control, muscle mass and anaemia. [[1]] If symptoms have not improved after 3 to 6 months, stopping is discussed. [[1]]",
-   "A large trial called TRAVERSE did not show a rise in major heart events with testosterone treatment in men at risk, which is reassuring. [[1]] Treatment still needs monitoring: testosterone can raise haematocrit, which is kept below 54%, and PSA is checked in men over 40. [[1]]",
+   "A large trial called TRAVERSE did not show a rise in major heart events with testosterone treatment in men at risk, which is good news. [[1]] Treatment still needs monitoring: testosterone can raise haematocrit, which is kept below 54%, and PSA is checked in men over 40. [[1]]",
    "Testosterone treatment switches off the brain's signal to the testes, so sperm production falls, sometimes to zero. Men who want children now or in the near future should not take it, and should ask about clomiphene or hCG instead. [[1]]"
   ],
   "risks": [
@@ -534,7 +531,7 @@
    ],
    [
     "Should I buy testosterone boosters online?",
-    "No. Most have no proven effect, some contain hidden steroids, and none replace a proper assessment."
+    "No. Most have no proven effect, some contain hidden steroids, and none replace a proper check-up."
    ]
   ],
   "src": [

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { TreatmentPage, TreatmentArt } from "@/lib/treatment";
 import { waLink, SECTION_ORDER } from "@/lib/treatment";
+import { site } from "@/lib/site";
 import { treatmentImages, type PlacedImg } from "@/lib/treatment-images";
 import { TpRuntime } from "./tp-runtime";
 
@@ -142,9 +143,13 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
               <img src="/images/doctors/dr-g-rahul-reddy-avatar.webp" alt="" width={800} height={800} loading="lazy" decoding="async" />
               <div>
                 <b>Medically reviewed by Dr. G. Rahul Reddy</b>
-                <span>Consultant andrologist · Updated {P.updated ?? "1 December 2026"} · {P.read} minute read</span>
+                <span>Consultant andrologist · Updated {P.updated ?? "2 January 2027"} · {P.read} minute read</span>
               </div>
             </div>
+            <p className="tp-where tp-up">
+              Treated by <a href="/dr-rahul-reddy/">{site.person[0].name}</a> at Androcare, Road No. 70, Jubilee Hills, Hyderabad. {site.hoursDisplay}.{" "}
+              <a href={`tel:${site.phones[0].e164}`}>Call {site.phones[0].display}</a>
+            </p>
           </div>
           <aside className={`tp-glance tp-up${timg?.hero ? " has-media" : ""}`} aria-label="At a glance">
             {timg?.hero ? <HeroMedia img={timg.hero} /> : <div className="tp-lens" aria-hidden="true" dangerouslySetInnerHTML={{ __html: art.lens }} />}
@@ -261,7 +266,7 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
                 ))}
               </div>
               {P.spot.marquee && (
-                <div className="tp-mq tp-up" aria-label={P.spot.marquee.join(", ")}>
+                <div className="tp-mq tp-up" role="group" aria-label={P.spot.marquee.join(", ")}>
                   <div className="tp-mq-in" aria-hidden="true">
                     {[...P.spot.marquee, ...P.spot.marquee].map((m, i) => (
                       <span key={i}>
@@ -418,7 +423,7 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
                 <T t={P.fit.intro} as="span" />
               </p>
               <div className="tp-fit tp-up" id="tpFit">
-                <div className="tp-fit-opts" role="tablist" aria-label="Your situation">
+                <div className="tp-fit-opts" role="group" aria-label="Your situation">
                   {P.fit.opts.map(([v, l, t]) => (
                     <button type="button" data-v={v} data-t={t} key={l}>
                       {l}
@@ -719,14 +724,17 @@ export function TreatmentPageView({ P, art, slugKey = "" }: { P: TreatmentPage; 
                   +91 83328 50090
                 </a>
               </div>
+              <p className="tp-where">
+                {site.addressDisplay}. Beside Canara Bank. {site.hoursDisplay}. English and Telugu. The team shares the consultation fee when you book.
+              </p>
               <p className="fh-emerg">{P.cta.emerg}</p>
             </div>
             <figure className="im">
               <picture>
-                <source srcSet="/images/doctors/dr-rahul-whatsapp.webp" type="image/webp" />
+                <source srcSet="/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.webp" type="image/webp" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/doctors/dr-rahul-whatsapp.jpg"
+                  src="/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.jpg"
                   alt="Dr. G. Rahul Reddy in front of his awards wall at Androcare"
                   width="1122"
                   height="1402"

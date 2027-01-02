@@ -25,6 +25,13 @@ export const site = {
       reviewerLine:
         "Medically reviewed by Dr. G. Rahul Reddy, MBBS, MS (Gen Surgery), DNB, Fellowship in Andrology & Men's Health. TSMC Reg. No. 58330.",
       languages: ["en", "te"],
+      photo: {
+        src: "/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.jpg",
+        width: 1122,
+        height: 1402,
+        alt: "Dr. G. Rahul Reddy, andrologist in Hyderabad",
+        caption: "Dr. G. Rahul Reddy, Consultant Microsurgical Andrologist",
+      },
     },
   ],
   address: {
@@ -67,5 +74,5 @@ export const site = {
   priceLevel: "", // relative only, never a number; empty means omit
   emergencyLine: "Medical emergency? Call 108 or 112, or go to the nearest emergency department.",
   agency: { name: "Automize Media Labs", url: "https://www.automizemedialabs.com/" },
-  indexNowKey: "", // generate once at launch and serve public/<key>.txt
+  indexNowKey: "bad41a8795aefdc9a21231b2210fe724", // served from public/<key>.txt
 } as const;

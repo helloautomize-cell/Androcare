@@ -6,10 +6,7 @@
   "Male infertility"
  ],
  "crumb": "Andrology lab",
- "h1": [
-  "Inside the",
-  "andrology lab"
- ],
+ "h1": ["Andrology lab", "in Hyderabad"],
  "dek": "A fertility plan is only as good as the test behind it. The andrology lab is where semen samples are measured, checked by eye and by computer, and reported against the WHO 2021 standard, with the doctor reading every result.",
  "read": 8,
  "glance": [
@@ -61,7 +58,7 @@
    [
     "check",
     "The outcome",
-    "Results you can trust, explained by the doctor, not just a printout."
+    "Results you can trust, explained by the doctor along with the printout."
    ]
   ]
  },
@@ -274,8 +271,8 @@
   ]
  },
  "procedure": {
-  "toc": "Sample journey",
-  "eb": "Sample journey",
+  "toc": "How your sample is handled",
+  "eb": "How your sample is handled",
   "h2": [
    "How your sample",
    "is handled."

@@ -6,13 +6,10 @@
   "Sexual health"
  ],
  "crumb": "PRP and P-shot",
- "h1": [
-  "PRP and the P-shot,",
-  "your own healing factors"
- ],
- "dek": "Platelet-rich plasma is made from a small sample of your own blood, concentrated and injected into the shaft of the penis with a very fine needle. It is quick, done under numbing cream, and aims to support blood vessels and nerves. The evidence is promising but still early, and we say so plainly.",
+ "h1": ["PRP and P-shot", "for erectile dysfunction"],
+ "dek": "Platelet-rich plasma comes from a small sample of your own blood. We inject it into the shaft of the penis with a very fine needle. It is quick, done under numbing cream, and aims to support blood vessels and nerves. The evidence is promising but still early, and we say so plainly.",
  "read": 9,
- "updated": "17 December 2026",
+ "updated": "2 January 2027",
  "glance": [
   [
    "prp-tube",
@@ -47,7 +44,7 @@
    [
     "prp-tube",
     "What it is",
-    "Your blood is spun in a centrifuge so the platelets, the cells that carry growth and healing factors, are concentrated into a small amount of plasma."
+    "Your blood is spun in a centrifuge so the platelets, the cells that carry growth and healing factors, collect in a small amount of plasma."
    ],
    [
     "users",
@@ -102,7 +99,7 @@
     "i": "shield",
     "k": "Gentle",
     "t": "Numbing cream",
-    "p": "A very fine needle. Most men rate it as mild discomfort."
+    "p": "A very fine needle. Most men say the pain is mild."
    },
    {
     "s": "w",
@@ -518,7 +515,7 @@
   ],
   "paras": [
    "A 2024 review in Translational Andrology and Urology pooled 10 studies with 559 men, including 3 randomised trials against placebo. Compared with placebo, erection scores were about 2.5 points higher at one month and 3.2 points higher at six months; the three-month difference did not reach statistical significance. Compared with their own starting point, men improved by about 4 points. [[1]]",
-   "No serious complications were reported. The most common effects were pain during the injection and small bruises that settled within a few days. [[1]] Because most studies were small, short and not blinded, the authors call for larger trials, and the European guideline still treats PRP for ED as under investigation. [[2]]",
+   "No serious complications were reported. The most common effects were pain during the injection and small bruises that settled within a few days. [[1]] Because most studies were small, short and not blinded, the authors ask for larger trials. The European guideline still says PRP for ED is under investigation. [[2]]",
    "That is why Androcare measures your score before and after, and combines PRP with proven treatments where it makes sense. If it is not helping you, you will know within a few months."
   ],
   "risklabels": [
@@ -581,7 +578,7 @@
    ],
    [
     "Is PRP approved for erectile dysfunction?",
-    "PRP is used widely in medicine, but for ED it is still being studied. The European guideline treats it as investigational, so it is offered with honest expectations. [[2]]"
+    "PRP is used widely in medicine, but for ED it is still being studied. The European guideline says it is still being studied, so we tell you honestly what to expect. [[2]]"
    ],
    [
     "Can I keep taking tablets?",

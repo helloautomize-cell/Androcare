@@ -1,8 +1,7 @@
-import Link from "next/link";
-import { site } from "@/lib/site";
+import { whatsappBookingUrl } from "@/lib/navigation";
 
-const BOOK_HREF = "/#book";
-const WHATSAPP_HREF = `https://wa.me/${site.phones[0].e164.replace(/\D/g, "")}`;
+const BOOK_HREF = "#book";
+const WHATSAPP_HREF = whatsappBookingUrl;
 const BOOK_LABEL = "Book a visit";
 const WHATSAPP_LABEL = "Chat on WhatsApp";
 
@@ -33,17 +32,7 @@ export function DesktopQuickActions() {
         <span className="dqa-tip" id="dqa-tip-book" role="tooltip">
           {BOOK_LABEL}
         </span>
-        {BOOK_HREF.startsWith("/") ? (
-          <Link
-            href={BOOK_HREF}
-            className="dqa-btn dqa-book"
-            aria-label={BOOK_LABEL}
-            aria-describedby="dqa-tip-book"
-          >
-            {bookingIcon}
-          </Link>
-        ) : (
-          <a
+        <a
             href={BOOK_HREF}
             className="dqa-btn dqa-book"
             aria-label={BOOK_LABEL}
@@ -51,7 +40,6 @@ export function DesktopQuickActions() {
           >
             {bookingIcon}
           </a>
-        )}
       </div>
       <div className="dqa-item">
         <span className="dqa-tip" id="dqa-tip-wa" role="tooltip">

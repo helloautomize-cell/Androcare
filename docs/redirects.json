@@ -188,5 +188,50 @@
   "source": "/patient-guides/peyronies-disease-penile-curvature-treatment.md",
   "destination": "/patient-guides/curved-erection-normal-or-peyronies.md",
   "permanent": true
+ },
+ {
+  "source": "/images/doctors/dr-g-rahul-reddy-card.jpg",
+  "destination": "/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.jpg",
+  "permanent": true
+ },
+ {
+  "source": "/images/doctors/dr-g-rahul-reddy-card.webp",
+  "destination": "/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.webp",
+  "permanent": true
+ },
+ {
+  "source": "/images/doctors/dr-g-rahul-reddy-doctor-page.jpg",
+  "destination": "/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.jpg",
+  "permanent": true
+ },
+ {
+  "source": "/images/doctors/dr-g-rahul-reddy-doctor-page.webp",
+  "destination": "/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.webp",
+  "permanent": true
+ },
+ {
+  "source": "/images/doctors/dr-g-rahul-reddy-hero.jpg",
+  "destination": "/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.jpg",
+  "permanent": true
+ },
+ {
+  "source": "/images/doctors/dr-g-rahul-reddy-hero.webp",
+  "destination": "/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.webp",
+  "permanent": true
+ },
+ {
+  "source": "/images/doctors/dr-rahul-whatsapp.jpg",
+  "destination": "/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.jpg",
+  "permanent": true
+ },
+ {
+  "source": "/images/doctors/dr-rahul-whatsapp.webp",
+  "destination": "/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.webp",
+  "permanent": true
+ },
+ {
+  "source": "/images/doctors/dr-g-rahul-reddy-portrait.jpg",
+  "destination": "/images/doctors/dr-g-rahul-reddy-andrologist-hyderabad.jpg",
+  "permanent": true
  }
 ]

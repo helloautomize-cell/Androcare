@@ -1,33 +1,23 @@
 ---
-title: Inguinal Hernia Surgery, Hyderabad | Androcare
+title: Inguinal Hernia Surgery in Hyderabad | Dr. G. Rahul Reddy
 url: https://www.androcare.in/inguinal-hernia-surgery/
-last_updated: 2026-12-17
+last_updated: 2027-01-02
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
 medical_review_date: 2026-12-01
 ---
 
-Home
+Treatment guide
 
-/
-
-Day-care surgery
-
-/
-
-Inguinal hernia surgery
-
-TREATMENT GUIDE
-
-# Inguinal hernia surgery, a mesh-strong repair
+# Inguinal hernia surgery with mesh repair
 
 An inguinal hernia is a bulge in the groin where tissue pushes through a weak spot in the muscle wall. Over a quarter of men develop one in their lifetime. A mesh repair, called hernioplasty or meshplasty, closes the weak spot and reinforces it, usually as day-care surgery.
 
-Medically reviewed by Dr. G. Rahul Reddy
+Medically reviewed by Dr. G. Rahul Reddy Consultant andrologist · Updated 2 January 2027 · 10 minute read
 
-Consultant andrologist · Updated 17 December 2026 · 10 minute read
+Treated by [Dr. G. Rahul Reddy](https://www.androcare.in/dr-rahul-reddy/) at Androcare, Road No. 70, Jubilee Hills, Hyderabad. Monday to Saturday, 8 AM to 6 PM; Sunday closed. [Call +91 83328 50090](tel:+918332850090)
 
-AT A GLANCE
+At a glance
 
 How common
 
@@ -49,35 +39,35 @@ Desk work
 
 Usually after 1 to 2 weeks 2
 
-Ask about hernia repair
+[Ask about hernia repair](https://wa.me/918332850090?text=Hello%20Androcare%2C%20I%20would%20like%20to%20ask%20about%20inguinal%20hernia%20surgery.)
 
-ON THIS PAGE
+On this page
+
+- In 60 seconds
+
+- Why Androcare
+
+- What it is
+
+- Symptoms
+
+- Your path
+
+- Is surgery right for me?
+
+- Before surgery
+
+- The operation
+
+- Options compared
+
+- Results and risks
+
+- Recovery
+
+- Questions
 
 In 60 seconds
-
-Why Androcare
-
-What it is
-
-Symptoms
-
-Your path
-
-Is surgery right for me?
-
-Before surgery
-
-The operation
-
-Options compared
-
-Results and risks
-
-Recovery
-
-Questions
-
-IN 60 SECONDS
 
 ## The short answer.
 
@@ -91,63 +81,61 @@ Very common in men: lifetime risk is about 27 to 43%. Heavy lifting, chronic cou
 
 What happens
 
-The bulge is pushed back and a light mesh is placed over the weak area, through one groin cut or small keyhole cuts.
+The surgeon pushes the bulge back and places a light mesh over the weak area, through one groin cut or small keyhole cuts.
 
 The outcome
 
 Mesh repair is the recommended first choice for adults, with low recurrence. Most men go home the same day. 1 2
 
-WHY ANDROCARE
+Why Androcare
 
 ## A groin repair that respects what's nearby.
 
 The inguinal canal carries the spermatic cord, with the vas deferens, testicular vessels and nerves. A hernia repair done with an andrologist's eye protects these structures, and checks for a hydrocele or varicocele at the same time.
 
-HERNIOPLASTY
+Hernioplasty
 
-Mesh
-
-The recommended first choice
+Mesh The recommended first choice
 
 International guidelines recommend a mesh-based repair for adult inguinal hernias, by open Lichtenstein or keyhole technique. 1
 
-ANDROLOGY FOCUS
+Andrology focus
 
 Cord, vas and nerves protected
 
-Careful handling of the spermatic cord protects fertility and the blood supply to the testis, and reduces the risk of long-term groin pain.
+The surgeon handles the spermatic cord with care. This protects fertility and the blood supply to the testis, and lowers the risk of long-term groin pain.
 
-DAY CARE
+Day care
 
 Home the same day
 
 Most repairs are day care with organised aftercare. 1
 
-LOCAL OPTION
+Local option
 
 Local anaesthetic
 
 Open repair can be done under local anaesthetic when suitable. 1
 
-CHOICE
+Choice
 
 Open or keyhole, explained
 
-Keyhole repair can mean a faster recovery and less chronic pain where expertise allows; open repair suits many men and needs no general anaesthetic. 1
+Keyhole repair can mean a faster recovery and less chronic pain where the surgeon has the skill; open repair suits many men and needs no general anaesthetic. 1
 
-ONE PLAN
+One plan
 
 Hydrocele too
 
 A hydrocele or varicocele found alongside can be planned together.
 
-RECOVERY
+Recovery
 
 Weeks, not months
 
 Desk work in 1 to 2 weeks for most men. 2
 
-WHAT IT IS
+What it is
 
 ## A weak spot, a pushing bulge.
 
@@ -159,137 +147,65 @@ A hernia does not heal by itself. Many cause a lump that comes and goes, with a 
 
 Good to know. A hernia lump that becomes hard, painful and cannot be pushed back, especially with vomiting or being unable to pass wind, is an emergency. Call 108 or 112.
 
-1
-
-2
-
-3
-
-4
-
-5
-
 Tap a number to see each part.
 
-SYMPTOMS
+Symptoms
 
 ## What you might notice.
 
 Tick anything that sounds familiar. Nothing you tick is stored or sent.
 
-A lump in the groin that comes and goes
-
-The lump gets bigger when you cough or strain
-
-A dragging ache, worse at the end of the day
-
-The lump disappears when you lie down
-
-Swelling that extends into the scrotum
-
-Discomfort when lifting or exercising
-
-0 of 6
-
-Tick what applies to you.
+0 of 6 Tick what applies to you.
 
 A hard, painful lump that will not go back, with vomiting, is an emergency. It can be a strangulated hernia. Call 108 or 112, or go to the nearest emergency department.
 
-YOUR PATH
+Your path
 
 ## From lump to back at work.
 
 Tap any step to see what happens and when.
 
-VISIT 1
-
-BEFORE
-
-SURGERY DAY
-
-WEEKS 1 TO 2
-
-WEEKS 4 TO 6
+Visit 1 Before Surgery day Weeks 1 to 2 Weeks 4 to 6
 
 You
 
-Show us the lump
-
-Prepare
-
-Day-care stay
-
-Walk daily
-
-Full activity
-
 The team
-
-Examine
-
-Plan the repair
-
-Operation
-
-Wound check
-
-Review
 
 Tap a step in either row.
 
-IS SURGERY RIGHT FOR ME?
+Is surgery right for me?
 
 ## When a repair usually makes sense.
 
 Choose the situation closest to yours.
 
-A hernia that aches or gets in the way
+Repair usually advised
 
-A hernia going into the scrotum
-
-A hernia that has been stuck before
-
-Small and causing no symptoms
-
-Very unwell for other reasons
-
-A lump that may be something else
-
-REPAIR USUALLY ADVISED
-
-WATCHING MAY BE FINE
+Watching may be fine
 
 Pick a situation above.
 
-BEFORE SURGERY
+Before surgery
 
 ## Getting ready safely.
 
-Examination
-
-First visit
+Examination First visit
 
 Standing and lying, with a cough test, on both sides.
 
-Ultrasound
-
-If needed
+Ultrasound If needed
 
 When the lump is unclear, and to check the scrotum.
 
-Blood and urine
-
-Before surgery
+Blood and urine Before surgery
 
 Routine tests before anaesthesia, sugar control in men with diabetes.
 
-Fitness check
-
-If needed
+Fitness check If needed
 
 ECG and other checks for older men or those with heart or lung conditions.
 
-THE OPERATION
+The operation
 
 ## Mesh repair, step by step.
 
@@ -331,207 +247,79 @@ The mesh is secured with fine stitches, avoiding the nerves.
 
 The layers and skin are closed. Most men walk and go home the same day. 2
 
-OPTIONS COMPARED
+Options compared
 
 ## Open, keyhole or wait?
 
 All have a place. Sort by what matters to you.
 
-Fastest recovery
+Option How Anaesthesia Best for Recovery
 
-No general anaesthetic
+Open mesh repair Lichtenstein hernioplasty One groin cut, mesh on top Local, spinal or general 1 Most single hernias 1 to 2 weeks for desk work
 
-No operation
+Keyhole mesh repair TEP or TAPP Small cuts, mesh from inside General Both sides, recurrent after open 1 Often a little quicker 1
 
-OPTION
-
-HOW
-
-ANAESTHESIA
-
-BEST FOR
-
-RECOVERY
-
-Open mesh repair
-
-Lichtenstein hernioplasty
-
-One groin cut, mesh on top
-
-Local, spinal or general 1
-
-Most single hernias
-
-1 to 2 weeks for desk work
-
-Keyhole mesh repair
-
-TEP or TAPP
-
-Small cuts, mesh from inside
-
-General
-
-Both sides, recurrent after open 1
-
-Often a little quicker 1
-
-Watchful waiting
-
-Regular checks
-
-No surgery for now
-
-None
-
-Small, no symptoms 1
-
-No recovery needed
+Watchful waiting Regular checks No surgery for now None Small, no symptoms 1 No recovery needed
 
 Bars show recovery time relative to the other options. A truss or belt can ease symptoms but does not fix a hernia.
 
-RESULTS AND RISKS
+Results and risks
 
 ## Honest numbers, clearly drawn.
 
-Lifetime risk of a groin hernia
+Lifetime risk of a groin hernia Share of people who develop a groin hernia in their lifetime.
 
-Share of people who develop a groin hernia in their lifetime.
+Men 27 to 43%
 
-Men
-
-27 to 43%
-
-Women
-
-3 to 6%
+Women 3 to 6%
 
 HerniaSurge international guidelines. 1
 
-About 1 in 10 have lasting pain
-
-Clinically significant pain months after repair is reported in about 10 to 12%, and usually eases over time.
+About 1 in 10 have lasting pain About 10 to 12% of men report pain that matters months after repair. It usually eases over time.
 
 HerniaSurge international guidelines. 1
 
-The international HerniaSurge guidelines recommend a mesh repair as the first choice for adult inguinal hernias, with the open Lichtenstein repair and keyhole repair as the best-studied methods. Keyhole repair can offer faster recovery and a lower risk of chronic pain where the expertise is available. 1 Most repairs can be done as day surgery. 1 2
+The international HerniaSurge guidelines recommend a mesh repair as the first choice for adult inguinal hernias, with the open Lichtenstein repair and keyhole repair as the best-studied methods. Keyhole repair can offer faster recovery and a lower risk of chronic pain where the surgeon has this skill. 1 Most repairs can be done as day surgery. 1 2
 
 The most important long-term issue is chronic pain. Pain that matters to daily life is reported in about 10 to 12% of men after repair, decreasing over time, with severe pain in about 0.5 to 6%. 1 Careful handling of the nerves in the groin, which an andrology-trained surgeon is used to, helps lower this risk.
 
-Other possible problems include bruising and swelling of the groin or scrotum, wound infection, a collection of fluid, and the hernia coming back. Damage to the vas deferens or the blood supply to the testis is uncommon but is the reason the spermatic cord is handled with particular care. 2
+Other possible problems include bruising and swelling of the groin or scrotum, wound infection, a collection of fluid, and the hernia coming back. Damage to the vas deferens or the blood supply to the testis is uncommon. It is the reason the surgeon handles the spermatic cord with special care. 2
 
-COMMON
+Common
 
-Bruising and swelling of the groin or scrotum 2
+- Bruising and swelling of the groin or scrotum 2
 
-Numbness near the scar
+- Numbness near the scar
 
-UNCOMMON
+Uncommon
 
-Long-lasting groin pain, usually easing over time 1
+- Long-lasting groin pain, usually easing over time 1
 
-Wound infection or fluid collection 2
+- Wound infection or fluid collection 2
 
-RARE
+Rare
 
-Hernia coming back 2
+- Hernia coming back 2
 
-Injury to the vas or testicular blood supply
+- Injury to the vas or testicular blood supply
 
-RECOVERY
+Recovery
 
 ## Your first four weeks.
 
 Tap any day to see what is usually normal. Your surgeon's own instructions come first.
 
-MON
-
-TUE
-
-WED
-
-THU
-
-FRI
-
-SAT
-
-SUN
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-16
-
-17
-
-18
-
-19
-
-20
-
-21
-
-22
-
-23
-
-24
-
-25
-
-26
-
-27
-
-28
+Mon Tue Wed Thu Fri Sat Sun
 
 Day 1
 
-Home the same day in most cases. [[2]] Walk around the house.
+1 to 2 weeks Desk work 2
 
-1 to 2 weeks
+4 to 6 weeks Full activity, including heavy lifting in most men 2
 
-Desk work 2
+3 months Review if any pain persists
 
-4 to 6 weeks
-
-Full activity, including heavy lifting in most men 2
-
-3 months
-
-Review if any pain persists
-
-QUESTIONS
+Questions
 
 ## What men usually ask.
 
@@ -541,56 +329,54 @@ No. A hernia does not heal by itself. A small hernia without symptoms can be wat
 
 Is a mesh safe?
 
+Mesh repair is the recommended standard for adult inguinal hernias and lowers the chance of the hernia returning. 1
+
 Open or keyhole: which is better?
+
+Both are good. Keyhole may give a slightly faster recovery and less chronic pain; open can be done under local anaesthetic. 1 The choice is made with you.
 
 Will hernia surgery affect my fertility?
 
+Rarely. The vas deferens and testicular vessels run through the canal and are handled with care to protect them.
+
 When can I lift heavy things again?
+
+Usually after about 4 to 6 weeks, building up gradually. 2
 
 Can both sides be repaired at once?
 
+Yes. Keyhole repair is often chosen when both sides need repair. 1
+
 Can a hernia and hydrocele be repaired together?
+
+Often yes, in one plan. The examination and scan check for both.
 
 Should I wear a hernia belt?
 
-SOURCES
+A belt can ease symptoms for a while, but it does not fix the hernia.
 
-HerniaSurge Group, International guidelines for groin hernia management, Hernia, 2018.
+Sources
 
-NHS, Inguinal hernia repair, NHS patient information.
+- [HerniaSurge Group, International guidelines for groin hernia management](https://pmc.ncbi.nlm.nih.gov/articles/PMC5809582/), Hernia, 2018.
 
-Medically reviewed. This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
+- [NHS, Inguinal hernia repair](https://www.nhs.uk/conditions/inguinal-hernia-repair/), NHS patient information.
 
-KEEP READING
+Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
+
+Keep reading
 
 ## Related guides.
 
-SERVICE HUB
+[Service hub Day-care surgery at Androcare Back to the overview](https://www.androcare.in/day-care-surgery/)[Treatment guide Hydrocele surgery Read the guide](https://www.androcare.in/hydrocele-surgery/)[Treatment guide Varicocele and microsurgical ligation Read the guide](https://www.androcare.in/varicocele-treatment/)
 
-Day-care surgery at Androcare
-
-Back to the overview
-
-TREATMENT GUIDE
-
-Hydrocele surgery
-
-Read the guide
-
-TREATMENT GUIDE
-
-Varicocele and microsurgical ligation
-
-Read the guide
-
-READY WHEN YOU ARE
+Ready when you are
 
 ## A firm repair, a quick return.
 
 Tell us when you first noticed the lump. The first visit confirms the hernia and the repair that suits you. WhatsApp opens with your message written for you.
 
-Book on WhatsApp
+[Book on WhatsApp](https://wa.me/918332850090?text=Hello%20Androcare%2C%20I%20would%20like%20to%20ask%20about%20inguinal%20hernia%20surgery.)[+91 83328 50090](tel:+918332850090)
 
-+91 83328 50090
+67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033. Beside Canara Bank. Monday to Saturday, 8 AM to 6 PM; Sunday closed. English and Telugu. The team shares the consultation fee when you book.
 
 A hard, painful hernia that will not go back is an emergency. Call 108 or 112.

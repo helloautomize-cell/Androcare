@@ -107,8 +107,8 @@ footer{background:#082F3C;color:var(--on-dark-2);padding-block:72px 48px}
 @media (max-width:1100px){
   .nav,.util .hm{display:none}
   .fcols{grid-template-columns:1fr 1fr}
-  .mbar{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:66;background:var(--ocean);border-radius:22px 22px 0 0;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));box-shadow:0 -12px 32px rgba(11,58,74,.28)}
-  .mbar a{min-height:52px;border-radius:15px;display:flex;align-items:center;justify-content:center;gap:8px;color:var(--on-dark);text-decoration:none;font-weight:700;font-size:15px;background:rgba(255,255,255,.08)}
+  html nav.mbar{display:grid;grid-template-columns:1.1fr 1fr 1.3fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:66;background:var(--ocean);border-radius:22px 22px 0 0;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));box-shadow:0 -12px 32px rgba(11,58,74,.28)}
+  .mbar a{min-width:0;min-height:52px;border-radius:15px;display:flex;align-items:center;justify-content:center;gap:8px;color:var(--on-dark);text-decoration:none;font-weight:700;font-size:15px;background:rgba(255,255,255,.08)}
   .mbar a .ic{font-size:19px;width:19px;height:19px}
   nav.mbar a.b{background:var(--teal-d);color:#fff}
   body{padding-bottom:84px}
@@ -198,3 +198,24 @@ footer{background:#082F3C;color:var(--on-dark-2);padding-block:72px 48px}
 .ck-note .ck-btn{min-height:46px;padding:0 20px;font-size:15px}
 .ck-note .ck-no{background:transparent;color:var(--ocean);border:1.5px solid var(--ocean)}
 @media (max-width:900px){.ck-note{bottom:calc(92px + env(safe-area-inset-bottom,0px));left:10px;right:10px;padding:16px}}
+
+/* Above-the-fold text paints at once instead of waiting for the reveal script */
+html main .tp-hero .tp-up,html main .sp-hero .sp-up,html main .fh-hero .fh-up{opacity:1;transform:none;transition:none}
+html main .fh-ph{background:var(--tint)}
+html main .fh-ph::after{content:none}
+html main .fh-ph span{width:88px;height:88px;padding:0;justify-content:center;border:0;border-radius:50%}
+html main .fh-ph .ic{width:38px;height:38px;font-size:38px}
+html main .sx-ph{border:0;background:var(--tint)}
+html main .sx-ph .ic{width:38px;height:38px}
+html main .sx-ph a{color:var(--teal-d);font:700 15px var(--f-b);padding:12px}
+html main .tp-where{margin:16px 0 0;font-size:16px;line-height:1.6;color:var(--ink-2);max-width:40em}
+html main .tp-hero .tp-where a{color:var(--teal-d);font-weight:600}
+html main .fh-cta .tp-where{color:var(--on-dark-2)}
+html main .sp-port{margin-bottom:76px}html main .sp-cap{position:absolute;left:-20px;right:-20px;top:100%;margin:28px 0 0;text-align:center;font-size:15px;line-height:1.5;color:var(--ink-2)}
+
+/* Touch targets of at least 44px on small screens */
+@media (max-width:900px){
+  html main :is(.sp-tabs-in,.sx-toc,.tp-rail li)>a,html main a:is(.fh-link,.fh-more,.sp-link,.sx-doclink),html main .fh-ag-l>a{min-height:44px;display:inline-flex;align-items:center}
+  html main :is(.fh-az-tg,.sx-chips,.sx-fbar,.sp-mbtns,.sp-years,.tp-fit-opts,.tp-sort,.tp-trl)>button{min-height:44px}
+  html main :is(.sp-mbtns)>button{min-width:44px}
+}

@@ -1,19 +1,21 @@
 ---
-title: Semen Analysis and DNA Fragmentation | Androcare
+title: Semen Analysis and DNA Fragmentation, Hyderabad | Androcare
 url: https://www.androcare.in/semen-analysis/
-last_updated: 2026-12-01
+last_updated: 2027-01-02
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
 medical_review_date: 2026-12-01
 ---
 
-Home / Male infertility / Semen analysis Treatment guide
+Treatment guide
 
 # Semen analysis and DNA fragmentation
 
 A semen analysis is the single most useful test of male fertility. It counts sperm, watches how they move and checks their shape. When the basic numbers look fine but pregnancy still is not happening, a DNA fragmentation test looks one level deeper.
 
-Medically reviewed by Dr. G. Rahul Reddy Consultant andrologist · Updated 1 December 2026 · 9 minute read
+Medically reviewed by Dr. G. Rahul Reddy Consultant andrologist · Updated 2 January 2027 · 9 minute read
+
+Treated by [Dr. G. Rahul Reddy](https://www.androcare.in/dr-rahul-reddy/) at Androcare, Road No. 70, Jubilee Hills, Hyderabad. Monday to Saturday, 8 AM to 6 PM; Sunday closed. [Call +91 83328 50090](tel:+918332850090)
 
 At a glance
 
@@ -37,7 +39,7 @@ Repeat
 
 At least 2 tests, ideally a month apart 4
 
-Book a semen test
+[Book a semen test](https://wa.me/918332850090?text=Hello%20Androcare%2C%20I%20would%20like%20to%20book%20a%20semen%20analysis.)
 
 On this page
 
@@ -77,7 +79,7 @@ When count and movement look normal but pregnancy is not happening, after repeat
 
 The outcome
 
-A clear picture of where the problem sits, or reassurance that it does not sit with him. One abnormal test is never the final word.
+A clear picture of where the problem is, or the relief that it is not with him. One abnormal test is never the final word.
 
 What it measures
 
@@ -85,7 +87,7 @@ What it measures
 
 A sperm cell is built for one job. The head carries the father's DNA and a cap of enzymes that helps it enter the egg. The midpiece is packed with energy factories. The tail drives it forward. A semen analysis checks each of these parts across millions of cells at once.
 
-The lab first measures the volume of the sample and its acidity, then places a drop in a counting chamber under the microscope. Sperm are counted in a grid, their movement is graded, a stained slide shows their shape, and a vitality stain shows how many are alive. With computer-assisted analysis, called CASA, a camera follows each sperm and calculates its speed and path.
+The lab first measures the volume of the sample and its acidity, then looks at a drop under the microscope. Sperm are counted in a grid, their movement is graded, a stained slide shows their shape, and a vitality stain shows how many are alive. With computer-assisted analysis, called CASA, a camera follows each sperm and calculates its speed and path.
 
 Sperm take around three months to develop. A result today reflects the man's health over the last few months: a fever, a new medicine, heavy smoking or a long spell of heat exposure can all lower a single result. This is why one abnormal test is always repeated before any conclusion is drawn.
 
@@ -98,6 +100,8 @@ Read your numbers
 ## Slide to see where you sit.
 
 Pick a value from your report and move the slider. The coloured bar shows where it sits against the WHO 2021 lower reference limits, which come from fertile men whose partners conceived within a year. 1 Being below a limit does not mean a man cannot father a child, and being above it does not guarantee he can.
+
+0
 
 Your report may also list vitality, which is the share of sperm that are alive (reference limit 54%), and pH (7.2 or above). 1 The doctor reads every line together. A single number outside its range is a reason to look closer, not a diagnosis.
 
@@ -169,7 +173,7 @@ Each sperm is classed as moving forward, moving in place, or not moving. Forward
 
 ### Shape and DNA are checked
 
-A stained slide is read under high magnification for shape. If DFI was requested, a separate stain shows how many sperm have broken DNA.
+The lab looks at a stained slide under high magnification to check shape. If DFI was requested, a separate stain shows how many sperm have broken DNA.
 
 06
 
@@ -187,11 +191,11 @@ Concentration, million/mL 16
 
 Total count, million 39
 
-Progressive motility, % 30
+Progressive motility, %30
 
-Vitality, % 54
+Vitality, %54
 
-Normal forms, % 4
+Normal forms, %4
 
 WHO laboratory manual, 6th edition, 2021. 1
 
@@ -245,47 +249,47 @@ Questions
 
 ## What men usually ask.
 
-### Can I collect the sample at home?
+Can I collect the sample at home?
 
 Collecting at the clinic gives the most reliable result. If home collection is the only option, use the sterile cup from the lab, keep it at body temperature and deliver it within an hour.
 
-### Can I use a condom to collect?
+Can I use a condom to collect?
 
 Only a special collection condom supplied by the lab. Ordinary condoms contain substances that harm sperm and make the result unreliable.
 
-### Why do I need two tests?
+Why do I need two tests?
 
 Semen quality changes naturally from week to week. Two tests a few weeks apart give a fairer picture, especially when the first is abnormal. 4
 
-### Is the DNA fragmentation test needed for everyone?
+Is the DNA fragmentation test needed for everyone?
 
 No. It is advised in specific situations such as unexplained infertility, recurrent miscarriage, failed IUI or IVF, or a varicocele with borderline results. 2
 
-### Does a normal report mean I am fertile?
+Does a normal report mean I am fertile?
 
 It means a male factor is unlikely to be the main problem. Fertility depends on both partners, and the female partner's age is the strongest single predictor of success. 4
 
-### Can lifestyle changes really improve results?
+Can lifestyle changes really improve results?
 
 Often, yes. Stopping smoking, cutting alcohol, losing excess weight and avoiding heat on the testes can all help, and the effect shows on a test about three months later.
 
-### My report says zero sperm. What now?
+My report says zero sperm. What now?
 
-Do not panic. The lab rechecks the spun-down sample, and many men with azoospermia can still father a child through sperm retrieval and ICSI. The next step is a specialist assessment.
+Do not panic. The lab spins the sample and checks it again, and many men with azoospermia can still father a child through sperm retrieval and ICSI. The next step is a check by a specialist.
 
-### Is the result confidential?
+Is the result confidential?
 
-Yes. Your sample and report are handled with your consent, and results are shared only with you and the doctors you choose.
+Yes. We handle your sample and report with your consent. We share results only with you and the doctors you choose.
 
 Sources
 
-- WHO laboratory manual for the examination and processing of human semen, 6th edition: lower reference limits, as reproduced by Manchester University NHS Foundation Trust andrology laboratory, 2021.
+- [WHO laboratory manual for the examination and processing of human semen, 6th edition: lower reference limits](https://mft.nhs.uk/app/uploads/sites/4/2023/01/Lower-reference-limits-2021.pdf), as reproduced by Manchester University NHS Foundation Trust andrology laboratory, 2021.
 
-- Agarwal A and colleagues, The Society for Translational Medicine: clinical practice guidelines for sperm DNA fragmentation testing in male infertility, Translational Andrology and Urology, 2017.
+- [Agarwal A and colleagues, The Society for Translational Medicine: clinical practice guidelines for sperm DNA fragmentation testing in male infertility](https://tau.amegroups.org/article/view/16120/html), Translational Andrology and Urology, 2017.
 
-- American Society for Reproductive Medicine, Male fertility evaluation: what do I need to know?, ReproductiveFacts, revised 2023.
+- [American Society for Reproductive Medicine, Male fertility evaluation: what do I need to know?](https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/male-fertilty-evaluation-what-do-i-need-to-know/), ReproductiveFacts, revised 2023.
 
-- Schlegel PN and colleagues, Diagnosis and treatment of infertility in men: AUA/ASRM guideline part I, American Urological Association and American Society for Reproductive Medicine, 2020.
+- [Schlegel PN and colleagues, Diagnosis and treatment of infertility in men: AUA/ASRM guideline part I](https://asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-auaasrm-guideline-part-i-2020/), American Urological Association and American Society for Reproductive Medicine, 2020.
 
 Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
@@ -293,7 +297,7 @@ Keep reading
 
 ## Related guides.
 
-Service hub Male infertility at Androcare Back to the overview Treatment guide Varicocele and microsurgical ligation Read the guide Treatment guide Azoospermia and sperm retrieval Read the guide
+[Service hub Male infertility at Androcare Back to the overview](https://www.androcare.in/male-infertility/)[Treatment guide Varicocele and microsurgical ligation Read the guide](https://www.androcare.in/varicocele-treatment/)[Treatment guide Azoospermia and sperm retrieval Read the guide](https://www.androcare.in/azoospermia-sperm-retrieval/)
 
 Ready when you are
 
@@ -301,6 +305,8 @@ Ready when you are
 
 A semen analysis takes one short visit, and the doctor explains every line of the report with you. WhatsApp opens with your message written for you.
 
-Book on WhatsApp +91 83328 50090
+[Book on WhatsApp](https://wa.me/918332850090?text=Hello%20Androcare%2C%20I%20would%20like%20to%20book%20a%20semen%20analysis.)[+91 83328 50090](tel:+918332850090)
+
+67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033. Beside Canara Bank. Monday to Saturday, 8 AM to 6 PM; Sunday closed. English and Telugu. The team shares the consultation fee when you book.
 
 Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the nearest emergency department.

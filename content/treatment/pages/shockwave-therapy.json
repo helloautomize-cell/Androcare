@@ -6,13 +6,10 @@
   "Sexual health"
  ],
  "crumb": "Shockwave therapy",
- "h1": [
-  "Shockwave therapy,",
-  "four machines, one plan"
- ],
- "dek": "Gentle sound-wave pulses are applied to the penis or the area between the scrotum and back passage, with no needles, no anaesthetic and no time off work. Androcare is the only centre in India with four types of shockwave therapy machines, so each man gets the device that suits his problem.",
+ "h1": ["Shockwave therapy", "for erectile dysfunction"],
+ "dek": "A probe sends gentle sound-wave pulses to the penis or the area between the scrotum and back passage. There are no needles, no anaesthetic and no time off work. Androcare is the only centre in India with four types of shockwave therapy machines, so each man gets the device that suits his problem.",
  "read": 10,
- "updated": "17 December 2026",
+ "updated": "2 January 2027",
  "glance": [
   [
    "shockwave",
@@ -95,7 +92,7 @@
     "i": "route",
     "k": "Renova",
     "t": "Linear waves from Direx",
-    "p": "Spreads energy along a line rather than a point, so longer lengths of the erectile chambers are covered in each pass."
+    "p": "Spreads energy along a line, not a point, so each pass covers a longer part of the erectile chambers."
    },
    {
     "s": "s",
@@ -109,7 +106,7 @@
     "i": "shockwave",
     "k": "Piezowave 2",
     "t": "Piezoelectric precision from Richard Wolf, Germany",
-    "p": "Many small crystals fire together to create a very precise focus, with depth that can be adjusted. Useful for the perineum in pelvic pain and for targeted treatment of plaques."
+    "p": "Many small crystals fire together to make a very exact focus. The depth can be changed. Useful for the perineum in pelvic pain and for targeted treatment of plaques."
    },
    {
     "s": "s",
@@ -553,7 +550,7 @@
   ],
   "paras": [
    "The largest review of trials, published by Cochrane in 2025, pooled 21 randomised studies of 1,357 men, mostly aged 39 to 65 with mild to moderate ED. Erection scores improved by about 3.9 points more than sham in the first three months, and by about 5.3 points when men were followed for longer. [[1]] A change of 4 points is usually felt as a real difference, so the benefit tends to grow after the course ends.",
-   "Side effects were no more common than with sham treatment. [[1]] Some men notice mild tingling, redness or a little bruising, which settles within a day or two. The evidence is rated low certainty, and several trials were funded by device makers, which is why results are discussed honestly before you start.",
+   "Side effects were no more common than with sham treatment. [[1]] Some men notice mild tingling, redness or a little bruising, which settles within a day or two. The evidence is rated low certainty, and several trials were funded by device makers. So we discuss results honestly with you before you start.",
    "For pelvic pain, a randomised trial gave four weekly sessions of 3,000 pulses to men with chronic pelvic pain syndrome. At 12 weeks, the symptom score was 19.4 in the treated group compared with 26.9 with sham, and no man had pain or difficulty passing urine from the treatment. [[3]] For Peyronie's disease, the European guideline says shockwaves may be offered for pain but should not be used to straighten the penis. [[2]]"
   ],
   "risklabels": [

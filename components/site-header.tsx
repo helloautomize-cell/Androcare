@@ -229,11 +229,9 @@ export function SiteHeader() {
               >
                 Care areas <Chevron />
               </button>
-              {mountedMenu === "care" ? (
-                <div className={`sn-mega${openMenu === "care" ? " open" : ""}`} id="snMega">
+              <div className={`sn-mega${openMenu === "care" ? " open" : ""}`} id="snMega" hidden={mountedMenu !== "care"}>
                   <CareMenu close={() => closeDrop(true)} pathname={pathname} />
                 </div>
-              ) : null}
             </div>
             <div className="sn-dd" {...dropProps("treat")}>
               <button
@@ -246,11 +244,9 @@ export function SiteHeader() {
               >
                 Treatments <Chevron />
               </button>
-              {mountedMenu === "treat" ? (
-                <div className={`sn-mega sn-tmega${openMenu === "treat" ? " open" : ""}`} id="snTreat">
+              <div className={`sn-mega sn-tmega${openMenu === "treat" ? " open" : ""}`} id="snTreat" hidden={mountedMenu !== "treat"}>
                   <TreatmentsMenu close={() => closeDrop(true)} pathname={pathname} />
                 </div>
-              ) : null}
             </div>
             {mainLinks.map((l) => (
               <a key={l.href} href={l.href} aria-current={isActive(l.href) ? "page" : undefined}>{l.label}</a>

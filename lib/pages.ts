@@ -29,6 +29,22 @@ export function getPage(slug: string): ExtractedPage {
   };
 }
 
+/** Reads one front matter value from the page's Markdown copy. */
+export function markdownField(slug: string, field: string): string | undefined {
+  const file = path.join(process.cwd(), "public", `${slug}.md`);
+  if (!fs.existsSync(file)) return undefined;
+  const head = fs.readFileSync(file, "utf8").slice(0, 800);
+  return head.match(new RegExp(`^${field}:\\s*(.+?)\\s*$`, "m"))?.[1];
+}
+
+/** Slugs of every page in a section, read from the content folder so new pages are picked up by themselves. */
+export function getSectionSlugs(section: "answers" | "patient-guides"): string[] {
+  return fs
+    .readdirSync(path.join(CONTENT_DIR, section))
+    .filter((f) => f.endsWith(".html"))
+    .map((f) => `${section}/${f.replace(/\.html$/, "")}`);
+}
+
 export type PageMeta = {
   slug: string;
   url: string;

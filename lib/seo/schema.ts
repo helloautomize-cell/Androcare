@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import { getMeta, getPage } from "@/lib/pages";
+import { getMeta, getPage, markdownField } from "@/lib/pages";
+import { getTreatmentPage, isTreatmentPage } from "@/lib/treatment";
 import { site } from "@/lib/site";
 
 type JsonObject = Record<string, any>;
@@ -16,10 +17,13 @@ export const IDS = {
   physician: `${SITE_URL}/#dr-g-rahul-reddy`,
 } as const;
 
+const PHOTO_ID = `${SITE_URL}/#dr-g-rahul-reddy-photo`;
+
 const ref = (id: string) => ({ "@id": id });
 const AGENCY_ID = `${site.agency.url.replace(/\/$/, "")}/#organization`;
 
 const abs = (path = "/") => `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
+const plain = (text: string) => text.replace(/\[\[\d+\]\]/g, "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const pagePath = (slug: string) => (slug === "index" ? "/" : `/${slug}/`);
 const pageUrl = (slug: string) => abs(pagePath(slug));
 
@@ -36,6 +40,14 @@ function slugify(value: string): string {
 export function ogImagePath(slug: string): string {
   const file = `${slug}.png`;
   return fs.existsSync(path.join(process.cwd(), "public", "og", file)) ? `/og/${file}` : "/og/index.png";
+}
+
+const DOCTOR_PHOTO = site.person[0].photo;
+
+/** Share image: the doctor's own photo on his page, the page card everywhere else. */
+export function ogImage(slug: string): { url: string; width: number; height: number } {
+  if (slug === "dr-rahul-reddy") return { url: DOCTOR_PHOTO.src, width: DOCTOR_PHOTO.width, height: DOCTOR_PHOTO.height };
+  return { url: ogImagePath(slug), width: 1200, height: 630 };
 }
 
 function imageObject(url: string, width = 1200, height = 630): JsonObject {
@@ -74,13 +86,8 @@ const city = (name: string, stateName: string) => ({
   containedInPlace: { "@type": "State", name: stateName, containedInPlace: INDIA },
 });
 
-const AREA_SERVED = [
-  city("Hyderabad", "Telangana"),
-  city("Secunderabad", "Telangana"),
-  state("Telangana"),
-  state("Andhra Pradesh"),
-  INDIA,
-];
+const STATES = new Set(["Telangana", "Andhra Pradesh"]);
+const AREA_SERVED = site.areasServed.map((name) => (STATES.has(name) ? state(name) : city(name, "Telangana")));
 
 const organizationProfileUrls = [
   site.profiles.googleBusiness,
@@ -122,6 +129,7 @@ const ENTITY_CANONICAL_SLUG: Record<string, string> = {
   "condition-delayed-puberty": "puberty-clinic",
   "condition-erectile-dysfunction": "erectile-dysfunction-penile-doppler",
   "condition-gynaecomastia": "puberty-clinic",
+  "condition-hydrocele": "hydrocele-surgery",
   "condition-infertility": "couple-fertility-evaluation",
   "condition-male-infertility": "male-infertility",
   "condition-phimosis": "cosmetic-circumcision-preputioplasty",
@@ -328,22 +336,16 @@ function compact(value: any): any {
   return Object.keys(out).length ? out : undefined;
 }
 
-function markdownDate(slug: string): string | undefined {
-  const file = path.join(process.cwd(), "public", `${slug}.md`);
-  if (!fs.existsSync(file)) return undefined;
-  const head = fs.readFileSync(file, "utf8").slice(0, 800);
-  return head.match(/^last_updated:\s*(\d{4}-\d{2}-\d{2})\s*$/m)?.[1];
-}
-
 function enhanceEntity(node: JsonObject, slug: string): JsonObject {
   const key = semanticKey(node);
   const enrichment = key ? ENTITY_ENRICHMENTS[key] : undefined;
-  const canonicalSlug = (key && ENTITY_CANONICAL_SLUG[key]) || slug;
+  // Only entities with their own treatment page carry a url, so one @id reads the same on every page.
+  const own = key ? ENTITY_CANONICAL_SLUG[key] ?? (isTreatmentPage(slug) ? slug : undefined) : undefined;
   const out: JsonObject = {
     ...node,
     ...(enrichment ?? {}),
-    url: pageUrl(canonicalSlug),
-    mainEntityOfPage: ref(`${pageUrl(canonicalSlug)}#webpage`),
+    url: own ? pageUrl(own) : undefined,
+    mainEntityOfPage: own ? ref(`${pageUrl(own)}#webpage`) : undefined,
   };
   if (Array.isArray(enrichment?.alternateName)) out.alternateName = [...new Set(enrichment.alternateName)];
   if (out.name === "Semen analysis") out.alternateName = ["Semen test", "Sperm count test"];
@@ -352,12 +354,16 @@ function enhanceEntity(node: JsonObject, slug: string): JsonObject {
     if (!out.alternateName.length) delete out.alternateName;
   }
   if (out.name === "Sperm cryopreservation") out.procedureType = "https://schema.org/NoninvasiveProcedure";
-  if (Array.isArray(out.alternateName)) out.alternateName = [...new Set(out.alternateName)];
+  if (Array.isArray(out.alternateName)) out.alternateName = [...new Set(out.alternateName)].filter((x) => x !== out.name);
   return compact(out);
 }
 
 function enhanceFaq(node: JsonObject, slug: string): JsonObject {
-  const questions = Array.isArray(node.mainEntity) ? node.mainEntity : [];
+  // Treatment pages show the questions from their content file, so the schema reads the same file.
+  const shown = isTreatmentPage(slug) ? getTreatmentPage(slug).page.faq?.qs : undefined;
+  const questions: JsonObject[] = shown
+    ? shown.map(([q, a]) => ({ "@type": "Question", name: plain(q), acceptedAnswer: { "@type": "Answer", text: plain(a) } }))
+    : Array.isArray(node.mainEntity) ? node.mainEntity : [];
   return compact({
     ...node,
     isPartOf: ref(`${pageUrl(slug)}#webpage`),
@@ -384,13 +390,13 @@ function enhanceWebpage(node: JsonObject, slug: string): JsonObject {
   const out: JsonObject = {
     ...node,
     url: pageUrl(slug),
-    name: meta?.title.replace(/ \| Androcare$/, "") ?? node.name,
+    name: meta?.title.replace(/ \| [^|]*$/, "") ?? node.name,
     description: meta?.description ?? node.description,
     inLanguage: "en-IN",
     isPartOf: ref(IDS.website),
     publisher: ref(IDS.organization),
-    dateModified: node.dateModified ?? markdownDate(slug),
-    primaryImageOfPage: imageObject(abs(ogImagePath(slug))),
+    dateModified: markdownField(slug, "last_updated") ?? node.dateModified,
+    primaryImageOfPage: slug === "dr-rahul-reddy" ? ref(PHOTO_ID) : imageObject(abs(ogImagePath(slug))),
     isAccessibleForFree: true,
     reviewedBy: ref(IDS.physician),
   };
@@ -582,7 +588,16 @@ export function physicianNode(): JsonObject {
     honorificSuffix: site.person[0].qualifications,
     jobTitle: site.person[0].title,
     url: abs("/dr-rahul-reddy/"),
-    image: abs("/images/doctors/dr-g-rahul-reddy-hero.webp"),
+    image: {
+      "@type": "ImageObject",
+      "@id": PHOTO_ID,
+      url: abs(DOCTOR_PHOTO.src),
+      contentUrl: abs(DOCTOR_PHOTO.src),
+      width: DOCTOR_PHOTO.width,
+      height: DOCTOR_PHOTO.height,
+      caption: DOCTOR_PHOTO.caption,
+    },
+    medicalSpecialty: "https://schema.org/Surgical",
     worksFor: ref(IDS.clinic),
     workLocation: ref(IDS.clinic),
     address,

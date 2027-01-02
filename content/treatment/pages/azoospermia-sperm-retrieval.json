@@ -12,7 +12,7 @@
  ],
  "dek": "Azoospermia means no sperm are seen in the semen. It sounds final, but it is not. Many men with azoospermia still have sperm inside the testis or the tubes, and a small operation can find them for IVF with ICSI.",
  "read": 10,
- "updated": "17 December 2026",
+ "updated": "2 January 2027",
  "glance": [
   [
    "users",
@@ -80,7 +80,7 @@
     "i": "sperm-retrieval",
     "k": "Micro-TESE",
     "t": "Under the operating microscope",
-    "p": "The surgeon searches the testis under high magnification for the small pockets where sperm are still being made, removing as little tissue as possible.",
+    "p": "The surgeon searches the testis under high magnification for small pockets that still make sperm, and removes as little tissue as possible.",
     "n": "x20"
    },
    {
@@ -102,7 +102,7 @@
     "i": "micro",
     "k": "Microsurgery",
     "t": "Gentle on the testis",
-    "p": "Magnification protects blood supply and hormone production."
+    "p": "The microscope helps protect the blood supply and the making of hormones."
    },
    {
     "s": "w",
@@ -143,7 +143,7 @@
    "not getting out?"
   ],
   "paras": [
-   "Sperm begin life inside the testis, in hundreds of tiny coiled tubes called seminiferous tubules. They mature in the epididymis, a coiled duct on the back of the testis, then travel up the vas deferens to join fluid from the prostate and seminal vesicles. The whole journey takes around three months.",
+   "Sperm begin life inside the testis, in hundreds of tiny coiled tubes called seminiferous tubules. They mature in the epididymis, a coiled duct on the back of the testis, then travel up the vas deferens to join fluid from the prostate and seminal vesicles. The whole process takes around three months.",
    "Azoospermia happens when something interrupts this chain. In obstructive azoospermia the factory works but the road is blocked, for example after an infection, a past hernia operation, a vasectomy, or when the vas deferens is absent from birth. In non-obstructive azoospermia the factory itself makes very few sperm, because of genetic conditions, undescended testes in childhood, past cancer treatment, hormone problems or, often, a cause that is never found.",
    "The difference matters because the treatments are completely different. A blockage can sometimes be bypassed or opened, and retrieving sperm is usually straightforward. When production is the problem, sperm may still exist in small pockets of the testis, and finding them needs a careful search under the microscope."
   ],
@@ -258,7 +258,7 @@
    "Who is a",
    "candidate."
   ],
-  "intro": "Every man with azoospermia deserves a full assessment before any operation. Choose the situation closest to yours.",
+  "intro": "Every man with azoospermia should have a full check-up before any operation. Choose the situation closest to yours.",
   "cols": [
    "Retrieval usually considered",
    "Other steps first"
@@ -356,7 +356,7 @@
    ],
    [
     "The microscope comes in",
-    "Under high magnification, the surgeon scans the tubules. Those that still make sperm tend to look fuller and whiter."
+    "The surgeon looks at the tubules under high magnification. Those that still make sperm tend to look fuller and whiter."
    ],
    [
     "Fuller tubules are chosen",
@@ -524,7 +524,7 @@
   "paras": [
    "With a blockage, sperm are found in most men, because production is normal. Without a blockage, the chance depends on the cause, hormone levels and genetics, and no single test predicts it perfectly. Series report sperm in roughly 40 to 60% of men having micro-TESE, against about 20 to 35% with conventional TESE. [[2]] A 2026 review of four comparative studies found a trend in favour of micro-TESE but could not prove a difference in retrieval or live births, so the result depends a great deal on the surgeon and the team. [[3]]",
    "Finding sperm is the first step, not the last. Retrieved sperm are used for ICSI, where a single sperm is injected into each egg, so the female partner's age and egg reserve shape the chance of pregnancy as much as the retrieval does. [[1]] Freezing sperm at the time of surgery means the operation usually does not need to be repeated for later IVF cycles.",
-   "If no sperm are found, the team discusses the options openly: a second attempt in selected men, donor sperm, or adoption. Sperm retrieval and storage in India are carried out under the Assisted Reproductive Technology (Regulation) Act, 2021, and your consent covers how sperm are stored and used."
+   "If no sperm are found, the team discusses the options openly: a second attempt in selected men, donor sperm, or adoption. Sperm retrieval and storage in India follow the Assisted Reproductive Technology (Regulation) Act, 2021. Your consent covers how sperm are stored and used."
   ],
   "risks": [
    [
@@ -570,7 +570,7 @@
    ],
    [
     "3 to 6 months",
-    "Hormone check if a repeat procedure is being considered"
+    "Hormone check if you may need a repeat procedure"
    ]
   ]
  },
@@ -599,7 +599,7 @@
    ],
    [
     "Can a blockage be opened instead of retrieving sperm?",
-    "Sometimes. Microsurgical reconnection can restore sperm to the semen in selected blockages, such as after a vasectomy. The doctor discusses whether this suits you."
+    "Sometimes. In some blockages, such as after a vasectomy, microsurgery can rejoin the tube and bring sperm back to the semen. The doctor discusses whether this suits you."
    ],
    [
     "What if no sperm are found?",

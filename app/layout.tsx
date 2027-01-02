@@ -40,6 +40,7 @@ const jetbrains = localFont({
   src: [{ path: "./fonts/jetbrains-mono-500.woff2", weight: "500", style: "normal" }],
   variable: "--font-jetbrains",
   display: "swap",
+  preload: false,
   fallback: ["ui-monospace", "Menlo", "monospace"],
 });
 

@@ -6,13 +6,10 @@
   "Day-care surgery"
  ],
  "crumb": "Hydrocele surgery",
- "h1": [
-  "Hydrocele surgery,",
-  "swelling gone for good"
- ],
- "dek": "A hydrocele is a painless collection of fluid around the testis that makes one side of the scrotum swell. Small ones can be watched. When it grows, drags or gets in the way, a short day-care operation drains the fluid and stops it coming back, with recurrence in only about 1 in 50 to 1 in 250 men.",
+ "h1": ["Hydrocele surgery", "in Hyderabad"],
+ "dek": "A hydrocele is a painless collection of fluid around the testis that makes one side of the scrotum swell. Small ones can be watched. When it grows, drags or gets in the way, a short day-care operation drains the fluid and stops it coming back, and it comes back in only about 1 in 50 to 1 in 250 men.",
  "read": 9,
- "updated": "17 December 2026",
+ "updated": "2 January 2027",
  "glance": [
   [
    "hydrocele",
@@ -191,7 +188,7 @@
    "Painless swelling of one side of the scrotum",
    "A heavy or dragging feeling, worse by evening",
    "Swelling that has slowly grown over months",
-   "Discomfort walking, cycling or during sex",
+   "Pain when walking, cycling or during sex",
    "Clothes or underwear no longer fitting comfortably",
    "The testis is hard to feel through the swelling"
   ],
@@ -302,7 +299,7 @@
    ],
    [
     "yes",
-    "Discomfort with walking, work or sex",
+    "Trouble with walking, work or sex",
     "Relief of symptoms is the main reason to operate."
    ],
    [
@@ -368,7 +365,7 @@
    "Hydrocele repair,",
    "step by step."
   ],
-  "intro": "The operation is done under spinal or general anaesthesia as a day-care procedure. [[1]]",
+  "intro": "The surgeon does the operation under spinal or general anaesthesia, and you go home the same day. [[1]]",
   "steps": [
    [
     "A small cut",
@@ -489,7 +486,7 @@
     ]
    }
   ],
-  "note": "Bars show recovery time relative to the other options. A Cochrane review found recurrence was about nine times more likely after needle drainage and sclerotherapy than after surgery. [[2]]"
+  "note": "Bars show recovery time relative to the other options. A Cochrane review found the hydrocele was about nine times more likely to come back after needle drainage and sclerotherapy than after surgery. [[2]]"
  },
  "results": {
   "toc": "Results and risks",

@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { StaticPage } from "@/components/static-page";
 import { TreatmentPageView } from "@/components/tp/treatment-page";
-import { getMeta, getPage, getPageSlugs } from "@/lib/pages";
+import { getMeta, getPageSlugs } from "@/lib/pages";
+import { PageStyles } from "@/components/page-styles";
 import { PageScript } from "@/components/page-script";
 import { JsonLd } from "@/components/json-ld";
 import { isTreatmentPage, getTreatmentPage } from "@/lib/treatment";
 import { getReactPage } from "@/lib/react-pages";
-import { ogImagePath } from "@/lib/seo/schema";
+import { ogImage } from "@/lib/seo/schema";
 import { site } from "@/lib/site";
 
 const slugs = getPageSlugs().filter((s) => s !== "index");
@@ -34,9 +35,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: meta.title,
       description: meta.description,
       url: meta.url,
-      images: [{ url: ogImagePath(slug), width: 1200, height: 630 }],
+      images: [ogImage(slug)],
     },
-    twitter: { card: "summary_large_image" },
+    twitter: { card: "summary_large_image", images: [ogImage(slug).url] },
   };
 }
 
@@ -45,11 +46,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   if (!slugs.includes(slug)) notFound();
   if (isTreatmentPage(slug)) {
     const { page, art } = getTreatmentPage(slug);
-    const extracted = getPage(slug);
     return (
       <>
-        {/* eslint-disable-next-line react/no-danger */}
-        <style dangerouslySetInnerHTML={{ __html: extracted.css }} />
+        <PageStyles slug={slug} />
         <TreatmentPageView P={page} art={art} slugKey={slug} />
         <JsonLd slug={slug} />
       </>
@@ -57,12 +56,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   }
   const reactPage = getReactPage(slug);
   if (reactPage) {
-    const extracted = getPage(slug);
     const C = reactPage;
     return (
       <>
-        {/* eslint-disable-next-line react/no-danger */}
-        <style dangerouslySetInnerHTML={{ __html: extracted.css }} />
+        <PageStyles slug={slug} />
         <C />
         <JsonLd slug={slug} />
         <PageScript slug={slug} />

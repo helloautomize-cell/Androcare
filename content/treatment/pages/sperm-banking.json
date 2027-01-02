@@ -6,10 +6,7 @@
   "Male infertility"
  ],
  "crumb": "Sperm banking",
- "h1": [
-  "Sperm banking and",
-  "freezing for later"
- ],
+ "h1": ["Sperm banking", "and sperm freezing"],
  "dek": "Some treatments, especially chemotherapy and radiotherapy, can stop the testes making sperm. Freezing sperm before they start keeps the chance of fatherhood open. It takes a few visits, often within days, and samples can be stored for many years.",
  "read": 8,
  "glance": [
@@ -74,8 +71,8 @@
   ],
   "paras": [
    "Sperm are living cells, and freezing them safely depends on one problem: ice. Water inside a cell forms sharp crystals as it freezes. A protective liquid called a cryoprotectant is added first, so the cells can be cooled without that damage.",
-   "The sample is then divided into thin plastic straws, each labelled and coded, and cooled step by step before going into a tank of liquid nitrogen at minus 196 °C. At that temperature, all biological activity stops. Time effectively stands still for the sperm, which is why the length of storage itself is not thought to reduce quality.",
-   "Freezing and thawing do take a toll. In a study of 543 men with testicular cancer, forward movement fell from about 41% before freezing to about 26% after thawing, a drop of about a third. [[4]] Because IVF with ICSI needs only one sperm for each egg, even a modest sample can be useful, which is why it is always worth banking."
+   "The sample is then divided into thin plastic straws, each labelled and coded, and cooled step by step before going into a tank of liquid nitrogen at minus 196 °C. At that temperature, all biological activity stops. For the sperm, time almost stops. So long storage by itself is not thought to reduce quality.",
+   "Freezing and thawing do take a toll. In a study of 543 men with testicular cancer, forward movement fell from about 41% before freezing to about 26% after thawing, a drop of about a third. [[4]] Because IVF with ICSI needs only one sperm for each egg, even a modest sample can be useful, so it is always worth banking."
   ],
   "note": "Several straws are stored from each sample, so a single deposit can be used across more than one treatment. In the testicular cancer study, men stored about 5 straws on average. [[4]]",
   "hs": [
@@ -184,7 +181,7 @@
   ],
   "hint": "Tap a step in either row.",
   "after": [
-   "If no sperm are found in the semen, or a sample cannot be produced, sperm can sometimes be taken directly from the testis under anaesthesia and frozen, as ASCO recommends. [[3]] For boys who have not yet reached puberty, freezing testicular tissue remains experimental and is offered only within research programmes. [[3]]"
+   "If no sperm are found in the semen, or a sample cannot be produced, sperm can sometimes be taken directly from the testis under anaesthesia and frozen, as ASCO recommends. [[3]] For boys who have not yet reached puberty, freezing testicular tissue is still experimental and is offered only in research programmes. [[3]]"
   ]
  },
  "fit": {
@@ -194,7 +191,7 @@
    "Is banking",
    "right for me?"
   ],
-  "intro": "Freezing is worth considering whenever a treatment or situation may affect fertility. Choose the situation closest to yours.",
+  "intro": "Think about freezing whenever a treatment or situation may affect fertility. Choose the situation closest to yours.",
   "cols": [
    "Banking strongly advised",
    "Worth discussing"
@@ -469,7 +466,7 @@
    ],
    [
     "When planning a family",
-    "Both partners assessed, and the best use of the straws planned"
+    "Both partners checked, and the best use of the straws planned"
    ],
    [
     "At each renewal",

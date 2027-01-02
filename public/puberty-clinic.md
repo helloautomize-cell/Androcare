@@ -1,19 +1,21 @@
 ---
-title: Puberty Clinic for Boys, Hyderabad | Androcare
+title: Puberty Clinic for Boys in Hyderabad | Dr. G. Rahul Reddy
 url: https://www.androcare.in/puberty-clinic/
-last_updated: 2026-12-01
+last_updated: 2027-01-02
 medical_review: reviewed
 medical_reviewer: Dr. G. Rahul Reddy
 medical_review_date: 2026-12-01
 ---
 
-Home / Men's health / Puberty clinic Treatment guide
+Treatment guide
 
 # Puberty clinic for boys
 
 Every boy goes through puberty on his own timetable, and most worries turn out to be normal variation. A puberty clinic checks growth and development carefully, explains what is normal, and finds the few boys who need treatment.
 
-Medically reviewed by Dr. G. Rahul Reddy Consultant andrologist · Updated 1 December 2026 · 8 minute read
+Medically reviewed by Dr. G. Rahul Reddy Consultant andrologist · Updated 2 January 2027 · 8 minute read
+
+Treated by [Dr. G. Rahul Reddy](https://www.androcare.in/dr-rahul-reddy/) at Androcare, Road No. 70, Jubilee Hills, Hyderabad. Monday to Saturday, 8 AM to 6 PM; Sunday closed. [Call +91 83328 50090](tel:+918332850090)
 
 At a glance
 
@@ -37,7 +39,7 @@ Breast swelling
 
 Nearly half of boys, usually settles 3
 
-Book a visit
+[Book a visit](https://wa.me/918332850090?text=Hello%20Androcare%2C%20I%20would%20like%20to%20book%20a%20puberty%20clinic%20visit%20for%20my%20son.)
 
 On this page
 
@@ -191,7 +193,7 @@ What we find
 
 Causes of delayed puberty Share of cases in a referral series.
 
-Late bloomer (constitutional) 53%
+Late bloomer (constitutional)53%
 
 Temporary, illness or diet 19%
 
@@ -249,47 +251,47 @@ Questions
 
 ## What men usually ask.
 
-### My son is the shortest in his class. Should I worry?
+My son is the shortest in his class. Should I worry?
 
 Not necessarily. Many boys start puberty later and catch up. A growth check shows whether he is growing at a healthy rate.
 
-### Will my son be examined?
+Will my son be examined?
 
 A brief, respectful examination is needed to check pubertal stage, with a parent or chaperone present. He can ask to stop at any time.
 
-### Is breast swelling in boys a sign of a hormone problem?
+Is breast swelling in boys a sign of a hormone problem?
 
 Usually not. It affects nearly half of boys in puberty and usually settles within two years. 3
 
-### Does testosterone treatment for late puberty stunt growth?
+Does testosterone treatment for late puberty stunt growth?
 
 A short, low-dose course used to start puberty is designed to support normal growth, and is monitored closely. 1
 
-### What if one testis cannot be felt?
+What if one testis cannot be felt?
 
 It may be undescended or retractile. A doctor should check, as an undescended testis usually needs treatment.
 
-### Can puberty start too early in boys?
+Can puberty start too early in boys?
 
 Yes. Signs before age 9 are early and are always assessed. 1
 
-### Do we need a referral?
+Do we need a referral?
 
 No. You can book directly. Bring any past height measurements you have.
 
-### Will the visit be private?
+Will the visit be private?
 
 Yes. Teenagers can talk to the doctor alone for part of the visit if they wish.
 
 Sources
 
-- Klein DA and colleagues, Disorders of puberty: an approach to diagnosis and management, American Family Physician, 2017.
+- [Klein DA and colleagues, Disorders of puberty: an approach to diagnosis and management](https://www.aafp.org/afp/2017/1101/p590), American Family Physician, 2017.
 
-- Pediatric Endocrine Society, Child with suspected delayed puberty, referral guide, revised 2020.
+- [Pediatric Endocrine Society, Child with suspected delayed puberty](https://pedsendo.org/clinical-resource/child-with-suspected-delayed-puberty/), referral guide, revised 2020.
 
-- British Society for Paediatric Endocrinology and Diabetes, Pubertal gynaecomastia, patient leaflet, 2022.
+- [British Society for Paediatric Endocrinology and Diabetes, Pubertal gynaecomastia](https://www.bsped.org.uk/media/bs3nmqjj/pubertal-gynaecomastia-leaflet-2022.pdf), patient leaflet, 2022.
 
-- Merck Manual, Delayed puberty, consumer version.
+- [Merck Manual, Delayed puberty](https://www.merckmanuals.com/home/children-s-health-issues/hormonal-disorders-in-children/delayed-puberty), consumer version.
 
 Medically reviewed This page has been reviewed by Dr. G. Rahul Reddy. It is for education and does not replace a consultation.
 
@@ -297,7 +299,7 @@ Keep reading
 
 ## Related guides.
 
-Service hub Men's health at Androcare Back to the overview Treatment guide Low testosterone Read the guide Treatment guide Tight foreskin Read the guide
+[Service hub Men's health at Androcare Back to the overview](https://www.androcare.in/mens-health/)[Treatment guide Low testosterone Read the guide](https://www.androcare.in/low-testosterone/)[Treatment guide Tight foreskin Read the guide](https://www.androcare.in/cosmetic-circumcision-preputioplasty/)
 
 Ready when you are
 
@@ -305,6 +307,8 @@ Ready when you are
 
 Bring any past height records. The visit is relaxed, private and focused on your son. WhatsApp opens with your message written for you.
 
-Book on WhatsApp +91 83328 50090
+[Book on WhatsApp](https://wa.me/918332850090?text=Hello%20Androcare%2C%20I%20would%20like%20to%20book%20a%20puberty%20clinic%20visit%20for%20my%20son.)[+91 83328 50090](tel:+918332850090)
+
+67-A, Journalist Colony-A, Andhra Jyothi Office Road, Road No. 70, Jubilee Hills, Hyderabad 500033. Beside Canara Bank. Monday to Saturday, 8 AM to 6 PM; Sunday closed. English and Telugu. The team shares the consultation fee when you book.
 
 Sudden, severe pain in a testis is an emergency. Call 108 or 112, or go to the nearest emergency department.

@@ -33,7 +33,7 @@ export const treatmentImages: Record<string, { hero?: PlacedImg; sections?: Reco
   "erectile-dysfunction-penile-doppler": {
     sections: {
       tests: scene("consultation-tablet-anatomy", 1670, 941, "A doctor explaining male pelvic anatomy to a patient on a tablet"),
-      procedure: scene("ultrasound-room", 1671, 941, "Ultrasound and Doppler room at Androcare"),
+      procedure: scene("ultrasound-room", 1671, 941, "Ultrasound and Doppler room"),
       compare: scene("vacuum-device", 1670, 941, "A vacuum erection device on a clinic tray"),
     },
   },
